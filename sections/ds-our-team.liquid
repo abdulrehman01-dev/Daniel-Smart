@@ -1,0 +1,571 @@
+<style>
+  .our-team {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 45px 49px 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .our-team .breadcrumbs {
+    margin-bottom: 44px;
+    display: none;
+  }
+
+  .container-inside {
+    padding: unset;
+  }
+
+  .team-members h3 {
+    text-align: center;
+    font-size: var(--font-size--40);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    text-transform: var(--text-uppercase);
+    margin-bottom: 44px;
+    margin-top: unset;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .our-team-container {
+    background: var(--color-white);
+    border-radius: 5px;
+    margin-bottom: 44px;
+    padding: unset;
+  }
+
+  .personal-info {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .container {
+    position: relative;
+    height: 460px;
+    width: 35%;
+  }
+
+  .image-container {
+    border: 2px solid var(--color-bg-grey);
+    border-top-right-radius: 250px;
+    width: 443px;
+    height: 277px;
+    position: absolute;
+    top: 100%;
+    transform: translateY(-100%);
+  }
+
+  .image-container .image {
+    background: var(--color-bg-grey);
+    border-top-right-radius: 250px;
+    width: 440px;
+    height: 264px;
+    margin-top: 10px;
+  }
+
+  .image img {
+    position: absolute;
+    width: 270px;
+    height: 330px;
+    object-fit: cover;
+    top: 100%;
+    left: 30%;
+    transform: translate(-30%, -100%);
+  }
+
+  .text-container {
+    width: 55%;
+    padding: 30px 0;
+    z-index: 1;
+  }
+
+  .text-container h4 {
+    padding-bottom: 6px;
+    font-size: var(--font-size--20);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .text-container p {
+    font-size: var(--font-size--16);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .member {
+    background: var(--color-custom-grey);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .member3 {
+    background: var(--color-custom-grey);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 170px;
+  }
+
+  .member5-container {
+    width: 25%;
+    border: 2px solid var(--color-bg-grey);
+  }
+
+  .image-container5 {
+    background: var(--color-bg-grey);
+    padding: 24px 20px;
+  }
+
+
+  .member5-img {
+    padding: 16.25px;
+  }
+
+
+  .image-container5 img {
+    padding: 2.5px;
+    width: 162.5px;
+    height: 162.5px;
+    border-radius: 50%;
+  }
+
+  .text-container5 {
+    padding: 49px 21px 52px;
+    background: var(--color-custom-grey);
+  }
+
+  .text-container5 h4 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    text-align: center;
+    padding-bottom: 15px;
+    margin: unset;
+  }
+
+  .text-container5 h5 {
+    font-size: var(--font-size--16);
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-main);
+    color: var(--color-orange);
+    margin: unset;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+    text-align: center;
+  }
+
+  .member4-container {
+    width: 32%;
+    border: 2px solid var(--color-bg-grey);
+  }
+
+  .image-container4 {
+    background: var(--color-bg-grey);
+    padding: 24px 51px;
+  }
+
+  .member4-img {
+    padding: 16.25px;
+  }
+
+  .image-container4 img {
+    padding: 2.5px;
+    width: 162.5px;
+    height: 162.5px;
+    border-radius: 50%;
+  }
+
+  .text-container4 {
+    padding: 49px 56px;
+    background: var(--color-custom-grey);
+  }
+
+  .text-container4 h4 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    text-align: center;
+    padding-bottom: 15px;
+    margin: unset;
+  }
+
+  .text-container4 h5 {
+    font-size: var(--font-size--16);
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-main);
+    color: var(--color-orange);
+    margin: unset;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+    text-align: center;
+  }
+
+  .member3-container {
+    width: 32%;
+    border: 2px solid var(--color-bg-grey);
+  }
+
+  .image-container3 {
+    background: var(--color-bg-grey);
+    padding: 24px 30px;
+  }
+
+  .member3-img {
+    padding: 16.25px;
+  }
+
+  .image-container3 img {
+    padding: 2.5px;
+    width: 162.5px;
+    height: 162.5px;
+    border-radius: 50%;
+  }
+
+  .text-container3 {
+    padding: 49px 56px;
+    background: var(--color-custom-grey);
+  }
+
+  .text-container3 h4 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    text-align: center;
+    padding-bottom: 15px;
+    margin: unset;
+  }
+
+  .text-container3 h5 {
+    font-size: var(--font-size--16);
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-main);
+    color: var(--color-orange);
+    margin: unset;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+    text-align: center;
+  }
+
+  @media only screen and (max-width: 767px) {
+
+    .our-team {
+      padding: 30px 0 0;
+    }
+
+    .container-inside {
+      padding: unset;
+    }
+
+    .our-team h3 {
+      font-size: var(--font-size--20);
+      margin-top: 15px;
+      line-height: var(--line-height-normal);
+    }
+
+    .our-team-container {
+      padding: unset;
+    }
+
+    .member {
+      flex-direction: column;
+      width: 100%;
+      /* padding: 10px; */
+    }
+
+    .member5-container {
+      width: 100%;
+    }
+    .member4-container {
+      width: 100%;
+    }
+
+    .member3 {
+      flex-direction: column;
+      padding: unset;
+    }
+
+    .member3-container {
+      width: 100%;
+    }
+
+    .personal-info {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .container {
+      width: 100%;
+      height: 360px;
+    }
+
+    .image-container {
+      width: 100%;
+    }
+
+    .image-container .image {
+      height: 264px;
+      margin-top: 10px;
+      width: 100%;
+    }
+
+    .image img {
+      width: 200px;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .text-container {
+      width: 80%;
+      padding: 0 10px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .image-container5 img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .image-container4 img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .image-container3 img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .image-container3 {
+      padding: 24px 64px;
+    }
+    .image-container4 {
+      padding: 24px 64px;
+    }
+    .image-container5 {
+      padding: 24px 64px;
+    }
+  }
+</style>
+
+<div class="our-team">
+  {% render 'breadcrumbs' %}
+  <div class="container-inside page-width">
+    <div class="team-members">
+      <h3 class="title">{{ section.settings.text }}</h3>
+      {% for block in section.blocks %}
+        {% if block.type == 'image-1' %}
+          <div class="our-team-container">
+            <div class="personal-info">
+              <div class="container">
+                <div class="image-container">
+                  <div class="image">
+                    <img src="{{ block.settings.image | img_url: 'master' }}">
+                  </div>
+                </div>
+              </div>
+              <div class="text-container">
+                <h4>{{ block.settings.text1 }}</h4>
+                <p>{{ block.settings.text2 }}</p>
+              </div>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="member">
+      {% for block in section.blocks %}
+        {% if block.type == 'image-5' %}
+          <div class="member5-container">
+            <div class="image-container5">
+              <div class="member5-img">
+                <img src="{{ block.settings.image5 | img_url: 'master' }}">
+              </div>
+            </div>
+            <div class="text-container5">
+              <h4>{{ block.settings.text5 }}</h4>
+              <h5>{{ block.settings.text6 }}</h5>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+      {% for block in section.blocks %}
+        {% if block.type == 'image-4' %}
+          <div class="member4-container">
+            <div class="image-container4">
+              <div class="member4-img">
+                <img src="{{ block.settings.image4 | img_url: 'master' }}">
+              </div>
+            </div>
+            <div class="text-container4">
+              <h4>{{ block.settings.text4 }}</h4>
+              <h5>{{ block.settings.text3 }}</h5>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="member3">
+      {% for block in section.blocks %}
+        {% if block.type == 'image-3' %}
+          <div class="member3-container">
+            <div class="image-container3">
+              <div class="member3-img">
+                <img src="{{ block.settings.image3 | img_url: 'master' }}">
+              </div>
+            </div>
+            <div class="text-container3">
+              <h4>{{ block.settings.text3 }}</h4>
+              <h5>{{ block.settings.text2 }}</h5>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Our Team",
+    "settings": [
+      {
+        "type": "text",
+        "id": "text",
+        "label": "Text"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Member",
+        "type": "image-1",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          }, {
+            "type": "text",
+            "id": "text1",
+            "label": "Text"
+          }, {
+            "type": "text",
+            "id": "text2",
+            "label": "Text"
+          }
+        ]
+      }, {
+        "name": "Faculity-5",
+        "type": "image-5",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image5",
+            "label": "Image"
+          }, {
+            "type": "text",
+            "id": "text5",
+            "label": "Text"
+          }, {
+            "type": "text",
+            "id": "text6",
+            "label": "Text"
+          }
+        ]
+      }, {
+        "name": "Faculity-4",
+        "type": "image-4",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image4",
+            "label": "Image"
+          }, {
+            "type": "text",
+            "id": "text4",
+            "label": "Text"
+          }, {
+            "type": "text",
+            "id": "text3",
+            "label": "Text"
+          }
+        ]
+      }, {
+        "name": "Faculity-3",
+        "type": "image-3",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image3",
+            "label": "Image"
+          }, {
+            "type": "text",
+            "id": "text3",
+            "label": "Text"
+          }, {
+            "type": "text",
+            "id": "text2",
+            "label": "Text"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Ds Our Team",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

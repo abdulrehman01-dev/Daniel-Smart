@@ -1,0 +1,103 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "0f681600-bf88-4125-a489-c2353a4714b4": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "TRADEMARKS",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "22ac5686-424e-422d-b356-a15c692ceeda": {
+      "type": "ds-trademarks",
+      "blocks": {
+        "image_JhKgUB": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_XfAVAR": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_bBiVWG": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_jkwCw4": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_9PFXXE": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_AMjrEz": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_q6RPPi": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        },
+        "image_faw48C": {
+          "type": "image",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5c6f7209aaf7850b580c19e0b7bc494c.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_JhKgUB",
+        "image_XfAVAR",
+        "image_bBiVWG",
+        "image_jkwCw4",
+        "image_9PFXXE",
+        "image_AMjrEz",
+        "image_q6RPPi",
+        "image_faw48C"
+      ],
+      "settings": {
+        "text1": "Trademarks",
+        "text2": "Daniel Smart Manufacturing's Trademarks",
+        "text3": "Dealers understand the value of the Daniel Smart trademarks and agree that it will use such trademarks solely in and for the responsible advertising and sale of Daniel Smart Manufacturing's products. Dealer's advertising will appropriately depict all Daniel Smart trademarks, images, and product descriptions in the formats that are provided by Daniel Smart Manufacturing.",
+        "text4": "To get the Daniel Smart logos for website use, for advertising, and\/or link to page, right click the image and click \"save image as...\""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "0f681600-bf88-4125-a489-c2353a4714b4",
+    "22ac5686-424e-422d-b356-a15c692ceeda"
+  ]
+}

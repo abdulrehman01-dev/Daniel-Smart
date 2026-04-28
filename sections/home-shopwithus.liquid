@@ -1,0 +1,280 @@
+<style>
+  .ds__shop-with-{{ section.id }}{
+    padding-top:{{section.settings.padding_top}}px;
+    padding-bottom:{{section.settings.padding_bottom}}px;
+  }
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner{
+    position: relative;
+  }
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .bg-img{
+    width: 100%;  
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row{
+    display: flex;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1{
+    flex:0 0 55%;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .first_head{
+    font-family: var(--font-main);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size--30);
+    line-height: normal;
+    letter-spacing: 1.5px;
+    color: var(--color-white);
+    word-break: break-word;
+    text-align: center;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol{
+    flex: 0 0 33%;
+    max-width: 33%;
+    margin-top: 33px;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol .image{
+    max-width: 100px;
+    margin: 0 auto;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol .sub-heading{
+    font-family: var(--font-main);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size--18);
+    line-height: normal;
+    letter-spacing: normal;
+    color: var(--color-white);
+    word-break: break-word;
+    text-align: center;
+    margin-top: 5px;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2{
+    flex:0 0 45%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 523px;
+    margin: 0 auto;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2 .second-head{
+    font-family: var(--font-main);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size--30);
+    line-height: normal;
+    letter-spacing: 1.5px;
+    color: var(--color-white);
+    word-break: break-word;
+    text-align: center;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2 .para{
+    font-family: var(--font-main);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size--15);
+    line-height: 34px;
+    color: var(--color-white);
+    word-break: break-word;
+    text-align: center;
+    margin-top: 43px;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2 .link{
+    font-family: var(--font-main);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size--18);
+    line-height: 34px;
+    color: var(--color-white);
+    word-break: break-word;
+    text-align: center;
+    text-decoration: none;
+    border-bottom: 3px solid var(--color-orange);
+    margin-top: 33px;
+  }
+
+  .ds__shop-with-{{ section.id }} .ds__shop-with_inner .bg-img.bg-img-mbl{
+    display: none;
+  }
+  @media(max-width: 1200px){
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol{
+        margin-top: 0;
+    }
+  }
+  @media(max-width: 900px){
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol{
+        margin-top: 63px;
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .bg-img.bg-img-dsk{
+        display: none;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .bg-img.bg-img-mbl{
+        display: block;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row{
+        flex-direction: column;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2{
+        padding-right: 0;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol .image{
+        max-width: 55px;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow .ds__shop-with_subcol .sub-heading{
+        font-size: var(--font-size--15);
+        margin-top: 5px;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col1 .ds__shop-with_subrow{
+        margin-top: 14px;
+    }
+
+    .ds__shop-with-{{ section.id }} .ds__shop-with_inner .ds__shop-with_row .ds__shop-with_col.col2 .para{
+        max-width: 353px;
+        margin: auto;
+        padding-top: 43px;
+    }
+
+  }
+</style>
+<section class="ds__shop-with-{{ section.id }}">
+  <div class="page-width page-width-fluid">
+    <div class="ds__shop-with_inner">
+      <img class="bg-img-dsk bg-img" src="{{section.settings.bg_img_dsk |  img_url: 'master'}}">
+      <img class="bg-img-mbl bg-img" src="{{section.settings.bg_img_mbl |  img_url: 'master'}}">
+      <div class="ds__shop-with_row">
+        <div class="ds__shop-with_col col1">
+          <p class="first_head">{{ section.settings.first_head }}</p>
+          <div class="ds__shop-with_subrow">
+            {% for block in section.blocks %}
+              <div class="ds__shop-with_subcol">
+                <img class="image" src="{{block.settings.image |  img_url: 'master'}}">
+                <p class="sub-heading">{{ block.settings.sub_head }}</p>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="ds__shop-with_col col2">
+          <p class="second-head">{{ section.settings.second_head }}</p>
+          <p class="para">{{ section.settings.para }}</p>
+          <a class="link" href="{{section.settings.btn_link}}">{{ section.settings.btn_text }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Shop With US",
+  "settings": [
+    {
+      "type": "image_picker",
+      "label": "Desktop Background image",
+      "id": "bg_img_dsk"
+    },
+    {
+      "type": "image_picker",
+      "label": "Mobile Background image",
+      "id": "bg_img_mbl"
+    },
+    {
+      "type": "text",
+      "label": "Enter First Heading",
+      "id": "first_head"
+    },
+    {
+      "type": "text",
+      "label": "Enter Second Heading",
+      "id": "second_head"
+    },
+    {
+      "type": "text",
+      "label": "Enter paragraph",
+      "id": "para"
+    },
+    {
+      "type": "url",
+      "label": "paste Button link",
+      "id": "btn_link"
+    },
+    {
+      "type": "text",
+      "label": "Enter Button text",
+      "id": "btn_text"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 160,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 160,
+      "step": 2,
+      "unit": "px",
+      "label": "Pdding Bottom",
+      "default": 16
+    }
+  ],
+  "blocks": [
+    {
+      "name": "image",
+      "type": "image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "Select Image",
+          "id": "image"
+        },
+        {
+          "type": "text",
+          "label": "Enter text",
+          "id": "sub_head"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home Shopwithus",
+      "category": "custom content"
+    }
+  ]
+}
+{% endschema %}

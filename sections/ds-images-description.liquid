@@ -1,0 +1,134 @@
+<style>
+  .images-description {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .images-description .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .images-description-text-container {
+    padding: unset;
+  }
+
+  .images-description .images-description-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .images-description .images-description-container .images-description-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .images-description .images-description-container .images-description-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .images-description .images-description-container .images-description-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .images-description .images-description-container .images-description-text-container ol {
+    padding-left: 10px;
+  }
+
+  .images-description .images-description-container .images-description-text-container li {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .images-description {
+      padding: 20px;
+    }
+    .images-description .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .images-description .images-description-container {
+      padding: 20px;
+    }
+    .images-description .images-description-container .images-description-text-container h3 {
+
+
+      /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .images-description .images-description-container .images-description-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="images-description">
+  {% render 'breadcrumbs' %}
+  <div class="images-description-container">
+    <div class="images-description-text-container page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Images and Description",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Images and Description",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

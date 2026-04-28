@@ -1,0 +1,61 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "36a5ecb9-f8ba-498c-ae16-9f9eed5d7552": {
+      "type": "return-form",
+      "blocks": {
+        "c620d0d1-60c9-4e4f-8364-eac155d2898f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/phone_svgrepo.com.png",
+            "img-text": "1-877-SMART-10"
+          }
+        },
+        "ace96f45-d96b-426d-917d-725b3ab30939": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/telephone-free_svgrepo.com.png",
+            "img-text": "1-443-961-8501"
+          }
+        },
+        "9d2588c0-9539-4a7a-b456-f44e353f5d4f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/printer_svgrepo.com.png",
+            "img-text": "1-443-961-8507"
+          }
+        },
+        "ae151ee8-9341-45cc-a7ec-b53052f4df38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/email-14_svgrepo.com.png",
+            "img-text": "CUSTOMERCARE@DANIELSMARTMFG.COM"
+          }
+        }
+      },
+      "block_order": [
+        "c620d0d1-60c9-4e4f-8364-eac155d2898f",
+        "ace96f45-d96b-426d-917d-725b3ab30939",
+        "9d2588c0-9539-4a7a-b456-f44e353f5d4f",
+        "ae151ee8-9341-45cc-a7ec-b53052f4df38"
+      ],
+      "settings": {
+        "login_main_title": "Return Authorization Form",
+        "paragraph": "Please use this form to request a return authorization.",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "36a5ecb9-f8ba-498c-ae16-9f9eed5d7552"
+  ]
+}

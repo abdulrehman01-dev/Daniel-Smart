@@ -1,0 +1,656 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  .dm-dealerpage__background{
+  background-image: url("https://cdn.shopify.com/s/files/1/0848/2131/1802/files/a52fa7c4eb_1.jpg?v=1702660698");
+  background-repeat: no-repeat;
+  background-size: cover;
+  display:block;
+  }
+  .section-{{ section.id }}-padding {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width:1340px;
+  }
+  .top-section,
+  .bottom-section {
+  width:100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  }
+  .top-section {
+  background-color: var(--secondary-background);
+  border-radius: 5px 5px 0px 0px;
+
+  }
+
+  .bottom-section {
+
+  background-color: var(--color-white);
+  border-radius: 0px 0px 5px 5px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(220, 220, 220, 0.60);
+  }
+  .dm-dealerpage__subheading{
+  width: 50%;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size--14);
+  margin-top:20px;
+  margin-bottom:20px;
+  line-height: unset;
+  opacity: 0.7;
+  }
+  .dm-dealerpage__text ol li {
+  margin-left: 20px;
+  }
+  .dm-dealerpage__text ol{
+  margin-bottom:20px;
+  }
+  .dm-dealerpage__notetext{
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 400;
+  color: #67656C;
+  margin-top:20px;
+  line-height: unset;
+  opacity: 0.7;
+  }
+  .dm-dealerpage__text{
+  line-height: unset;
+  opacity: 0.7;
+  }
+  .dm-dealerpage__linktext{
+  margin-top:20px;
+  color: #7B8389;
+  }
+  .dm-dealerpage__top{
+  padding:60px 50px;
+  }
+  .dm-dealerpage__bottom{
+  padding: 64px 136px;
+  }
+  .first-last-name {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap:64px;
+  }
+  .first-name-main, .last-name-main {
+  width: 50%;
+  }
+
+
+  .field input {
+  width: inherit;
+  border: none;
+  background: inherit;
+  text-align: justify;
+  padding: 11px 11px 11px 22px;
+  }
+  p.text-main-para {
+  margin-top: 20px;
+  margin-bottom: 13px;
+  }
+  .dm-dealer__filedtitle span{
+  color: var(--color-orange);
+  }
+  .field textarea{
+  width: inherit;
+  border: none;
+  background: inherit;
+  text-align: justify;
+  padding: 11px 11px 11px 22px;
+  height: 186.024px;
+  }
+  .last-comment{
+  width:100%;
+  }
+  .last-filed{
+  border-radius: 20px;
+  }
+  button.submit {
+  margin: 0rem 0 2.188rem;
+  border-radius: 15px;
+  background: var(--color-orange);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  }
+  .button, .shopify-challenge__button, button.submit {
+  max-width: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border: none;
+  height: 52px;
+  margin-top: 50px;
+  margin-bottom: 22px;
+  cursor: pointer;
+  width:100%;
+  }
+  .dm-dealer__fromsub-heading{
+  line-height: unset;
+  }
+
+  input[type="submit"] {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  cursor:pointer;
+  }
+  .login-text{
+  color:var(--color-orange);
+  }
+  .dm-dealer__fromheading{
+  font-size:30px;
+  margin:0;
+  }
+  .already-account{
+
+  margin: 0 auto;
+  color: #7B8389;
+
+  }
+  .field select {
+  border: none;
+  background: inherit;
+  text-align: justify;
+  width: -webkit-fill-available;
+  height: 33px;
+  }
+  .field-option {
+  padding: 11px 11px 11px 22px;
+  display: flex;
+  justify-content: space-between;
+  height:47px;
+  }
+  select#cars {
+  height: 32px;
+  }
+  .optional-field{
+  width:100%;
+  }
+  .account-text.text-main-para{
+  color: #67656C;
+  }
+
+  @media (max-width: 1024px) {
+  .dm-dealerpage__bottom {
+  padding: 50px 50px;
+  }
+  .button, .shopify-challenge__button, button.submit{
+  margin-top: 35px;
+  margin-bottom: 15px;
+  }
+  .first-last-name{
+  gap:50px;
+  }
+  }
+  @media (max-width: 624px) {
+  .dm-dealerpage__bottom {
+  padding: 40px 40px;
+  }
+  .dm-dealerpage__subheading{
+  width: 90%;
+  }
+  .first-last-name {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: unset;
+  }
+  .first-name-main, .last-name-main {
+  width: 100%;
+  }
+
+  }
+  @media(max-width: 420px ){
+  .dm-dealerpage__top{
+  padding: 20px 20px;
+  }
+  .dm-dealerpage__bottom{
+  padding: 15px 15px;
+  }
+  }
+
+
+  @media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  }
+{%- endstyle -%}
+
+<div class="dm-dealerpage__background">
+  <div class=" page-width  section-{{ section.id }}-padding ">
+    <div class="top-section dm-dealerpage__topWrapper">
+      <div class="dm-dealerpage__top">
+        <h2 class="text-main-heading dm-dealerpage__heading">{{ section.settings.dealer_main_title }}</h2>
+        <h2 class="text-main-para dm-dealerpage__subheading">{{ section.settings.dealer_sub_title }}</h2>
+        <div class="text-main-para dm-dealerpage__text">
+          {{ section.settings.paragraph }}
+        </div>
+        <div class="text-main-para dm-dealerpage__notetext">
+          {{ section.settings.notetext }}
+        </div>
+        <h2 class="text-main-para dm-dealerpage__linktext">{{ section.settings.dealer_link_text }}</h2>
+      </div>
+    </div>
+
+    <div class="bottom-section dm-dealerpage__bottom">
+      <h2 class="text-main-heading dm-dealer__fromheading">Become a Dealer</h2>
+      <h1 class="text-main-para dm-dealer__fromsub-heading ">Please create your account.</h1>
+      {% form 'contact' %}
+        {{ form.errors | default_errors }}
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Company Name<span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[company_name]"
+                id="DealerForm-CompanyName"
+                {% if form.company_name %}
+                  value="{{ form.company_name }}"
+                {% endif %}
+                placeholder="Enter company name"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Phone</p>
+            <div class="field">
+              <input
+                type="tel"
+                name="contact[phone]"
+                id="DealerForm-Phone"
+                {% if form.phone %}
+                  value="{{ form.phone }}"
+                {% endif %}
+                placeholder="Enter your phone number"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Business Owner First Name</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_first_name]"
+                id="DealerForm-BusinessOwnerFirstName"
+                {% if form.business_owner_first_name %}
+                  value="{{ form.business_owner_first_name }}"
+                {% endif %}
+                placeholder="Enter first name"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Type of Primary Business</p>
+            <div class="field field-option">
+              <select
+                name="contact[type_of_primary_business]"
+                id="DealerForm-TypeOfPrimaryBusiness"
+                class="custom-select"
+                required
+              >
+                <option value="" selected disabled>Choose One</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="opel">Opel</option>
+                <option value="audi">Audi</option>
+              </select>
+              {% if form.type_of_primary_business %}
+                value="{{ form.type_of_primary_business }}"
+              {% endif %}
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Business Owner Last Name</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_last_name]"
+                id="DealerForm-BusinessOwnerLastName"
+                {% if form.business_owner_last_name %}
+                  value="{{ form.business_owner_last_name }}"
+                {% endif %}
+                placeholder="Enter last name"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Year Established</p>
+            <div class="field">
+              <input
+                name="contact[year_established]"
+                id="DealerForm-YearEstablished"
+                {% if form.year_established %}
+                  value="{{ form.year_established }}"
+                {% endif %}
+                placeholder="Enter a year"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Email</p>
+            <div class="field">
+              <input
+                type="email"
+                name="contact[email]"
+                id="DealerForm-Email"
+                {% if form.email %}
+                  value="{{ form.email }}"
+                {% endif %}
+                placeholder="Enter your email"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Your Website</p>
+            <div class="field">
+              <input
+                type="url"
+                name="contact[website]"
+                id="DealerForm-Website"
+                {% if form.website %}
+                  value="{{ form.website }}"
+                {% endif %}
+                placeholder="Enter your website"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Address 1</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[address1]"
+                id="DealerForm-Address1"
+                {% if form.address1 %}
+                  value="{{ form.address1 }}"
+                {% endif %}
+                placeholder="Billing Street Address, P.O. Box"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Billing Address</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[address2]"
+                id="DealerForm-Address2"
+                {% if form.address2 %}
+                  value="{{ form.address2 }}"
+                {% endif %}
+                placeholder="Enter Billing Address"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">City <span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[city]"
+                id="DealerForm-City"
+                {% if form.city %}
+                  value="{{ form.city }}"
+                {% endif %}
+                placeholder="Enter your City"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Country</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[country]"
+                id="DealerForm-Country"
+                {% if form.country %}
+                  value="{{ form.country }}"
+                {% endif %}
+                placeholder="Enter your Country"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Zip Code <span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[zip_code]"
+                id="DealerForm-ZipCode"
+                {% if form.zip_code %}
+                  value="{{ form.zip_code }}"
+                {% endif %}
+                placeholder="Enter your Zip Code"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">State</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[state]"
+                id="DealerForm-State"
+                {% if form.state %}
+                  value="{{ form.state }}"
+                {% endif %}
+                placeholder="Enter your State"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">User Name<span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[user_name]"
+                id="DealerForm-UserName"
+                {% if form.user_name %}
+                  value="{{ form.user_name }}"
+                {% endif %}
+                placeholder="Enter your User Name"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Resale License/Tax ID<span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[resale_license_tax_id]"
+                id="DealerForm-ResaleLicenseTaxID"
+                {% if form.resale_license_tax_id %}
+                  value="{{ form.resale_license_tax_id }}"
+                {% endif %}
+                placeholder="Enter your Resale License/Tax ID"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Password<span>*</span></p>
+            <div class="field">
+              <input
+                type="password"
+                name="contact[password]"
+                id="DealerForm-Password"
+                aria-required="true"
+                {% if form.errors contains 'password' %}
+                  aria-invalid="true" aria-describedby="DealerForm-Password-error"
+                {% endif %}
+                placeholder="Enter your password"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Re-enter Password<span>*</span></p>
+            <div class="field">
+              <input
+                type="password"
+                name="contact[password_confirmation]"
+                id="DealerForm-PasswordConfirmation"
+                aria-required="true"
+                {% if form.errors contains 'password_confirmation' %}
+                  aria-invalid="true" aria-describedby="DealerForm-PasswordConfirmation-error"
+                {% endif %}
+                placeholder="Re-enter your password"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name ">
+          <div class="last-name-main optional-field">
+            <p class="dm-dealer__filedtitle text-main-para">How did you hear about us?<span>*</span></p>
+            <div class="field field-option">
+              <select name="contact[how_did_you_hear]" id="DealerForm-HowDidYouHear" class="custom-select" required>
+                <option value="" selected disabled>Choose One</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="opel">Opel</option>
+                <option value="audi">Audi</option>
+              </select>
+              {% if form.how_did_you_hear %}
+                value="{{ form.how_did_you_hear }}"
+              {% endif %}
+            </div>
+          </div>
+        </div>
+
+        <div class="last-name-main last-comment">
+          <p class="dm-dealer__filedtitle text-main-para">Comments</p>
+          <div class="field last-filed">
+            <textarea
+              name="contact[comments]"
+              id="DealerForm-Comments"
+              {% if form.comments %}
+                value="{{ form.comments }}"
+              {% endif %}
+              placeholder="Write your comments...."
+            ></textarea>
+          </div>
+        </div>
+
+        <button class="submit">
+          <input type="submit" value="Submit">
+        </button>
+      {% endform %}
+      <a class="already-account" href="/account/login">
+        <span class="text-main-para account-text">Already have an Account?</span><span class="login-text"> Login</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "some name",
+  "settings": [
+    {
+      "type": "text",
+      "id": "dealer_main_title",
+      "label": "Main Heading",
+      "default": "REQUEST A DEALER ACCOUNT"
+    },
+    {
+      "type": "text",
+      "id": "dealer_sub_title",
+      "label": "Sub Heading",
+      "default": "DANIEL SMART MANUFACTURING INC. SELLS WHOLESALE ONLY TO LEGITIMATE BUSINESSES."
+    },
+    {
+      "type": "richtext",
+      "id": "dealer_link_text",
+      "label": "Text With Link"
+    },
+
+    {
+      "type": "richtext",
+      "id": "paragraph",
+      "label": "Paragraph"
+    },
+    {
+      "type": "richtext",
+      "id": "notetext",
+      "label": "Notetext"
+    },
+
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Dealer Form"
+    }
+  ]
+}
+{% endschema %}

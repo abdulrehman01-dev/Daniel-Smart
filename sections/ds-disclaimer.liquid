@@ -1,0 +1,94 @@
+<style>
+  .disclaimer {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .disclaimer .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .disclaimer-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .disclaimer-text-container {
+    padding: unset;
+  }
+
+  .disclaimer-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 10px;
+  }
+
+  .disclaimer-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 10px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .disclaimer {
+      padding: 20px;
+    }
+    .disclaimer .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .disclaimer-container {
+      padding: 20px;
+    }
+    .disclaimer-text-container h3 {
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .disclaimer-text-container p { 
+   margin-bottom: 5px; 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="disclaimer">
+  {% render 'breadcrumbs' %}
+  <div class="disclaimer-container">
+    <div class="disclaimer-text-container static-pages page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Disclaimer",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Disclaimer",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

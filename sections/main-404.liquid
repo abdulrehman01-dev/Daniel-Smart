@@ -1,0 +1,34 @@
+<style type="text/css">
+  .template-404 .title + * {
+    margin-top: 1rem;
+  }
+
+
+  .button-404 {
+    border-radius: 15px;
+    color: var(--color-white);
+    background: var(--color-orange);
+    font-size: var(--font-size--16);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    box-shadow: 0 5px var(--color-btn-shodow);
+    padding: 14px;
+  }
+  @media screen and (min-width: 750px) {
+    .template-404 .title + * {
+      margin-top: 2rem;
+    }
+  }
+</style>
+
+<div class="template-404 page-width page-margin center">
+  <p class="text-main-para">
+    {{ 'templates.404.subtext' | t }}
+  </p>
+  <h1 class="title text-main-heading">
+    {{ 'templates.404.title' | t }}
+  </h1>
+  <a href="{{ routes.all_products_collection_url }}" class="button button-404">
+    {{ 'general.continue_shopping' | t }}
+  </a>
+</div>

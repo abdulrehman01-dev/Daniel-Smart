@@ -1,0 +1,169 @@
+<style>
+  .ordering-info-terms-conditions {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .ordering-info-terms-conditions .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .ordering-info-terms-conditions-text-container {
+    padding: unset;
+  }
+
+  .ordering-info-terms-conditions .ordering-info-terms-conditions-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container h4 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 15px;
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container p a {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+    text-decoration: underline;
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container em {
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-italic);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container ul {
+    padding-left: 20px;
+  }
+
+  .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container li {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .ordering-info-terms-conditions {
+      padding: 20px;
+    }
+
+    .ordering-info-terms-conditions .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .ordering-info-terms-conditions .ordering-info-terms-conditions-container {
+      padding: 20px;
+    }
+    .ordering-info-terms-conditions-container .ordering-info-terms-conditions-text-container h3 {
+
+
+      /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .return-exchange .return-exchange-container .return-exchange-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="ordering-info-terms-conditions">
+  {% render 'breadcrumbs' %}
+  <div class="ordering-info-terms-conditions-container">
+    <div class="ordering-info-terms-conditions-text-container page-width">
+      {% comment %} <h3>{{ page.title }}</h3> {% endcomment %}
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Info/Terms&Condition",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Info/Terms&Condition",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

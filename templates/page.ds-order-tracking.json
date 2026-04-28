@@ -1,0 +1,45 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ds_page_banner_73ndUH": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "ORDER TRACKING",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "ds_order_tracking_wxAfaA": {
+      "type": "ds-order-tracking",
+      "settings": {
+        "text1": "<p>Track My Package<\/p>",
+        "text2": "<p>NOTICE: The UPS package tracking systems accessed via this service (the \"Tracking Systems\") and tracking information obtained through this service (the \"Information\") are the private property of UPS. UPS authorizes you to use the Tracking Systems solely to track shipments tendered by or for you to UPS for delivery and for no other purpose. Without limitation, you are not authorized to make the Information available on any web site or otherwise reproduce, distribute, copy, store, use or sell the Information for commercial gain without the express written consent of UPS. This is a personal service, thus your right to use the Tracking Systems or Information is non-assignable. Any access or use that is inconsistent with these terms is unauthorized and strictly prohibited.<\/p>",
+        "text3": "<p>UPS Tracking Number<\/p>",
+        "text4": "<p>TRACK MY PACKAGE<\/p>",
+        "image": "shopify:\/\/shop_images\/Order_Tracking.png",
+        "text5": "<p>UPS, the UPS Shield trademark, the UPS Ready mark, the UPS Developer Kit mark and the Color Brown are trademarks of United Parcel Service of America, Inc. All Rights Reserved.<\/p>"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ds_page_banner_73ndUH",
+    "ds_order_tracking_wxAfaA"
+  ]
+}

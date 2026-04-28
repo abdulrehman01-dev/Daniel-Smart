@@ -1,0 +1,62 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "b7c5588c-2597-4fdf-9ad1-a720b8571eb9": {
+      "type": "product-suggestion-form",
+      "blocks": {
+        "9c2f9ed9-00a6-465c-835b-2839ef97c9e3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/phone_svgrepo.com.png",
+            "img-text": "1-877-SMART-10"
+          }
+        },
+        "09754014-28d9-4fc3-890a-2bde51cf39be": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/telephone-free_svgrepo.com.png",
+            "img-text": "1-443-961-8501"
+          }
+        },
+        "522c64fe-ca72-44e7-9ccc-17d154826324": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/printer_svgrepo.com.png",
+            "img-text": "1-443-961-8507"
+          }
+        },
+        "c15f5369-c90a-4b4f-80b8-be6a1fa1ce93": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/email-14_svgrepo.com.png",
+            "img-text": "CUSTOMERCARE@DANIELSMARTMFG.COM"
+          }
+        }
+      },
+      "block_order": [
+        "9c2f9ed9-00a6-465c-835b-2839ef97c9e3",
+        "09754014-28d9-4fc3-890a-2bde51cf39be",
+        "522c64fe-ca72-44e7-9ccc-17d154826324",
+        "c15f5369-c90a-4b4f-80b8-be6a1fa1ce93"
+      ],
+      "settings": {
+        "login_main_title": "PRODUCT SUGGESTION FORM",
+        "paragraph": "We welcome our Dealers and Customers to inspire us with new ideas for clothing, gear, and accessories. Please use this form to describe what you are looking for and feel free to attach a photo or sketch of your dream product!",
+        "login_access_account": "Please create your account.",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "b7c5588c-2597-4fdf-9ad1-a720b8571eb9"
+  ]
+}

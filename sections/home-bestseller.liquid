@@ -1,0 +1,226 @@
+<style>
+.ds__best-seller-{{ section.id }}{
+  padding-top:{{section.settings.padding_top}}px;
+  padding-bottom:{{section.settings.padding_bottom}}px;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row{
+  display: flex;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col{
+  position: relative;
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col:nth-child(1){
+  padding-right: 10px;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col:nth-child(2){
+  padding-left: 10px;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .bg-image{
+  width: 100%;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox{
+  position: absolute;
+  top: 50%;
+  left: 90%;
+  transform: translate(-90%, -50%);
+  width: 35%;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox .sub-head{
+  font-family: var(--font-main);
+  font-style: var(--font-style-normal);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size--14);
+  line-height: normal;
+  letter-spacing: 1.82px;
+  word-break: break-word;
+  color: var(--color-white);
+  background-color: var(--color-orange);
+  border-radius: 5px;
+  width: fit-content;
+  padding: 2px 15px;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox .main-head{
+  font-family: var(--font-main);
+  font-style: var(--font-style-normal);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size--30);
+  line-height: normal;
+  letter-spacing: 1.5px;
+  word-break: break-word;
+  color: var(--color-white);
+  margin-top: 23px;
+
+}
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox .link{
+  font-family: var(--font-main);
+  font-style: var(--font-style-normal);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size--15);
+  line-height: normal;
+  letter-spacing: 0.75px;
+  word-break: break-word;
+  color: var(--color-white);
+  border-bottom: 3px solid var(--color-orange);
+  margin-top: 23px;
+}
+
+.ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .bg-image.bg-image-mbl{
+  display:none;
+} 
+@media(max-width:1300px){
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox{
+    width: 52%;
+  }
+}
+@media(max-width:900px){
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .bg-image.bg-image-dsk{
+    display: none;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .bg-image.bg-image-mbl{
+    display: block;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row{
+    flex-direction: column;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col{
+    max-width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col:nth-child(1){
+    padding-right: 0;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col:nth-child(2){
+    padding-left: 0;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox{
+    position: initial;
+    top: 0;
+    left: 0;
+    transform: translate(-0%, -0%);
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 55px 0;
+  }
+
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox .main-head{
+    font-size: var(--font-size--30);
+    color: var(--color-black);
+    margin-top: 23px;
+  
+  }
+  .ds__best-seller-{{ section.id }} .ds__best-seller_inner .ds__trade-seller_row .ds__trade-seller_col .textbox .link{
+    color: var(--color-black);
+  }
+
+}
+</style>
+<section class="ds__best-seller-{{ section.id }}">
+  <div class="page-width page-width-fluid">
+    <div class="ds__best-seller_inner">
+      <div class="ds__trade-seller_row">
+        {% for block in section.blocks %}
+          <div class="ds__trade-seller_col">
+            <img class="bg-image bg-image-dsk" src="{{block.settings.image_dsk |  img_url: 'master'}}">
+            <img class="bg-image bg-image-mbl" src="{{block.settings.image_mbl |  img_url: 'master'}}">
+            <div class="textbox">
+              <p class="sub-head">{{ block.settings.sub_heading }}</p>
+              <p class="main-head">{{ block.settings.heading }}</p>
+              <a class="link" href="{{block.settings.btn_link}}">{{ block.settings.btntext }}</a>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Best Seller ",
+  "settings": [
+    {
+    "type": "range",
+    "id": "padding_top",
+    "min": 0,
+    "max": 160,
+    "step": 2,
+    "unit": "px",
+    "label": "Padding Top",
+    "default": 16
+    },
+    {
+    "type": "range",
+    "id": "padding_bottom",
+    "min": 0,
+    "max": 160,
+    "step": 2,
+    "unit": "px",
+    "label": "Pdding Bottom",
+    "default": 16
+    }
+  ],
+  "blocks": [
+    {
+      "name": "image",
+      "type": "image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image_dsk",
+          "label": "desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mbl",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "text",
+          "label": "Sub Heading",
+          "id": "sub_heading"
+        },
+        {
+          "type": "text",
+          "label": "Heading",
+          "id": "heading"
+        },
+        {
+          "type": "url",
+          "label": "Btn Link",
+          "id": "btn_link"
+        },
+        {
+          "type": "text",
+          "label": "Btn Text",
+          "id": "btntext"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "BestSeller",
+      "category": "Custom Content"
+    }
+  ]
+}
+{% endschema %}

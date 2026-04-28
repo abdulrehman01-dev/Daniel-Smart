@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-login",
+      "settings": {
+        "login_main_title": "LOGIN TO YOUR ACCOUNT",
+        "login_parah": "Login to your account to:",
+        "paragraph": "<p>Login to your account to:<\/p><ul><li>View your order history and saved orders<\/li><li>Update account information<\/li><li>View or add to your wish list<br\/><\/li><\/ul><p>If you are a Dealer you can <a href=\"\/pages\/dealer-registration\" title=\"Dealer Registration\">Request a Wholesale Account.<\/a><\/p>",
+        "show_tooltip": true,
+        "tooltip_text": "Your Tooltip Text",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

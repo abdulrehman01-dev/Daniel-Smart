@@ -1,0 +1,107 @@
+<style>
+  .trade-shows {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .trade-shows .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .trade-shows-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+    margin: unset;
+  }
+
+  .trade-shows-text-container {
+    padding: unset;
+  }
+
+  .trade-shows-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .trade-shows-text-container h4 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 15px;
+  }
+
+  .trade-shows-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .trade-shows {
+      padding: 20px;
+    }
+    .trade-shows .breadcrumbs {
+      margin: 0 0 15px;
+    }
+    .trade-shows-container {
+      padding: 20px;
+    }
+    .trade-shows-text-container h3 {
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .trade-shows-text-container h4 { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+
+   .trade-shows-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="trade-shows">
+  {% render 'breadcrumbs' %}
+  <div class="trade-shows-container">
+    <div class="trade-shows-text-container static-pages page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Trade Shows",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Trade Shows",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

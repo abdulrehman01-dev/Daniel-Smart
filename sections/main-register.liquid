@@ -1,0 +1,768 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  .main-banner {
+    background-image: url("https://cdn.shopify.com/s/files/1/0848/2131/1802/files/a52fa7c4eb_1.jpg?v=1702660698");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+  }
+  .main-banner.dm-signup__container .dm-signup__registerWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 1340px;
+  }
+
+  .main-left-section,
+  .main-right-section {
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+  }
+  .main-right-section {
+    background-color: var(--color-white);
+    border-radius: 0 5px 5px 0;
+    border: 1px solid rgba(220, 220, 220, 0.60);
+  }
+
+  .main-left-section {
+    background-color: var(--secondary-background);
+    border-radius: 5px 0 0 5px;
+  }
+
+
+  .main-left-inner-section {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    margin: 0 auto;
+    padding: 0 62px;
+  }
+
+  .main-left-inner-section p span {
+    color: var(--color-orange);
+    text-decoration: underline;
+  }
+  .dm-signup__desc.text-main-para {
+    margin-top: 10px;
+    opacity: 0.7;
+  }
+  .main-right-inner-section {
+    padding: 81px 70px 89px;
+    text-align: left;
+  }
+
+  .filed-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .customer button {
+    margin: 0 0 2.188rem;
+    border-radius: 15px;
+    background: var(--color-orange);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    font-weight: 700;
+    max-width: 440px;
+    width: 100%;
+    padding: 14px;
+  }
+
+  .register a {
+    text-decoration: none;
+    color: var(--color-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 16px;
+  }
+  p.text-main-para {
+    margin-top: 20px;
+    margin-bottom: 13px;
+  }
+  .account-text {
+    color: black;
+  }
+  .access-account {
+    margin-top: 12px;
+  }
+
+  .button__center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .register a {
+    text-decoration: none;
+    color: var(--color-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 16px;
+  }
+  p.text-main-para {
+    margin-top: 20px;
+    margin-bottom: 13px;
+  }
+  .account-text {
+    color: black;
+  }
+  .access-account {
+    margin-top: 12px;
+  }
+
+  .text-main-para p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .first-last-name {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .first-name-main,
+  .last-name-main {
+    width: 50%;
+  }
+  #last-filed {
+    margin-bottom: 50px;
+  }
+  img.close-icon {
+    position: absolute;
+    cursor: pointer;
+    right: 16px;
+    width: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 20px;
+    opacity: 0.7;
+  }
+  .main-margin {
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  h2.dm-signup__from-heading.text-main-heading {
+    margin-bottom: 12px;
+  }
+  .underlined-link:hover,
+  .customer a:hover,
+  .inline-richtext a:hover {
+    color: var(--color-orange);
+  }
+  .dm-signup__heading {
+    margin: 0;
+  }
+  .button__center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 1024px) {
+    .customer.register.section-{{ section.id }}-padding {
+      flex-direction: column;
+      align-items: center;
+    }
+    .main-left-section,
+    .main-right-section {
+      width: 75%;
+    }
+    .field__label,
+    .customer .field label {
+      font-size: 1.2rem;
+    }
+    .main-right-inner-section,
+    .main-left-inner-section {
+      padding: 50px;
+      text-align: left;
+    }
+    .text-main-heading,
+    .main-right-inner-section .text-main-heading {
+      font-size: var(--font-size--25);
+    }
+    .main-left-section {
+      border-radius: 5px 5px 0 0;
+    }
+    .main-right-section {
+      border-radius: 0 0 5px 5px;
+    }
+  }
+  @media (max-width: 724px) {
+    .text-main-para p {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: center;
+    }
+    .main-right-inner-section,
+    .main-left-inner-section {
+      padding: 15px;
+      text-align: left;
+    }
+    .main-left-section,
+    .main-right-section {
+      width: 95%;
+    }
+    label#label-font {
+      font-size: small;
+    }
+    .main-left-inner-section {
+      text-align: left;
+    }
+  }
+  @media(max-width: 420px ) {
+    .text-main-heading,
+    .main-right-inner-section .text-main-heading {
+      font-size: var(--font-size--18);
+    }
+    .main-right-inner-section button {
+      margin: 20px 0 19px;
+    }
+
+    .first-last-name {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: unset;
+      gap: 0;
+    }
+    .first-name-main,
+    .last-name-main {
+      width: 100%;
+    }
+    #last-filed {
+      margin-bottom: 0;
+    }
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="main-banner dm-signup__container">
+  <div class="dm-signup__registerWrapper customer register section-{{ section.id }}-padding">
+    <div class="dm-signup__left-sectionWrapper main-left-section">
+      <div class="dm-signup__left-section main-left-inner-section">
+        <h2 class="dm-signup__heading text-main-heading">{{ section.settings.login_main_title }}</h2>
+        <div class="dm-signup__desc text-main-para">
+          {{ section.settings.paragraph }}
+        </div>
+        <div class="dm-signup__link text-main-para main-margin">{{ section.settings.link }}</div>
+      </div>
+    </div>
+    <div class=" dm-signup__right-sectionWrapper main-right-section">
+      <div class="dm-signup__right-section main-right-inner-section">
+        <h2 class="dm-signup__from-heading text-main-heading ">SignUp</h2>
+        <svg style="display: none">
+          <symbol id="icon-error" viewBox="0 0 13 13">
+            <circle
+              cx="6.5"
+              cy="6.50049"
+              r="5.5"
+              stroke="white"
+              stroke-width="2" />
+            <circle
+              cx="6.5"
+              cy="6.5"
+              r="5.5"
+              fill="#EB001B"
+              stroke="#EB001B"
+              stroke-width="0.7" />
+            <path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white" />
+            <path
+              d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z"
+              fill="white"
+              stroke="#EB001B"
+              stroke-width="0.7">
+          </symbol>
+        </svg>
+        <h1 class=" text-main-para">
+          {{ section.settings.singup_access_account }}
+        </h1>
+        {%- form 'create_customer'
+          , novalidate: 'novalidate' -%}
+          {%- if form.errors -%}
+            <h2
+              class="form__message"
+              tabindex="-1"
+              autofocus>
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ 'templates.contact.form.error_heading' | t }}
+            </h2>
+            <ul>
+              {%- for field in form.errors -%}
+                <li>
+                  {%- if field == 'form' -%}
+                    {{ form.errors.messages[field] }}
+                  {%- else -%}
+                    <a href="#RegisterForm-{{ field }}">
+                      {{ form.errors.translated_fields[field] | capitalize }}
+                      {{ form.errors.messages[field] }}
+                    </a>
+                  {%- endif -%}
+                </li>
+              {%- endfor -%}
+            </ul>
+          {%- endif -%}
+
+          <div class="first-last-name">
+            <div class="first-name-main">
+              <p class="dm-signup__filedtitle text-main-para">First Name<span>*</span>
+              </p>
+              <div class="field">
+                <input
+                  type="text"
+                  name="customer[first_name]"
+                  id="RegisterForm-FirstName"
+                  {% if form.first_name %}
+                  value="{{ form.first_name }}"
+                  {% endif %}
+                  autocomplete="given-name"
+                  placeholder="Enter your name"
+                  required>
+                <label for="RegisterForm-FirstName">
+                  {{ 'Enter your name' }}
+                </label>
+              </div>
+            </div>
+            <div class="last-name-main">
+              <p class="dm-signup__filedtitle text-main-para">Last Name<span>*</span>
+              </p>
+              <div class="field">
+                <input
+                  type="text"
+                  name="customer[last_name]"
+                  id="RegisterForm-LastName"
+                  {% if form.last_name %}
+                  value="{{ form.last_name }}"
+                  {% endif %}
+                  autocomplete="family-name"
+                  placeholder="Enter your name"
+                  required>
+                <label for="RegisterForm-LastName">
+                  {{ 'Enter your name' }}
+                </label>
+              </div>
+            </div>
+          </div>
+          <p class="dm-signup__filedtitle text-main-para">User Name<span>*</span>
+          </p>
+          <div class="field">
+            <input
+              type="text"
+              name="customer[username]"
+              id="RegisterForm-username"
+              {% if form.username %}
+              value="{{ form.username }}"
+              {% endif %}
+              spellcheck="false"
+              autocapitalize="off"
+              autocomplete="username"
+              aria-required="true"
+              {% if form.errors contains 'username' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-username-error"
+              {% endif %}
+              placeholder="Enter you username"
+              required>
+            <label for="RegisterForm-username">
+              {{ 'Enter you username' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'username' -%}
+            <span id="RegisterForm-username-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.username | capitalize }}
+              {{ form.errors.messages.username }}.
+            </span>
+          {%- endif -%}
+
+          <p class="dm-signup__filedtitle text-main-para">Email<span>*</span>
+          </p>
+          <div class="field">
+            <input
+              type="email"
+              name="customer[email]"
+              id="RegisterForm-email"
+              {% if form.email %}
+              value="{{ form.email }}"
+              {% endif %}
+              spellcheck="false"
+              autocapitalize="off"
+              autocomplete="email"
+              aria-required="true"
+              {% if form.errors contains 'email' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-email-error"
+              {% endif %}
+              placeholder="{{ 'customer.register.email' | t }}"
+              required>
+            <label for="RegisterForm-email">
+              {{ 'Enter you email' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'email' -%}
+            <span id="RegisterForm-email-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.email | capitalize }}
+              {{ form.errors.messages.email }}.
+            </span>
+          {%- endif -%}
+          <p class="dm-signup__filedtitle text-main-para">Password<span>*</span>
+          </p>
+          <div class="field">
+            <input
+              type="password"
+              name="customer[password]"
+              id="RegisterForm-password1"
+              class="pswd"
+              aria-required="true"
+              {% if form.errors contains 'password' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-password-error"
+              {% endif %}
+              placeholder="Type your pasword"
+              required>
+            <img
+              class="close-icon  togglePassword"
+              id="eyeicon"
+              data-target="RegisterForm-password1"
+              src="https://cdn.shopify.com/s/files/1/0848/2131/1802/files/hide.png?v=1702978238">
+
+            <label for="RegisterForm-password">
+              {{ 'Type your password' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'password' -%}
+            <span id="RegisterForm-password-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.password | capitalize }}
+              {{ form.errors.messages.password }}.
+            </span>
+          {%- endif -%}
+          <p class="dm-signup__filedtitle text-main-para">Re-enter Password<span>*</span>
+          </p>
+          <div class="field">
+            <input
+              type="password"
+              name="customer[password_confirmation]"
+              class="pswd"
+              id="RegisterForm-password2"
+              aria-required="true"
+              {% if form.errors contains 'password_confirmation' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-password-confirmation-error"
+              {% endif %}
+              placeholder="Re-enter Password"
+              required>
+
+            <img
+              class="close-icon togglePassword"
+              id="eyeicon"
+              data-target="RegisterForm-password2"
+              src="https://cdn.shopify.com/s/files/1/0848/2131/1802/files/hide.png?v=1702978238">
+            <label for="RegisterForm-password-confirmation">
+              {{ 'Type your password' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'password_confirmation' -%}
+            <span id="RegisterForm-password-confirmation-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.password_confirmation | capitalize }}
+              {{ form.errors.messages.password_confirmation }}.
+            </span>
+          {%- endif -%}
+          <p class="dm-signup__filedtitle text-main-para">Phone</p>
+          <div class="field">
+            <input
+              type="tel"
+              name="customer[phone]"
+              id="RegisterForm-phone"
+              {% if form.phone %}
+              value="{{ form.phone }}"
+              {% endif %}
+              aria-required="true"
+              {% if form.errors contains 'phone' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-phone-error"
+              {% endif %}
+              placeholder="Phone ">
+            <label for="RegisterForm-phone">
+              {{ 'Enter phone number' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'phone' -%}
+            <span id="RegisterForm-phone-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.phone | capitalize }}
+              {{ form.errors.messages.phone }}.
+            </span>
+          {%- endif -%}
+
+          <p class="dm-signup__filedtitle text-main-para">Address</p>
+          <div class="field">
+            <input
+              type="text"
+              name="customer[address]"
+              id="RegisterForm-address"
+              {% if form.address %}
+              value="{{ form.address }}"
+              {% endif %}
+              aria-required="true"
+              {% if form.errors contains 'address' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-address-error"
+              {% endif %}
+              placeholder="Enter your address">
+            <label for="RegisterForm-address">
+              {{ 'Enter your address' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'address' -%}
+            <span id="RegisterForm-address-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.address | capitalize }}
+              {{ form.errors.messages.address }}.
+            </span>
+          {%- endif -%}
+          <p class="dm-signup__filedtitle text-main-para">Country</p>
+          <div class="field">
+            <input
+              type="text"
+              name="customer[country]"
+              id="RegisterForm-country"
+              {% if form.country %}
+              value="{{ form.country }}"
+              {% endif %}
+              aria-required="true"
+              {% if form.errors contains 'country' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-country-error"
+              {% endif %}
+              placeholder="Enter your country">
+            <label for="RegisterForm-country">
+              {{ 'Enter your country' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'country' -%}
+            <span id="RegisterForm-country-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.country | capitalize }}
+              {{ form.errors.messages.country }}.
+            </span>
+          {%- endif -%}
+
+          <p class="dm-signup__filedtitle text-main-para">City</p>
+          <div class="field">
+            <input
+              type="text"
+              name="customer[city]"
+              id="RegisterForm-city"
+              {% if form.city %}
+              value="{{ form.city }}"
+              {% endif %}
+              aria-required="true"
+              {% if form.errors contains 'city' %}
+              aria-invalid="true"
+              aria-describedby="RegisterForm-city-error"
+              {% endif %}
+              placeholder="Enter your city">
+            <label for="RegisterForm-city">
+              {{ 'Enter your city' }}
+            </label>
+          </div>
+          {%- if form.errors contains 'city' -%}
+            <span id="RegisterForm-city-error" class="form__message">
+              <svg aria-hidden="true" focusable="false">
+                <use href="#icon-error" />
+              </svg>
+              {{ form.errors.translated_fields.city | capitalize }}
+              {{ form.errors.messages.city }}.
+            </span>
+          {%- endif -%}
+          <div class="first-last-name" id="last-filed">
+            <div class="first-name-main">
+              <p class="dm-signup__filedtitle text-main-para">State</p>
+              <div class="field">
+                <input
+                  type="text"
+                  name="customer[state]"
+                  id="RegisterForm-state"
+                  {% if form.state %}
+                  value="{{ form.state }}"
+                  {% endif %}
+                  aria-required="true"
+                  {% if form.errors contains 'state' %}
+                  aria-invalid="true"
+                  aria-describedby="RegisterForm-state-error"
+                  {% endif %}
+                  placeholder="Enter your state">
+                <label for="RegisterForm-state">
+                  {{ 'Enter your state' }}
+                </label>
+              </div>
+            </div>
+            {%- if form.errors contains 'state' -%}
+              <span id="RegisterForm-state-error" class="form__message">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="#icon-error" />
+                </svg>
+                {{ form.errors.translated_fields.state | capitalize }}
+                {{ form.errors.messages.state }}.
+              </span>
+            {%- endif -%}
+
+            <div class="last-name-main">
+              <p class="dm-signup__filedtitle text-main-para">Zip Code</p>
+              <div class="field">
+                <input
+                  type="text"
+                  name="customer[zip_code]"
+                  id="RegisterForm-zip-code"
+                  {% if form.zip_code %}
+                  value="{{ form.zip_code }}"
+                  {% endif %}
+                  aria-required="true"
+                  {% if form.errors contains 'zip_code' %}
+                  aria-invalid="true"
+                  aria-describedby="RegisterForm-zip-code-error"
+                  {% endif %}
+                  placeholder="Enter your Zip code">
+                <label for="RegisterForm-zip-code">
+                  {{ 'Enter your Zip code' }}
+                </label>
+              </div>
+            </div>
+            {%- if form.errors contains 'zip_code' -%}
+              <span id="RegisterForm-zip-code-error" class="form__message">
+                <svg aria-hidden="true" focusable="false">
+                  <use href="#icon-error" />
+                </svg>
+                {{ form.errors.translated_fields.zip_code | capitalize }}
+                {{ form.errors.messages.zip_code }}.
+              </span>
+            {%- endif -%}
+          </div>
+          <div class="button__center">
+            <button>
+              {{ 'customer.register.submit' | t }}
+            </button>
+          </div>
+        {%- endform -%}
+        <a href="/account/login">
+          <span class="account-text text-main-para">Already have an Account?</span>
+          Login
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "t:sections.main-register.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "t:sections.all.padding.section_padding_heading"
+      },
+      {
+        "type": "text",
+        "id": "login_main_title",
+        "label": "Main Heading",
+        "default": "SAVE TIME NEXT TIME YOU SHOP WITH US."
+      },
+
+      {
+        "type": "text",
+        "id": "login_parah",
+        "label": "Login-Info",
+        "default": "Login to your account to:"
+      },
+
+      {
+        "type": "text",
+        "id": "paragraph",
+        "label": "Paragraph"
+      }, {
+        "type": "richtext",
+        "id": "link",
+        "label": "Link"
+      }, {
+        "type": "text",
+        "id": "singup_access_account",
+        "label": "Access Acount",
+        "default": "Please create your account."
+      }, {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_top",
+        "default": 36
+      }, {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_bottom",
+        "default": 36
+      }
+    ]
+  }
+{% endschema %}
+<script>
+  document.querySelectorAll('.togglePassword').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      let targetId = el.getAttribute('data-target');
+      let password = document.getElementById(targetId);
+      const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+      password.setAttribute('type', type);
+      el.src =
+        type === 'password'
+          ? 'https://cdn.shopify.com/s/files/1/0848/2131/1802/files/hide.png?v=1702978238'
+          : 'https://cdn.shopify.com/s/files/1/0848/2131/1802/files/view.png?v=1702978224'; // Replace with your icon URLs
+    });
+  });
+</script>

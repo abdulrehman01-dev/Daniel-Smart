@@ -1,0 +1,103 @@
+<style>
+  .upc-codes {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .upc-codes .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .upc-codes-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .upc-codes-text-container {
+    padding: unset;
+  }
+
+  .upc-codes-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .upc-codes-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 24px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .upc-codes-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+  }
+
+  @media only screen and (max-width: 767px) {
+    .upc-codes {
+      padding: 20px;
+    }
+
+    .upc-codes .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .upc-codes-container {
+      padding: 20px;
+    }
+
+    .upc-codes-text-container p {
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .acknowledgements-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="upc-codes">
+  {% render 'breadcrumbs' %}
+  <div class="upc-codes-container">
+    <div class="upc-codes-text-container static-pages page-width">
+      {% comment %} <h3>{{ page.title }}</h3> {% endcomment %}
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "UPC COdes",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds UPC Codes",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

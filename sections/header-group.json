@@ -1,0 +1,174 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "FREE SHIPPING ON ALL CONSUMER ORDERS OF $69 OR MORE",
+            "link": ""
+          }
+        },
+        "announcement_zdRx4G": {
+          "type": "announcement",
+          "settings": {
+            "text": "Welcome to our store",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0",
+        "announcement_zdRx4G"
+      ],
+      "settings": {
+        "color_scheme": "scheme-911f0bea-e121-487d-a6d7-792d95c1adf6",
+        "show_line_separator": true,
+        "show_social": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "39d1eb8f-117f-463d-898c-65d17a8c3199": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "MEN'S",
+            "megamenu_image": "shopify:\/\/shop_images\/MEN_S_FACTORY_CUSTOMS.png",
+            "megamenu_image_url": "shopify:\/\/collections\/133",
+            "menu_linklist": "megamenu-men"
+          }
+        },
+        "megamenu_FMHAAz": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "women’s",
+            "megamenu_image": "shopify:\/\/shop_images\/women-s_textile-jackets.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-women"
+          }
+        },
+        "megamenu_zBF6V6": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "Women's",
+            "megamenu_image": "shopify:\/\/shop_images\/WOMEN_S_FASHION.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-fashion"
+          }
+        },
+        "megamenu_RdR6hJ": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "FASHION",
+            "megamenu_image": "shopify:\/\/shop_images\/MEN_S_FASHION.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-fashion"
+          }
+        },
+        "megamenu_eaLpmR": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "MOTORCYCLE GlOVES",
+            "megamenu_image": "shopify:\/\/shop_images\/MOTORCYCLE_GLOVES_0bc3ff17-ea81-424b-bd5c-2c342898c305.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-motorcycle-gloves"
+          }
+        },
+        "megamenu_rmKPCG": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "SAFETY GLOVES",
+            "megamenu_image": "shopify:\/\/shop_images\/safety-gloves_universal-gloves.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-safety-gloves"
+          }
+        },
+        "megamenu_gEUDxT": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "MOTORCYCLE ACCESSORIES",
+            "megamenu_image": "shopify:\/\/shop_images\/motorcycle-accessories_guardian-bells.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-motorcycle-accessories"
+          }
+        },
+        "megamenu_U7Cbka": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "BIKER ACCESSORIES",
+            "megamenu_image": "shopify:\/\/shop_images\/BIKER_BOOT_STRAPS.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-biker-accessories"
+          }
+        },
+        "megamenu_xLzf4Y": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "FAVORITES",
+            "megamenu_image": "shopify:\/\/shop_images\/favorites_new-arrivals.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-favorites"
+          }
+        },
+        "megamenu_hky3Dg": {
+          "type": "megamenu",
+          "settings": {
+            "hande_title": "SHOP BY BRAND",
+            "megamenu_image": "shopify:\/\/shop_images\/shop-by-brand_daniel-smart-leather.png",
+            "megamenu_image_url": "",
+            "menu_linklist": "megamenu-shop-by-brand"
+          }
+        }
+      },
+      "block_order": [
+        "39d1eb8f-117f-463d-898c-65d17a8c3199",
+        "megamenu_FMHAAz",
+        "megamenu_zBF6V6",
+        "megamenu_RdR6hJ",
+        "megamenu_eaLpmR",
+        "megamenu_rmKPCG",
+        "megamenu_gEUDxT",
+        "megamenu_U7Cbka",
+        "megamenu_xLzf4Y",
+        "megamenu_hky3Dg"
+      ],
+      "settings": {
+        "menu": "main-menu",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "background-1",
+        "menu_color_scheme": "background-1",
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "dealer_btn1_text": "Dealer Login",
+        "dealer_btn1_link": "https:\/\/danielsmartmfg.myshopify.com\/account\/login",
+        "dealer_img1": "shopify:\/\/shop_images\/Vector.png",
+        "dealer_btn2_text": "Become a Dealer",
+        "dealer_btn2_link": "https:\/\/danielsmartmfg.myshopify.com\/pages\/dealer-registration",
+        "dealer_img2": "shopify:\/\/shop_images\/Vector_2222.svg",
+        "phone_uppertext": "TOLL-FREE",
+        "phone_lowertext1": "1-877-",
+        "phone_lowertext2": "SMART",
+        "phone_lowertext3": "-10",
+        "account_uppertext": "LOGIN",
+        "account_lowertext": "My Account",
+        "cart_uppertext": "CART",
+        "cart_lowertext": "Total"
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

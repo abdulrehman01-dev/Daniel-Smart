@@ -1,0 +1,80 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "cb6ad04f-091e-46ad-a313-da4a9d0435de": {
+          "type": "link_list",
+          "settings": {
+            "heading": "COMPANY",
+            "menu": "company"
+          }
+        },
+        "43cf93ad-4c7d-4295-bff6-493e25cce0bb": {
+          "type": "link_list",
+          "settings": {
+            "heading": "CUSTOMER SERVICE",
+            "menu": "customer-services"
+          }
+        },
+        "c900f9c8-198c-4e2a-96af-568f32ec97bc": {
+          "type": "link_list",
+          "settings": {
+            "heading": "ACCOUNT",
+            "menu": "account"
+          }
+        },
+        "554a01ab-faf0-473a-9ad5-36d327fc1898": {
+          "type": "link_list",
+          "settings": {
+            "heading": "POLICIES",
+            "menu": "policies"
+          }
+        },
+        "e888b867-ab5d-4a9d-aeff-f1c5c0e4fbc1": {
+          "type": "text",
+          "settings": {
+            "speak_text": "SPEAK TO <br>AN EXPERT",
+            "subtext_number": "<p><a href=\"tel:9121321233\" title=\"tel:9121321233\">1-877-SMART-10<\/a><\/p>",
+            "stay_text": "STAY UP-TO-DATE ON NEW <br> MOTORCYCLE  APPAREL & GREAT DEALS."
+          }
+        },
+        "4bb3b8c8-7910-44bf-9b17-ca1b9db7e74a": {
+          "type": "map",
+          "settings": {
+            "map_location": "<iframe src=\"https:\/\/www.google.com\/maps\/embed?pb=!1m18!1m12!1m3!1d3086.6917309441023!2d-76.53993968834715!3d39.31791067151893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c809ad9e8618ff%3A0xfb9e46105117610a!2sDaniel%20Smart%20Manufacturing%20Inc!5e0!3m2!1sen!2s!4v1702967285413!5m2!1sen!2s\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"><\/iframe>"
+          }
+        }
+      },
+      "block_order": [
+        "cb6ad04f-091e-46ad-a313-da4a9d0435de",
+        "43cf93ad-4c7d-4295-bff6-493e25cce0bb",
+        "c900f9c8-198c-4e2a-96af-568f32ec97bc",
+        "554a01ab-faf0-473a-9ad5-36d327fc1898",
+        "e888b867-ab5d-4a9d-aeff-f1c5c0e4fbc1",
+        "4bb3b8c8-7910-44bf-9b17-ca1b9db7e74a"
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "newsletter_enable": true,
+        "newsletter_heading": "",
+        "enable_follow_on_shop": true,
+        "show_social": false,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": false,
+        "footer_logo": "shopify:\/\/shop_images\/1652382564-new-logo-estw_1.png",
+        "footer_text": "<p>© COPYRIGHT 2023 DANIEL SMART MANUFACTURING. ALL RIGHTS RESERVED.<\/p>",
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

@@ -1,0 +1,152 @@
+<style>
+  .sizing-chart {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .sizing-chart .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .sizing-chart-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: unset;
+  }
+
+  .sizing-chart-text-container {
+    padding: 0 6rem;
+  }
+
+  .sizing-chart-text-container1 .block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 6rem;
+  }
+
+
+  .col .row1 {
+    margin-bottom: 60px;
+  }
+
+  .col .row1 .blocks {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .col .row1 .blocks img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .col .row1 .blocks .sizing-chart-text-container1 {
+    width: 100%;
+  }
+
+  .col .row1 p {
+    text-align: center;
+    font-size: var(--font-size--16);
+    margin-bottom: 25px;
+    font-family: var(--font-main);
+    color: var(--color-black);
+    font-weight: var(--font-weight-bold);
+  }
+
+  @media only screen and (max-width: 767px) {
+    .sizing-chart {
+      padding: 20px;
+    }
+
+    .sizing-chart .breadcrumbs {
+      margin: 0 0 15px;
+    }
+    .sizing-chart-container {
+      padding: 20px;
+    }
+
+    .sizing-chart-text-container {
+      padding: unset;
+    }
+
+    .sizing-chart-text-container1 .block {
+      padding: unset;
+    }
+    .col .row1 {
+      flex-direction: column-reverse;
+      margin-bottom: 15px;
+      gap: 15px;
+    }
+
+    .col .row1 .blocks {
+      width: 100%;
+    }
+
+    .col .row1 img {
+      width: 100%;
+    }
+  }
+
+</style>
+
+<div class="sizing-chart">
+  {% render 'breadcrumbs' %}
+  <div class="sizing-chart-container">
+    <div class="sizing-chart-text-container page-width">
+      <div class="col">
+        <div class="row1">
+          <div class="blocks">
+            <div class="sizing-chart-text-container1">
+              {% for block in section.blocks %}
+                {% if block.type == 'text-with-image1' %}
+                  <div class="block">
+                    <img src="{{ block.settings.image1 | img_url: 'master' }}">
+                    <p>{{ block.settings.text1 }}</p>
+                    <p>{{ block.settings.text2 }}</p>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Sizing Chart",
+    "settings": [],
+    "blocks": [
+      {
+        "name": "Block With Text",
+        "type": "text-with-image1",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image1",
+            "label": "Image"
+          }, {
+            "type": "richtext",
+            "id": "text1",
+            "label": "Text"
+          }, {
+            "type": "richtext",
+            "id": "text2",
+            "label": "Text"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Ds Sizing Chart",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,186 @@
+{{ 'component-card.css' | asset_url | stylesheet_tag }}
+{%- style -%}
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  background-color: {{ section.settings.body_color }};
+  }
+  .catalog-top-content-wrapper {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  }
+  .catalog-top-content-wrapper .catalog-top-content-row {
+  display: flex;
+  justify-content: space-between;
+  }
+
+  .catalog-top-content-wrapper .catalog-top-content-row .catalog-title {
+  color: var(--color-font-secondary);
+  font-size: var(--font-size--30);
+  font-style: var(--font-style-normal);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-normal);
+  letter-spacing: 1.5px;
+  margin: 0;
+  }
+  .catogory-product-grid-container{
+  display: flex;
+  width: 100%;
+  }
+  .catalog-button{
+  max-height: 62px;
+  }
+  .card img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  width: 100%;
+  padding: 10px;
+  }
+  .collection.page-width {
+  width: 100%;
+  }
+  ul.grid.product-grid.grid--2-col-tablet-down.grid--4-col-desktop {
+  width: 100%;
+  }
+
+  .card.card--standard.card--media {
+  width: 100%;
+  }
+  .grid__item .card-wrapper .card--standard .card__content .card__information.catalog-card-title{
+  padding:9px 11px 27px 11px;
+  }
+
+  @media(max-width: 420px ){
+  .catalog-top-content-wrapper .catalog-top-content-row .catalog-title{
+  font-size: var(--font-size--24);
+  letter-spacing:unset;
+  }
+  .grid__item .card-wrapper .card--standard .card__content .card__information.catalog-card-title{
+  padding:12px 8px 12px 8px;
+  }
+  .catogory-product-grid-container .card__content .card__information.catalog-card-title .card__heading {
+  font-size: var(--font-size--11);
+  }
+  .catalog-top-content-wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  }
+  }
+
+  @media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  }
+{%- endstyle -%}
+<div class="section-{{ section.id }}-padding">
+  <div class="page-width">
+    {% render 'breadcrumbs' %}
+  </div>
+  <div class="catalog-top-content-wrapper page-width">
+    <div class="catalog-top-content-row">
+      <h1 class="catalog-title">
+        {{ page.title }}
+      </h1>
+    </div>
+  </div>
+
+  {% assign categoryPageData = page.metafields.custom.category_data.value.category_landing_page.value %}
+
+  <div class="catogory-product-grid-container">
+    <div class="collection page-width">
+      <ul
+        class="grid product-grid grid--{{ section.settings.columns_mobile }}-col-tablet-down grid--{{ section.settings.columns_desktop }}-col-desktop"
+      >
+        {% for block in categoryPageData %}
+          <li class="grid__item scroll-trigger animate--slide-in">
+            <div class="card-wrapper product-card-wrapper underline-links-hover">
+              <div class="card card--standard card--media" style="--ratio-percent: 100%;">
+                <img src="{{ block.image.value | img_url: 'master' }}" alt="">
+                <div class="card__content">
+                  <div class="card__information catalog-card-title">
+                    <h3 class="card__heading h5">{{ block.category_title }}</h3>
+                  </div>
+                  <a
+                    href="{{ block.link   }}"
+                    class="quick-add__submit catalog-button button button--full-width button--secondary"
+                  >
+                    <span>Shop Now</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "category landing",
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 4,
+      "label": "t:sections.main-collection-product-grid.settings.columns_desktop.label"
+    },
+    {
+      "type": "color",
+      "id": "body_color",
+      "label": "Body color",
+      "default": "#F5F5F5"
+    },
+
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "default": "2",
+      "label": "t:sections.main-collection-product-grid.settings.columns_mobile.label",
+      "options": [
+        {
+          "value": "1",
+          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__1.label"
+        },
+        {
+          "value": "2",
+          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__2.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "category landing",
+      "category": "custom content"
+    }
+  ]
+}
+{% endschema %}

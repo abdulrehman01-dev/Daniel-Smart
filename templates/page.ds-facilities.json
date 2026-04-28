@@ -1,0 +1,102 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ef76785f-e14b-41aa-ac7d-4bcb2a8f8cfe": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "Our facilities",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "b2c39aaa-9106-4408-a07e-9ff653674144": {
+      "type": "ds-facilities",
+      "blocks": {
+        "6e8e7651-a9e7-4d04-9647-cea73403fbe4": {
+          "type": "image-1",
+          "settings": {
+            "col1-image": "shopify:\/\/shop_images\/c1.jpg"
+          }
+        },
+        "29971bf5-fc40-4e93-8826-c339376e564e": {
+          "type": "image-1",
+          "settings": {
+            "col1-image": "shopify:\/\/shop_images\/c3.jpg"
+          }
+        },
+        "b4797974-b0e2-4b19-a87a-be02fde21bc8": {
+          "type": "image-1",
+          "settings": {
+            "col1-image": "shopify:\/\/shop_images\/c5.jpg"
+          }
+        },
+        "07aa9c97-e745-4bbd-8267-2b95af5a3d52": {
+          "type": "image-1",
+          "settings": {
+            "col1-image": "shopify:\/\/shop_images\/c7.jpg"
+          }
+        },
+        "6588b73d-bced-4ac8-bd71-98ce7426c790": {
+          "type": "image-2",
+          "settings": {
+            "col2-image": "shopify:\/\/shop_images\/c2.jpg"
+          }
+        },
+        "919ae83f-3b78-43cf-b45c-dbf96d09332b": {
+          "type": "image-2",
+          "settings": {
+            "col2-image": "shopify:\/\/shop_images\/c4.jpg"
+          }
+        },
+        "26b72321-fa8e-4f91-8ca1-5b51d421471f": {
+          "type": "image-2",
+          "settings": {
+            "col2-image": "shopify:\/\/shop_images\/c6.jpg"
+          }
+        },
+        "12b782af-daf2-45eb-8ab9-a41b3adba23c": {
+          "type": "image-2",
+          "settings": {
+            "col2-image": "shopify:\/\/shop_images\/c8.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "6e8e7651-a9e7-4d04-9647-cea73403fbe4",
+        "29971bf5-fc40-4e93-8826-c339376e564e",
+        "b4797974-b0e2-4b19-a87a-be02fde21bc8",
+        "07aa9c97-e745-4bbd-8267-2b95af5a3d52",
+        "6588b73d-bced-4ac8-bd71-98ce7426c790",
+        "919ae83f-3b78-43cf-b45c-dbf96d09332b",
+        "26b72321-fa8e-4f91-8ca1-5b51d421471f",
+        "12b782af-daf2-45eb-8ab9-a41b3adba23c"
+      ],
+      "settings": {
+        "text1": "Our Facilities",
+        "text2": "WAREHOUSE & HEADQUARTERS:",
+        "text3": "Located in Baltimore, Maryland, USA, are Daniel Smart Manufacturing Inc.'s Distribution centers and hub for all shipments and customer service needs. Both facilities are approx. 75,000 square feet, with climate control and high-class garment hanging system. These facilities are staffed with true professionals to ensure that all of the customers' needs are met, and ensure we have the best Standard Operating Procedures within the facilities to maintain an organized and efficient environment."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ef76785f-e14b-41aa-ac7d-4bcb2a8f8cfe",
+    "b2c39aaa-9106-4408-a07e-9ff653674144"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "c52c46ce-ec17-4b0e-9b4b-fbcbd60111b0": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "disclaimer",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "80d12e9e-5e20-4549-bd07-7d9af0af90c3": {
+      "type": "ds-disclaimer",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "c52c46ce-ec17-4b0e-9b4b-fbcbd60111b0",
+    "80d12e9e-5e20-4549-bd07-7d9af0af90c3"
+  ]
+}

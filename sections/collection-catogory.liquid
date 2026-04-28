@@ -1,0 +1,170 @@
+<style>
+  .ds__brand_collection_sub_nav {
+    background: #fdfdfd;
+    text-align: center;
+    overflow-x: auto; /* Enable horizontal scrollbar */
+    white-space: nowrap; /* Prevent line breaks for inline items */
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  .ds__brand_collection_sub_nav::-webkit-scrollbar {
+    height: 3px;
+  }
+
+  .ds__brand_collection_sub_nav::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .ds__brand_collection_sub_nav::-webkit-scrollbar-thumb {
+    background: #555;
+  }
+
+  .ds__brand_collection_sub_nav::-webkit-scrollbar-thumb:hover {
+    background: #111;
+  }
+
+  .ds__brand_collection_sub_nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .ds__brand_collection_sub_nav .catogory-navbar-items {
+    overflow-x: auto;
+    white-space: nowrap;
+    display: flex;
+  }
+
+  .ds__brand_collection_sub_nav li {
+    margin: 0;
+  }
+
+  .ds__brand_collection_sub_nav a {
+    color: #000;
+    text-decoration: none;
+    padding: 10px 12px;
+    display: inline-block;
+    color: #525252;
+    font-family: Arial;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .ds__brand_collection_sub_nav_breadcrumbs {
+    background: #E8E8E8;
+    justify-content: center;
+  }
+
+  .navbar .shop-text {
+    color: #000;
+    font-family: Arial;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    display: flex;
+    padding-right: 15px;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #e8e8e8;
+  }
+
+  nav.breadcrumbs {
+    padding: 40px 0px;
+    margin: unset;
+  }
+
+  .collection-with-breadcrumbs .breadcrumbs {
+    display: none;
+  }
+
+  @media screen and (max-width: 768px) {
+    .ds__brand_collection_sub_nav ul  {
+      flex-direction: column;
+      align-items: flex-start;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    nav.breadcrumbs {
+    padding: 20px 0px;
+    margin: unset;
+    }
+
+
+    .ds__brand_collection_sub_nav li {
+      margin-bottom: 0;
+    }
+
+    .ds__brand_collection_sub_nav .shop-text {
+      padding: 20px 0 10px;
+      border-right: none;
+    }
+
+    .ds__brand_collection_sub_nav a {
+      font-weight: 500;
+      font-size: 12px;
+      padding: 10px 0px;
+    }
+    .ds__brand_collection_sub_nav .catogory-navbar-items{
+      flex-direction: column;
+      align-items: flex-start;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+  }
+</style>
+
+<div class="ds__brand_collection_sub_nav_breadcrumbs">
+  <div class="page-width">
+    {% render 'breadcrumbs' %}
+  </div>
+</div>
+
+<div class="ds__brand_collection_sub_nav">
+  <div class="page-width">
+    <ul class="navbar">
+      <div class="shop-text">SHOP BY CATEGORY</div>
+      <div class="catogory-navbar-items">
+        {% for block in section.blocks %}
+          <li>
+            <a href="{{ block.settings.link_url }}">{{ block.settings.link_text }}</a>
+          </li>
+        {% endfor %}
+      </div>
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Custom Navbar",
+  "presets": [
+    {
+      "name": "Custom-Navigation",
+      "category": "Custom"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "sub-navigation",
+      "name": "Sub Navigation",
+      "settings": [
+        {
+          "id": "link_url",
+          "type": "url",
+          "label": "URL link"
+        },
+        {
+          "id": "link_text",
+          "type": "text",
+          "label": "Link text"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

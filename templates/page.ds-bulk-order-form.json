@@ -1,0 +1,80 @@
+{
+  "sections": {
+    "main": {
+      "type": "ds-bulk-order-form",
+      "blocks": {
+        "order_form_BqcQBD": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_TE3KEJ": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_wPfq7M": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_bPFXL6": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_rjLXM4": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_4ddEbR": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_mnqBkr": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_kkichQ": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_7ATiAc": {
+          "type": "order-form",
+          "settings": {
+          }
+        },
+        "order_form_TpXeUH": {
+          "type": "order-form",
+          "settings": {
+          }
+        }
+      },
+      "block_order": [
+        "order_form_BqcQBD",
+        "order_form_TE3KEJ",
+        "order_form_wPfq7M",
+        "order_form_bPFXL6",
+        "order_form_rjLXM4",
+        "order_form_4ddEbR",
+        "order_form_mnqBkr",
+        "order_form_kkichQ",
+        "order_form_7ATiAc",
+        "order_form_TpXeUH"
+      ],
+      "settings": {
+        "heading": "QUICK ORDER FORM IS ONLY USABLE WHEN YOU ARE LOGGED IN WITH AN ACTIVE ACCOUNT.",
+        "detail_1": "<p>Enter the style number (Catalog ID), hyphen, and size, e.g. DS730-XL.<\/p>",
+        "detail_2": "<p>You will be charged according to your contract pricing.<\/p>",
+        "detail_3": "<p>Simply <strong>enter the catalog id and the quantity<\/strong> of the items you want, then use the button below to \"Add Items to Cart\".<\/p>"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

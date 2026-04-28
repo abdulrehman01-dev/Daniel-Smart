@@ -1,0 +1,70 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ds_sizing_chart_UMEL6T": {
+      "type": "ds-sizing-chart",
+      "blocks": {
+        "text_with_image1_XeBNPd": {
+          "type": "text-with-image1",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/1.svg",
+            "text1": "<p>Helpful Tips:<br\/>1. All measurements are inches. The measurements are of the garment only and not of a human's body. Please use this chart as a guide only.<br\/>2. ⁠Note: If you plan on wearing heavy layers underneath our jackets\/vests,  make sure to the measure the sizes with layers on.<br\/>3. ⁠If your measurements fall between sizes, we suggest that you size up for a better fit.<br\/>4. ⁠If your belly is bigger than your chest, go with your belly size.<\/p>",
+            "text2": "<p>Note: If you plan on wearing a heavy layers underneath our jackets\/vests, make sure to measure the sizes with the layers on.<\/p>"
+          }
+        },
+        "text_with_image1_6cfJEq": {
+          "type": "text-with-image1",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/2.svg",
+            "text1": "<p>Note: If you plan on wearing a heavy layers underneath our jackets\/vests, make sure to measure the sizes with the layers on.<\/p>",
+            "text2": ""
+          }
+        },
+        "text_with_image1_YfmDUP": {
+          "type": "text-with-image1",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/3_809081a2-78e5-44ba-9714-2a8287bd9d06.svg",
+            "text1": "",
+            "text2": ""
+          }
+        },
+        "text_with_image1_kqH48W": {
+          "type": "text-with-image1",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/4.svg",
+            "text1": "<p>Helpful Tips:<br\/>1. All measurements are inches. The measurements are of the garment only and not of a human's body. Please use this chart as a guide only.<br\/>2. ⁠Note: If you plan on wearing heavy layers underneath our jackets\/vests,  make sure to the measure the sizes with layers on.<br\/>3. ⁠If your measurements fall between sizes, we suggest that you size up for a better fit.<br\/>4. ⁠If your thigh measurements are bigger than your waist, go with the thigh measurement.<\/p>",
+            "text2": ""
+          }
+        },
+        "text_with_image1_KQ7qUm": {
+          "type": "text-with-image1",
+          "settings": {
+            "image1": "shopify:\/\/shop_images\/5_ef3397a1-bad3-4f7d-8fac-4b9f99074416.svg",
+            "text1": "",
+            "text2": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_with_image1_XeBNPd",
+        "text_with_image1_6cfJEq",
+        "text_with_image1_YfmDUP",
+        "text_with_image1_kqH48W",
+        "text_with_image1_KQ7qUm"
+      ],
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ds_sizing_chart_UMEL6T"
+  ]
+}

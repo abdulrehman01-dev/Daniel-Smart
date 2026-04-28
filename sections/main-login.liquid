@@ -1,0 +1,613 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  .main-banner {
+    background-image: url("https://cdn.shopify.com/s/files/1/0848/2131/1802/files/a52fa7c4eb_1.jpg?v=1702660698");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+  }
+  .main-banner.dm-login__container .dm-login__loginWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 1340px;
+  }
+
+  .main-left-section,
+  .main-right-section {
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+  }
+
+  .button__center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-right-section {
+    background-color: var(--color-white);
+    border-radius: 0 5px 5px 0;
+    border: 1px solid rgba(220, 220, 220, 0.60);
+  }
+
+  .main-left-section {
+    background-color: var(--secondary-background);
+    border-radius: 5px 0 0 5px;
+  }
+
+
+  .dm-login__text ul li {
+    line-height: var(--line-height--normal);
+  }
+  .main-left-inner-section {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    margin: 0 auto;
+    padding: 0 35px;
+  }
+
+  .text-main-para.dm-login__text p {
+    margin-top: 25px;
+    margin-bottom: 20px;
+  }
+
+  .main-right-inner-section {
+    padding: 115px 90px;
+    text-align: left;
+  }
+  .main-right-inner-section .text-main-heading {
+    font-size: var(--font-size--30);
+  }
+  .field__label,
+  .customer .field label {
+    font-size: 14px;
+  }
+  .filed-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+
+  .main-right-inner-section button {
+    margin: 44px 0 19px;
+    border-radius: 15px;
+    background: var(--color-orange);
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    font-weight: 700;
+    max-width: 440px;
+    width: 100%;
+    padding: 14px;
+  }
+
+
+  .login a {
+    text-decoration: none;
+    color: var(--color-orange);
+    font-size: 16px;
+  }
+  .account-text {
+    color: black;
+  }
+
+  .close-icon {
+    position: absolute;
+    cursor: pointer;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 16px;
+    width: 16px;
+    opacity: 0.8;
+  }
+
+
+  .login a {
+    text-decoration: none;
+    color: var(--color-orange);
+    font-size: 16px;
+  }
+  .account-text {
+    color: black;
+  }
+
+  .close-icon {
+    position: absolute;
+    cursor: pointer;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 16px;
+    width: 16px;
+    opacity: 0.8;
+  }
+
+
+  .underlined-link:hover,
+  .customer a:hover,
+  .inline-richtext a:hover {
+    color: var(--color-orange);
+  }
+  .text-main-para p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .tooltip {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 32px;
+  }
+
+  .svg-container:hover .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+  }
+  .svg-container {
+    cursor: pointer;
+  }
+
+  .tooltip-text {
+    position: absolute;
+    bottom: 75%;
+    font-size: 10px;
+    left: 98%;
+    transform: translateX(-50%);
+    padding: 5px 7px;
+    background-color: var(--color-orange);
+    color: var(--color-white);
+    border-radius: 5px;
+    white-space: nowrap;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s
+    , visibility 0.3s;
+  }
+
+  .tooltip-text::before {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+  }
+
+  .main-left-inner-section ul li:last-child {
+    padding-bottom: 0;
+  }
+  .dm-login__heading {
+    margin: 0;
+  }
+  h2.text-main-heading.dm-login__fromheading {
+    margin-bottom: 12px;
+    margin-top: 0;
+  }
+  .button__center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 1024px) {
+    .customer.login.section-{{ section.id }}-padding {
+      flex-direction: column;
+      align-items: center;
+    }
+    .main-left-section,
+    .main-right-section {
+      width: 75%;
+    }
+    .main-right-inner-section,
+    .main-left-inner-section {
+      padding: 50px;
+      text-align: left;
+    }
+    .text-main-heading,
+    .main-right-inner-section .text-main-heading {
+      font-size: var(--font-size--25);
+    }
+    .main-left-section {
+      border-radius: 5px 5px 0 0;
+    }
+    .main-right-section {
+      border-radius: 0 0 5px 5px;
+    }
+  }
+  @media (max-width: 724px) {
+    .text-main-para p {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      align-items: baseline;
+    }
+    .main-right-inner-section,
+    .main-left-inner-section {
+      padding: 15px;
+      text-align: left;
+    }
+    .main-left-section,
+    .main-right-section {
+      width: 95%;
+    }
+    label#label-font {
+      font-size: small;
+    }
+    .main-left-inner-section {
+      text-align: left: }
+  }
+  @media(max-width: 420px ) {
+    .text-main-heading,
+    .main-right-inner-section .text-main-heading {
+      font-size: var(--font-size--18);
+    }
+    .text-main-para.dm-login__text p {
+      margin-top: 15px;
+      margin-bottom: 10px;
+    }
+    .tooltip {
+      margin-top: 0;
+    }
+    .main-right-inner-section button {
+      margin: 20px 0 19px;
+    }
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="main-banner dm-login__container">
+  <div class="dm-login__loginWrapper customer login section-{{ section.id }}-padding page-width">
+    <div class="main-left-section dm-login__left-section-Wrapper">
+      <div class="main-left-inner-section dm-login__left-section">
+        <h2 class="text-main-heading dm-login__heading">{{ section.settings.login_main_title }}</h2>
+        <div class="text-main-para dm-login__text">
+          {{ section.settings.paragraph }}
+        </div>
+      </div>
+    </div>
+    <div class="main-right-section dm-login__right-section-Wrapper">
+      <div class="main-right-inner-section dm-login__right-section">
+        <h2 class="text-main-heading dm-login__fromheading">Welcome back!</h2>
+        <h1 id="recover" tabindex="-1">
+          {{ 'customer.recover_password.title' | t }}
+        </h1>
+        <div>
+          <p>
+            {{ 'customer.recover_password.subtext' | t }}
+          </p>
+
+          {%- form 'recover_customer_password' -%}
+            {% assign recover_success = form.posted_successfully? %}
+            <div class="field">
+              <input
+                type="email"
+                value=""
+                name="email"
+                id="RecoverEmail"
+                autocorrect="off"
+                autocapitalize="off"
+                autocomplete="email"
+                {% if form.errors %}
+                aria-invalid="true"
+                aria-describedby="RecoverEmail-email-error"
+                autofocus
+                {% endif %}
+                placeholder="{{ 'customer.login_page.email' | t }}">
+              <label for="RecoverEmail">
+                {{ 'customer.login_page.email' | t }}
+              </label>
+            </div>
+            {%- if form.errors -%}
+              <small id="RecoverEmail-email-error" class="form__message">
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 13 13">
+                  <circle
+                    cx="6.5"
+                    cy="6.50049"
+                    r="5.5"
+                    stroke="white"
+                    stroke-width="2" />
+                  <circle
+                    cx="6.5"
+                    cy="6.5"
+                    r="5.5"
+                    fill="#EB001B"
+                    stroke="#EB001B"
+                    stroke-width="0.7" />
+                  <path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white" />
+                  <path
+                    d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z"
+                    fill="white"
+                    stroke="#EB001B"
+                    stroke-width="0.7">
+                </svg>
+                {{ form.errors.messages.form }}
+              </small>
+            {%- endif -%}
+            <div class="button__center">
+              <button>
+                {{ 'customer.login_page.submit' | t }}
+              </button>
+            </div>
+
+
+            <a href="#login">
+              {{ 'customer.login_page.cancel' | t }}
+            </a>
+          {%- endform -%}
+        </div>
+
+        <h1 class=" text-main-para">
+          {{ section.settings.login_access_account }}
+        </h1>
+        <div>
+          {%- if recover_success == true -%}
+            <h3
+              class="form__message"
+              tabindex="-1"
+              autofocus>
+              <svg
+                aria-hidden="true"
+                focusable="false"
+                viewBox="0 0 13 13">
+                <path
+                  d="M6.5 12.35C9.73087 12.35 12.35 9.73086 12.35 6.5C12.35 3.26913 9.73087 0.65 6.5 0.65C3.26913 0.65 0.65 3.26913 0.65 6.5C0.65 9.73086 3.26913 12.35 6.5 12.35Z"
+                  fill="#428445"
+                  stroke="white"
+                  stroke-width="0.7" />
+                <path d="M5.53271 8.66357L9.25213 4.68197" stroke="white" />
+                <path d="M4.10645 6.7688L6.13766 8.62553" stroke="white">
+              </svg>
+              {{ 'customer.recover_password.success' | t }}
+            </h3>
+          {%- endif -%}
+          {%- form 'customer_login'
+            , novalidate: 'novalidate' -%}
+            {%- if form.errors -%}
+              <h2
+                class="form__message"
+                tabindex="-1"
+                autofocus>
+                <span class="visually-hidden">{{ 'accessibility.error' | t }}</span>
+                <svg
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 0 13 13">
+                  <circle
+                    cx="6.5"
+                    cy="6.50049"
+                    r="5.5"
+                    stroke="white"
+                    stroke-width="2" />
+                  <circle
+                    cx="6.5"
+                    cy="6.5"
+                    r="5.5"
+                    fill="#EB001B"
+                    stroke="#EB001B"
+                    stroke-width="0.7" />
+                  <path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white" />
+                  <path
+                    d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z"
+                    fill="white"
+                    stroke="#EB001B"
+                    stroke-width="0.7">
+                </svg>
+                {{ 'templates.contact.form.error_heading' | t }}
+              </h2>
+              {{ form.errors | default_errors }}
+            {%- endif -%}
+            <div class="tooltip text-main-para">
+              <p class="dm-login__filedtitle">E-mail or phone number</p>
+
+              {% if section.settings.show_tooltip == true %}
+                <div class="svg-container">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none">
+                    <g clip-path="url(#clip0_394_2471)">
+                      <path
+                        d="M7.99967 4.00016V5.3335M7.99967 14.6668C11.6817 14.6668 14.6663 11.6822 14.6663 8.00016C14.6663 4.31816 11.6817 1.3335 7.99967 1.3335C4.31767 1.3335 1.33301 4.31816 1.33301 8.00016C1.33301 11.6822 4.31767 14.6668 7.99967 14.6668ZM7.99967 6.66683V12.0002V6.66683Z"
+                        stroke="#455360"
+                        stroke-width="1.33333" />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_394_2471">
+                        <rect
+                          width="16"
+                          height="16"
+                          fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <div class="tooltip-text">{{ section.settings.tooltip_text }}</div>
+                </div>
+              {% endif %}
+            </div>
+
+            <div class="field">
+              <input
+                type="email"
+                name="customer[email]"
+                id="CustomerEmail"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="off"
+                {% if form.errors contains 'form' %}
+                aria-invalid="true"
+                {% endif %}
+                placeholder="{{ 'customer.login_page.email' | t }}">
+              <label for="CustomerEmail" id="label-font">
+                {{ 'customer.login_page.email' | t }}
+              </label>
+            </div>
+
+            {%- if form.password_needed -%}
+              <p class="dm-login__filedtitle">Password</p>
+              <div class="field">
+                <input
+                  type="password"
+                  value=""
+                  name="customer[password]"
+                  id="CustomerPassword"
+                  autocomplete="current-password"
+                  {% if form.errors contains 'form' %}
+                  aria-invalid="true"
+                  {% endif %}
+                  placeholder="{{ 'customer.login_page.password' | t }}">
+
+                <img
+                  class="close-icon"
+                  id="eyeicon"
+                  src="https://cdn.shopify.com/s/files/1/0848/2131/1802/files/hide.png?v=1702978238">
+
+                <label for="CustomerPassword" id="label-font">
+                  {{ 'customer.login_page.password' | t }}
+                </label>
+              </div>
+
+              <a href="#recover">
+                {{ 'customer.login_page.forgot_password' | t }}
+              </a>
+            {%- endif -%}
+            <div class="button__center">
+              <button>
+                {{ 'customer.login_page.sign_in' | t }}
+              </button>
+            </div>
+
+            <a href="{{ routes.account_register_url }}">
+              {{ 'customer.login_page.create_account' | t }}
+            </a>
+          {%- endform -%}
+        </div>
+
+        {%- if shop.checkout.guest_login -%}
+          <div>
+            <hr>
+            <h2>{{ 'customer.login_page.guest_title' | t }}</h2>
+
+            {%- form 'guest_login' -%}
+              <button>
+                {{ 'customer.login_page.guest_continue' | t }}
+              </button>
+            {%- endform -%}
+          </div>
+        {%- endif -%}
+        <a href="/account/register">
+          <span class="account-text text-main-para">Don't have an account?</span>
+          Sign Up
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "t:sections.main-login.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Custom Text 123"
+      },
+
+      {
+        "type": "text",
+        "id": "login_main_title",
+        "label": "Main Heading",
+        "default": "LOGIN TO YOUR ACCOUNT"
+      },
+      {
+        "type": "text",
+        "id": "login_access_account",
+        "label": "Access Acount",
+        "default": "Please login to access your account."
+      },
+
+      {
+        "type": "text",
+        "id": "login_parah",
+        "label": "Login-Info",
+        "default": "Login to your account to:"
+      }, {
+        "type": "richtext",
+        "id": "paragraph",
+        "label": "Paragraph"
+      }, {
+        "type": "checkbox",
+        "id": "show_tooltip",
+        "label": "Show Tooltip",
+        "default": true
+      }, {
+        "type": "text",
+        "id": "tooltip_text",
+        "label": "Enter Tooltip Text",
+        "default": "Your Tooltip Text"
+      }, {
+        "type": "header",
+        "content": "t:sections.all.padding.section_padding_heading"
+      }, {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_top",
+        "default": 36
+      }, {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "label": "t:sections.all.padding.padding_bottom",
+        "default": 36
+      }
+    ]
+  }
+{% endschema %}
+<script>
+  let eyeicon = document.querySelector('#eyeicon');
+  let password = document.querySelector('#CustomerPassword');
+  
+  eyeicon.onclick = function () {
+    if (password.type == 'password') {
+      password.type = 'text';
+      eyeicon.src = 'https://cdn.shopify.com/s/files/1/0848/2131/1802/files/view.png?v=1702978224';
+    } else {
+      password.type = 'password';
+      eyeicon.src = 'https://cdn.shopify.com/s/files/1/0848/2131/1802/files/hide.png?v=1702978238';
+    }
+  };
+</script>

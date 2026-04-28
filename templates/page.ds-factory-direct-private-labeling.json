@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "5df34008-eb8d-41da-a853-779dae611154": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "FACTORY DIRECT PRIVATE LABELING",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "6936de87-94a5-4924-b691-3d883c39769f": {
+      "type": "ds-factory-direct-private-labeling",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "5df34008-eb8d-41da-a853-779dae611154",
+    "6936de87-94a5-4924-b691-3d883c39769f"
+  ]
+}

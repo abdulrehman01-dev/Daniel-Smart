@@ -1,0 +1,532 @@
+<style>
+  @media (max-width: 990px) {
+    .menu-drawer__inner-container {
+      background-color: var(--secondary-background);
+      height: auto;
+    }
+    .menu-drawer__inner-container .header-dealer {
+      border-bottom: 1px solid rgba(82, 82, 82, 0.15);
+    }
+    .menu-drawer__inner-container .header-dealer .header-ds-dealer {
+      padding-left: 23px;
+    }
+    .menu-drawer__inner-container .header-ds-dealer .header-ds-sub-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin: 20px 0;
+    }
+    .menu-drawer__inner-container .header-ds-dealer .header-ds-sub-row:last-child {
+      margin-bottom: 15px;
+    }
+    .menu-drawer__inner-container .header-ds-dealer .header-ds-sub-row svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .menu-drawer__inner-container .header-ds-dealer .header__icon--phone .heading {
+      font-size: var(--font-size--14);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height--normal);
+      font-style: var(--font-style-normal);
+      color: var(--color-font-secondary-black);
+      margin-top: -2px;
+    }
+    .menu-drawer__inner-container .header-ds-dealer .header__icon--phone .sub-heading {
+      font-size: var(--font-size--14);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height--normal);
+      font-style: var(--font-style-normal);
+      color: var(--color-font-secondary-black);
+      margin-top: -2px;
+    }
+    .menu-drawer__inner-container .header-ds-dealer .header__icon--phone .clr-change {
+      color: var(--color-orange);
+    }
+
+    .menu-drawer__inner-container .menu-drawer__navigation-container .menu-drawer__navigation {
+      padding-bottom: 0;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation-container .menu-drawer__utility-links {
+      background-color: transparent;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation .menu-drawer__menu li {
+      border-bottom: 1px solid rgba(82, 82, 82, 0.15);
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation .menu-drawer__menu li .menu-drawer__submenu{
+      background-color: var(--secondary-background);
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation .menu-drawer__menu li:last-child {
+      border-bottom: none;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation .menu-drawer__menu li .menu-drawer__menu-item {
+      background: transparent;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 20px 20px 24px;
+      text-transform: uppercase;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation .menu-drawer__menu li .menu-drawer__menu-item p {
+      color: var(--color-font-secondary);
+      font-size: var(--font-size--15);
+      font-style: normal;
+      font-weight: var(--font-weight-normal);
+      line-height: normal;
+    }
+
+    .menu-drawer__inner-container .menu-drawer__navigation-container .cstm-menu-wrapper-mbl {
+      padding-left: 24px;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation-container .cstm-menu-wrapper-mbl .heading {
+      color: var(--color-font-secondary);
+      font-size: var(--font-size--20);
+      font-style: normal;
+      font-weight: var(--font-weight-bold);
+      line-height: normal;
+      padding: 7px 0;
+    }
+    .menu-drawer__inner-container .menu-drawer__navigation-container .cstm-menu-wrapper-mbl .list-unstyled li {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(82, 82, 82, 0.15);
+    }
+    .menu-drawer__inner-container
+      .menu-drawer__navigation-container
+      .cstm-menu-wrapper-mbl
+      .list-unstyled
+      li
+      .link.link--text.list-menu__item {
+      color: var(--color-font-secondary);
+      font-size: var(--font-size--15);
+      font-style: normal;
+      font-weight: var(--font-weight-normal);
+      line-height: normal;
+    }
+    .menu-drawer__inner-container .cstm-menu-wrapper-mbl .list-unstyled li:last-child {
+      border-bottom: none;
+    }
+
+    .menu-drawer__inner-container .cstm-menu-wrapper-mbl .list-unstyled li .link.link--text.list-menu__item {
+      padding: 0;
+    }
+
+    .menu-drawer__inner-container .menu-drawer__navigation-container .header-dealer .header-social-icons {
+      padding-bottom: 10px;
+    }
+    .menu-drawer__inner-container .menu-drawer__menu li .menu-drawer__close-button {
+      gap: 10px;
+      background-color: transparent;
+    }
+    .menu-drawer__inner-container .menu-drawer__menu li .menu-drawer__close-button p {
+      color: var(--color-font-secondary);
+      font-size: var(--font-size--15);
+      font-style: normal;
+      font-weight: var(--font-weight-normal);
+      line-height: normal;
+    }
+    .menu-drawer__inner-container .menu-drawer__menu li .menu-drawer__close-button svg {
+      transform: rotate(180deg);
+      max-width: 9px;
+    }
+  }
+</style>
+{% comment %}
+  Renders a header drawer menu for mobile and desktop.
+
+  Usage:
+  {% render 'header-drawer' %}
+{% endcomment %}
+
+<header-drawer data-breakpoint="{% if section.settings.menu_type_desktop == 'drawer' %}desktop{% else %}tablet{% endif %}">
+  <details id="Details-menu-drawer-container" class="menu-drawer-container">
+    <summary
+      class="header__icon header__icon--menu header__icon--summary link focus-inset"
+      aria-label="{{ 'sections.header.menu' | t }}"
+    >
+      <span>
+        {% render 'icon-hamburger' %}
+        {% comment  %} 
+        {% render 'icon-close' %}
+      {% endcomment %}
+      </span>
+    </summary>
+    <div id="menu-drawer" class="gradient menu-drawer motion-reduce color-{{ section.settings.menu_color_scheme }}">
+      <div class="menu-drawer__inner-container">
+        <div class="menu-drawer__navigation-container">
+          <nav class="menu-drawer__navigation">
+            <ul class="menu-drawer__menu has-submenu list-menu" role="list">
+              {%- for link in section.settings.menu.links -%}
+                <li>
+                  {%- if link.links != blank -%}
+                    <details id="Details-menu-drawer-menu-item-{{ forloop.index }}">
+                      <summary
+                        id="HeaderDrawer-{{ link.handle }}"
+                        class="menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.child_active %} menu-drawer__menu-item--active{% endif %}"
+                      >
+                        <p>{{ link.title | escape }}</p>
+                        {% render 'menu-icon-arrow' %}
+                        {% render 'icon-caret' %}
+                      </summary>
+                      <div
+                        id="link-{{ link.handle | escape }}"
+                        class="menu-drawer__submenu has-submenu gradient motion-reduce"
+                        tabindex="-1"
+                      >
+                        <div class="menu-drawer__inner-submenu">
+                          <button class="menu-drawer__close-button link link--text focus-inset" aria-expanded="true">
+                            {% render 'menu-icon-arrow' %}
+                            <p>
+                              {{ link.title | escape }}
+                            </p>
+                          </button>
+                          <ul class="menu-drawer__menu list-menu" role="list" tabindex="-1">
+                            {%- for childlink in link.links -%}
+                              <li>
+                                {%- if childlink.links == blank -%}
+                                  <a
+                                    id="HeaderDrawer-{{ link.handle }}-{{ childlink.handle }}"
+                                    href="{{ childlink.url }}"
+                                    class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if childlink.current %} menu-drawer__menu-item--active{% endif %}"
+                                    {% if childlink.current %}
+                                      aria-current="page"
+                                    {% endif %}
+                                  >
+                                    <p>
+                                      {{ childlink.title | escape }}
+                                    </p>
+                                  </a>
+                                {%- else -%}
+                                  <details id="Details-menu-drawer-{{ link.handle }}-{{ childlink.handle }}">
+                                    <summary
+                                      id="HeaderDrawer-{{ link.handle }}-{{ childlink.handle }}"
+                                      class="menu-drawer__menu-item link link--text list-menu__item focus-inset"
+                                    >
+                                      <p>
+                                        {{ childlink.title | escape }}
+                                      </p>
+                                      {% render 'menu-icon-arrow' %}
+                                      {% render 'icon-caret' %}
+                                    </summary>
+                                    <div
+                                      id="childlink-{{ childlink.handle | escape }}"
+                                      class="menu-drawer__submenu has-submenu gradient motion-reduce"
+                                    >
+                                      <button
+                                        class="menu-drawer__close-button link link--text focus-inset"
+                                        aria-expanded="true"
+                                      >
+                                        {% render 'menu-icon-arrow' %}
+                                        <p>
+                                          {{ childlink.title | escape }}
+                                        </p>
+                                      </button>
+                                      <ul
+                                        class="menu-drawer__menu list-menu"
+                                        role="list"
+                                        tabindex="-1"
+                                      >
+                                        {%- for grandchildlink in childlink.links -%}
+                                          <li>
+                                            <a
+                                              id="HeaderDrawer-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                                              href="{{ grandchildlink.url }}"
+                                              class="menu-drawer__menu-item link link--text list-menu__item focus-inset{% if grandchildlink.current %} menu-drawer__menu-item--active{% endif %}"
+                                              {% if grandchildlink.current %}
+                                                aria-current="page"
+                                              {% endif %}
+                                            >
+                                              <p>
+                                                {{ grandchildlink.title | escape }}
+                                              </p>
+                                            </a>
+                                          </li>
+                                        {%- endfor -%}
+                                      </ul>
+                                    </div>
+                                  </details>
+                                {%- endif -%}
+                              </li>
+                            {%- endfor -%}
+                          </ul>
+                        </div>
+                      </div>
+                    </details>
+                  {%- else -%}
+                    <a
+                      id="HeaderDrawer-{{ link.handle }}"
+                      href="{{ link.url }}"
+                      class="menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.current %} menu-drawer__menu-item--active{% endif %}"
+                      {% if link.current %}
+                        aria-current="page"
+                      {% endif %}
+                    >
+                      {{ link.title | escape }}
+                    </a>
+                  {%- endif -%}
+                </li>
+              {%- endfor -%}
+            </ul>
+          </nav>
+          <div class="cstm-menu-wrapper-mbl">
+            <p class="heading">{{ settings.menu_title_mbl }}</p>
+            <ul class="list-unstyled">
+              {%- for link in settings.custom_menu.links -%}
+                <li>
+                  <a
+                    href="{{ link.url }}"
+                    class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+                  >
+                    {{ link.title }}
+                  </a>
+                </li>
+              {%- endfor -%}
+            </ul>
+          </div>
+          <div class="header-dealer">
+            <div class="header-ds-dealer">
+              <div class="header-ds-sub-row">
+                <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_545_10493)">
+                  <path d="M9.25714 10.125C12.1319 10.125 14.4643 7.85742 14.4643 5.0625C14.4643 2.26758 12.1319 0 9.25714 0C6.38237 0 4.05 2.26758 4.05 5.0625C4.05 7.85742 6.38237 10.125 9.25714 10.125ZM13.8857 11.25H11.8933C11.0905 11.6086 10.1973 11.8125 9.25714 11.8125C8.31696 11.8125 7.42741 11.6086 6.62103 11.25H4.62857C2.07201 11.25 0 13.2645 0 15.75V16.3125C0 17.2441 0.777455 18 1.73571 18H16.7786C17.7368 18 18.5143 17.2441 18.5143 16.3125V15.75C18.5143 13.2645 16.4423 11.25 13.8857 11.25Z" fill="#F14225"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_545_10493">
+                  <rect width="18.5143" height="18" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+
+                <a href="{{section.settings.dealer_btn1_link}}">
+                  <p class="text-main-para for-desk">{{ section.settings.dealer_btn1_text }}</p>
+                </a>
+              </div>
+              <div class="header-ds-sub-row second">
+                <svg width="24" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <g clip-path="url(#clip0_545_10497)">
+                  <path d="M22.7605 7.3125H20.4261V5.0625C20.4261 4.75313 20.1635 4.5 19.8425 4.5H18.6753C18.3543 4.5 18.0917 4.75313 18.0917 5.0625V7.3125H15.7573C15.4363 7.3125 15.1737 7.56563 15.1737 7.875V9C15.1737 9.30937 15.4363 9.5625 15.7573 9.5625H18.0917V11.8125C18.0917 12.1219 18.3543 12.375 18.6753 12.375H19.8425C20.1635 12.375 20.4261 12.1219 20.4261 11.8125V9.5625H22.7605C23.0815 9.5625 23.3441 9.30937 23.3441 9V7.875C23.3441 7.56563 23.0815 7.3125 22.7605 7.3125ZM8.17043 9C10.7492 9 12.8393 6.98555 12.8393 4.5C12.8393 2.01445 10.7492 0 8.17043 0C5.59164 0 3.50161 2.01445 3.50161 4.5C3.50161 6.98555 5.59164 9 8.17043 9ZM11.4386 10.125H10.8295C10.0197 10.4836 9.11879 10.6875 8.17043 10.6875C7.22208 10.6875 6.32479 10.4836 5.5114 10.125H4.90226C2.1958 10.125 0 12.2414 0 14.85V16.3125C0 17.2441 0.784216 18 1.75081 18H14.5901C15.5567 18 16.3409 17.2441 16.3409 16.3125V14.85C16.3409 12.2414 14.1451 10.125 11.4386 10.125Z" fill="#F14225"/>
+                  </g>
+                  <defs>
+                  <clipPath id="clip0_545_10497">
+                  <rect width="23.3441" height="18" fill="white"/>
+                  </clipPath>
+                  </defs>
+                </svg>
+
+                <a href="{{section.settings.dealer_btn2_link}}">
+                  <p class="text-main-para for-desk">{{ section.settings.dealer_btn2_text }}</p>
+                </a>
+              </div>
+              <a
+                href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
+                class="header__icon--phone header-ds-sub-row"
+              >
+                {% render 'icon-phone' %}
+                <div class="textbox">
+                  <p class="heading">{{ section.settings.phone_uppertext }}</p>
+                  <p class="sub-heading phone-sub-heading">
+                    <span>
+                      {{ section.settings.phone_lowertext1 }}
+                    </span>
+                    <span class="clr-change">
+                      {{ section.settings.phone_lowertext2 }}
+                    </span>
+                    <span>
+                      {{ section.settings.phone_lowertext3 }}
+                    </span>
+                  </p>
+                </div>
+              </a>
+            </div>
+            <div class="header-social-icons">
+              <div class="header-social-icons-inner">
+                {% render 'social-icons' %}
+              </div>
+            </div>
+          </div>
+          {% comment %}
+            <div class="menu-drawer__utility-links">
+              {%- if shop.customer_accounts_enabled -%}
+                <a
+                  href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
+                  class="menu-drawer__account link focus-inset h5 medium-hide large-up-hide"
+                >
+                  {% render 'icon-account' %}
+                  {%- liquid
+                    if customer
+                      echo 'customer.account_fallback' | t
+                    else
+                      echo 'customer.log_in' | t
+                    endif
+                  -%}
+                </a>
+              {%- endif -%}
+              {%- if localization.available_countries or localization.available_languages -%}
+                <div class="menu-drawer__localization header-localization">
+                  {%- if localization.available_countries and localization.available_countries.size > 1 -%}
+                    <noscript>
+                      {%- form 'localization', id: 'HeaderCountryMobileFormNoScriptDrawer', class: 'localization-form' -%}
+                        <div class="localization-form__select">
+                          <h2 class="visually-hidden" id="HeaderCountryMobileLabelNoScriptDrawer">
+                            {{ 'localization.country_label' | t }}
+                          </h2>
+                          <select
+                            class="localization-selector link"
+                            name="country_code"
+                            aria-labelledby="HeaderCountryMobileLabelNoScriptDrawer"
+                          >
+                            {%- for country in localization.available_countries -%}
+                              <option
+                                value="{{ country.iso_code }}"
+                                {%- if country.iso_code == localization.country.iso_code %}
+                                  selected
+                                {% endif %}
+                              >
+                                {{ country.name }} ({{ country.currency.iso_code }}
+                                {{ country.currency.symbol }})
+                              </option>
+                            {%- endfor -%}
+                          </select>
+                          {% render 'icon-caret' %}
+                        </div>
+                        <button class="button button--tertiary">{{ 'localization.update_country' | t }}</button>
+                      {%- endform -%}
+                    </noscript>
+
+                    <localization-form class="no-js-hidden">
+                      {%- form 'localization', id: 'HeaderCountryMobileForm', class: 'localization-form' -%}
+                        <div>
+                          <h2 class="visually-hidden" id="HeaderCountryMobileLabel">
+                            {{ 'localization.country_label' | t }}
+                          </h2>
+                          {%- render 'country-localization', localPosition: 'HeaderCountryMobile' -%}
+                        </div>
+                      {%- endform -%}
+                    </localization-form>
+                  {% endif %}
+
+                  {%- if localization.available_languages and localization.available_languages.size > 1 -%}
+                    <noscript>
+                      {%- form 'localization',
+                        id: 'HeaderLanguageMobileFormNoScriptDrawer',
+                        class: 'localization-form'
+                      -%}
+                        <div class="localization-form__select">
+                          <h2 class="visually-hidden" id="HeaderLanguageMobileLabelNoScriptDrawer">
+                            {{ 'localization.language_label' | t }}
+                          </h2>
+                          <select
+                            class="localization-selector link"
+                            name="locale_code"
+                            aria-labelledby="HeaderLanguageMobileLabelNoScriptDrawer"
+                          >
+                            {%- for language in localization.available_languages -%}
+                              <option
+                                value="{{ language.iso_code }}"
+                                lang="{{ language.iso_code }}"
+                                {%- if language.iso_code == localization.language.iso_code %}
+                                  selected
+                                {% endif %}
+                              >
+                                {{ language.endonym_name | capitalize }}
+                              </option>
+                            {%- endfor -%}
+                          </select>
+                          {% render 'icon-caret' %}
+                        </div>
+                        <button class="button button--tertiary">{{ 'localization.update_language' | t }}</button>
+                      {%- endform -%}
+                    </noscript>
+
+                    <localization-form class="no-js-hidden">
+                      {%- form 'localization', id: 'HeaderLanguageMobileForm', class: 'localization-form' -%}
+                        <div>
+                          <h2 class="visually-hidden" id="HeaderLanguageMobileLabel">
+                            {{ 'localization.language_label' | t }}
+                          </h2>
+                          {%- render 'language-localization', localPosition: 'HeaderLanguageMobile' -%}
+                        </div>
+                      {%- endform -%}
+                    </localization-form>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
+              <ul class="list list-social list-unstyled" role="list">
+                {%- if settings.social_twitter_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_twitter_link }}" class="list-social__link link">
+                      {%- render 'icon-twitter' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.twitter' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_facebook_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_facebook_link }}" class="list-social__link link">
+                      {%- render 'icon-facebook' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.facebook' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_pinterest_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_pinterest_link }}" class="list-social__link link">
+                      {%- render 'icon-pinterest' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.pinterest' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_instagram_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_instagram_link }}" class="list-social__link link">
+                      {%- render 'icon-instagram' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.instagram' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_tiktok_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_tiktok_link }}" class="list-social__link link">
+                      {%- render 'icon-tiktok' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.tiktok' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_tumblr_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_tumblr_link }}" class="list-social__link link">
+                      {%- render 'icon-tumblr' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.tumblr' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_snapchat_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_snapchat_link }}" class="list-social__link link">
+                      {%- render 'icon-snapchat' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.snapchat' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_youtube_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_youtube_link }}" class="list-social__link link">
+                      {%- render 'icon-youtube' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.youtube' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+                {%- if settings.social_vimeo_link != blank -%}
+                  <li class="list-social__item">
+                    <a href="{{ settings.social_vimeo_link }}" class="list-social__link link">
+                      {%- render 'icon-vimeo' -%}
+                      <span class="visually-hidden">{{ 'general.social.links.vimeo' | t }}</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+              </ul>
+            </div>
+          {% endcomment %}
+        </div>
+      </div>
+    </div>
+  </details>
+</header-drawer>

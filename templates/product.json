@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+          }
+        },
+        "review_and_sizechart_qHtJgi": {
+          "type": "review_and_sizechart",
+          "settings": {
+            "review_btn": "WRITE A REVIEW",
+            "size_shart_btn": "SIZE CHART"
+          }
+        },
+        "judge_me_reviews_preview_badge_4w8jrM": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+          }
+        },
+        "sku_dUTDqU": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+          }
+        },
+        "short_description_je4Bd7": {
+          "type": "short_description",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "a4fa58a4-0d66-42ca-ba85-d34b0181c92f": {
+          "type": "description",
+          "settings": {
+            "show_description": true
+          }
+        },
+        "quantity_and_buy_buttons_YDbmQF": {
+          "type": "quantity_and_buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "policy_wRBHEp": {
+          "type": "policy",
+          "settings": {
+            "policy_img1": "shopify:\/\/shop_images\/5-icon-returns_1_c6eddfc8-e07c-4779-b6ba-565c0e32161d.png",
+            "policy_text1": "FREE DELIVERY",
+            "policy_img2": "shopify:\/\/shop_images\/2-icon-warranty-white_1_2be72af5-3eee-4e24-ac57-83aa5256c8d7.png",
+            "policy_text2": "LIFETIME WARRANTY",
+            "policy_img3": "shopify:\/\/shop_images\/3-icon-quality-white_1_03e9519f-6108-45fd-a4ae-653c26ed6ffc.png",
+            "policy_text3": "QUALITY SERVICE",
+            "policy_img4": "shopify:\/\/shop_images\/1-icon-free-shipping-white_1_6051ef7c-d638-4921-896a-dfee206504de.png",
+            "policy_text4": "RETURN DELIVERY",
+            "policy_img5": "shopify:\/\/shop_images\/4-icon-money-back_1_a0a69d6f-6f1e-4996-a5b1-23c5e478ca88.png",
+            "policy_text5": "MONEY-BACK GUARANTEE"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "review_and_sizechart_qHtJgi",
+        "judge_me_reviews_preview_badge_4w8jrM",
+        "sku_dUTDqU",
+        "price",
+        "short_description_je4Bd7",
+        "variant_picker",
+        "a4fa58a4-0d66-42ca-ba85-d34b0181c92f",
+        "quantity_and_buy_buttons_YDbmQF",
+        "policy_wRBHEp"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "background-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "17065413251aae6017": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_pFyWnD": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_pFyWnD"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "17065413251aae6017"
+  ]
+}

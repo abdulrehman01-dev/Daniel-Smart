@@ -1,0 +1,512 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  .SignUp-banner{
+  background-size:#FFFFFF;
+  display:block;
+  }
+  .customer.register.section-{{ section.id }}-padding {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  max-width:1340px;
+  }
+
+  .dm-signup__left-section * {
+  word-break: break-word;
+  margin:2px 0px 2px 0px;
+  }
+
+  .underlined-link:hover, .customer a:hover, .inline-richtext a:hover {
+  color: var(--color-orange);
+  }
+  .left-SignUp-section,
+  .right-SignUp-section {
+  width: 50%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  }
+  .right-SignUp-section {
+  background-color: var(--color-white);
+  border-radius: 0px 5px 5px 0px;
+  border: 1px solid #DCDCDC99;
+  }
+
+  .left-SignUp-section {
+  background-color: var(--secondary-background);
+  border-radius: 5px 0px 0px 5px;
+  }
+
+  .left-section-inner {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  margin: 0 auto;
+  padding: 0px 62px 0px 62px;
+  }
+  .text-main-heading{
+  font-size: var(--font-size--30);
+  }
+  .left-section-inner p span {
+  color:var( --color-orange);
+  text-decoration: underline;
+  }
+  .dm-signup__desc.text-main-para {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  opacity: 0.7;
+  }
+  .right-section-inner {
+  padding: 68px 90.5px 67px 90px;
+  text-align: left;
+  }
+  .text-main-para.adresstext{
+  font-weight: 700;
+  color:var(--color-font-secondary);
+  line-height:normal;
+  margin-top:20px;
+  }
+  #last-des{
+  border-radius: 20px;
+  }
+  input#RegisterForm-state {
+  height: 163px;
+  }
+  .adresstext-2{
+  margin-top: 15px;
+  color: #525252;
+  }
+
+  .filed-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  }
+  .field {
+  border-radius: 15px;
+  background: var(--border-background);
+  }
+
+  .customer button {
+  margin: 0rem 0 2.188rem;
+  border-radius: 15px;
+  background: var(--color-orange);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  max-width:440px;
+  width:100%;
+  }
+
+  input[type="submit"] {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  }
+  .customer .field {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  }
+  .register a {
+  text-decoration: none;
+  color: var(--color-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+  p.text-main-para {
+  margin-top: 20px;
+  margin-bottom: 13px;
+  }
+  .account-text{
+  color:black;
+  }
+  .access-account{
+  margin-top:12px;
+  }
+
+  .text-main-para p{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  }
+  .first-last-name {
+  width: 100%;
+  }
+  .first-name-main, .last-name-main {
+  width: 100%;
+  }
+  #last-filed{
+  margin-bottom:50px;
+  }
+
+  .main-margin{
+  margin-top:20px;
+  width: 100%;
+  }
+
+  h2.dm-signup__from-heading.text-main-heading {
+  margin-bottom: 12px;
+  }
+  .psf-form__block {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+  }
+  .radio-buttons {
+  display: flex;
+  align-items: center;
+  }
+
+  .radio-button {
+  width: 20px;
+  height: 20px;
+  appearance: none;
+  border: 2px solid #333;
+  border-radius: 50%;
+  outline: none;
+  margin-right: 5px;
+  position: relative; /* Added for positioning ::before */
+  }
+
+  .radio-button:checked {
+  background-color:#fff ;
+  border-color: #F14225;
+  }
+
+  .radio-button:checked::before {
+  content: '\2022'; /* Unicode character for a bullet point */
+  color: #F14225; /* Color of the added content */
+  font-size: 52px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  }
+  .button__center {
+  display: flex;
+  align-items: center;
+  justify-content : center;
+  }
+
+
+
+  label {
+  cursor: pointer;
+  }
+  textarea#DealerForm-ReasonForReturn {
+  width: inherit;
+  border: none;
+  background: inherit;
+  text-align: justify;
+  padding: 11px 11px 11px 22px;
+  background: var(--Input-field, #ECF2F7);
+  height: 163px;
+  }
+  .field.last-filed{
+  border-radius: 15px;
+  }
+
+  @media (max-width: 1024px) {
+  .customer.register.section-{{ section.id }}-padding {
+  flex-direction: column;
+  align-items: center;
+  }
+  .left-SignUp-section{
+  border-radius: 5px 5px 0px 0px;
+  }
+  .right-SignUp-section{
+  border-radius: 0px 0px 5px 5px;
+  }
+  .left-SignUp-section, .right-SignUp-section {
+  width: 75%;
+  }
+  .field__label, .customer .field label{
+  font-size: 1.2rem;
+  }
+  .right-section-inner, .left-section-inner {
+  padding: 50px 15px;
+  text-align: left;
+  }
+  .text-main-heading, .right-section-inner .text-main-heading {
+  font-size: var(--font-size--25);
+  }
+  }
+  @media (max-width: 724px) {
+  .text-main-para p {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  }
+  .left-SignUp-section, .right-SignUp-section {
+  width: 95%;
+  }
+  label#label-font {
+  font-size: small;
+  }
+  .left-section-inner{
+  text-align:left;
+  }
+  .dm-signup__desc.text-main-para{
+  margin-top:0px;
+  margin-bottom: 10px;
+  }
+  .right-section-inner, .left-section-inner{
+  padding:15px 15px;
+  }
+  }
+  @media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  }
+{%- endstyle -%}
+
+<div class="SignUp-banner dm-signup__container">
+  <div class="customer register dm-signup__registerWrapper section-{{ section.id }}-padding">
+    <div class="dm-signup__left-sectionWrapper left-SignUp-section">
+      <div class="dm-signup__left-section left-section-inner">
+        <h2 class="dm-signup__heading text-main-heading">{{ section.settings.login_main_title }}</h2>
+        <div class="dm-signup__desc text-main-para">
+          {{ section.settings.paragraph }}
+        </div>
+
+        {% for block in section.blocks %}
+          <div class="psf-form__block">
+            <img src="{{ block.settings.image | img_url: 'master' }}" alt="Block Image">
+            <p>{{ block.settings['img-text'] }}</p>
+          </div>
+        {% endfor %}
+
+        <div class="text-main-para adresstext">OFFICES AND WAREHOUSE</div>
+        <div class="text-main-para adresstext-2">6252 Frankford Ave. Baltimore, MD 21206</div>
+      </div>
+    </div>
+    <div class=" dm-signup__right-sectionWrapper right-SignUp-section">
+      <div class="dm-signup__right-section right-section-inner">
+        <h2 class="dm-signup__from-heading text-main-heading ">Return Authorization Form</h2>
+        <svg style="display: none">
+          <symbol id="icon-error" viewBox="0 0 13 13">
+            <circle cx="6.5" cy="6.50049" r="5.5" stroke="white" stroke-width="2" />
+            <circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width="0.7" />
+            <path
+              d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z"
+              fill="white" />
+            <path
+              d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z"
+              fill="white" stroke="#EB001B" stroke-width="0.7">
+          </symbol>
+        </svg>
+        <h1 class="text-main-para">Please use this form to request a return authorization.</h1>
+        {% form 'contact' %}
+          {{ form.errors | default_errors }}
+
+          <p class="dm-signup__filedtitle text-main-para">Company Name or Individual Name <span>*</span></p>
+          <div class="field">
+            <input
+              type="text"
+              name="contact[company_or_individual_name]"
+              id="ReturnForm-CompanyOrIndividualName"
+              {% if form.company_or_individual_name %}
+                value="{{ form.company_or_individual_name }}"
+              {% endif %}
+              placeholder="Enter company or individual name"
+              required
+            >
+            <label for="ReturnForm-CompanyOrIndividualName">
+              {{ 'Enter company or individual name' }}
+            </label>
+          </div>
+
+          <p class="dm-signup__filedtitle text-main-para">Invoice/Order No.<span> *</span></p>
+          <div class="field">
+            <input
+              type="text"
+              name="contact[invoice_order_number]"
+              id="ReturnForm-InvoiceOrderNumber"
+              {% if form.invoice_order_number %}
+                value="{{ form.invoice_order_number }}"
+              {% endif %}
+              placeholder="Enter invoice/order number"
+              required
+            >
+            <label for="ReturnForm-InvoiceOrderNumber">
+              {{ 'Enter invoice/order number' }}
+            </label>
+          </div>
+
+          <p class="dm-signup__filedtitle text-main-para">Invoice Date <span>*</span></p>
+          <div class="field">
+            <input
+              type="date"
+              name="contact[invoice_date]"
+              id="ReturnForm-InvoiceDate"
+              {% if form.invoice_date %}
+                value="{{ form.invoice_date }}"
+              {% endif %}
+              placeholder="Select date"
+              required
+            >
+            <label for="ReturnForm-InvoiceDate">
+              {{ 'Select date' }}
+            </label>
+          </div>
+
+          <p class="dm-signup__filedtitle text-main-para">Email Address <span>*</span></p>
+          <div class="field">
+            <input
+              type="email"
+              name="contact[email]"
+              id="ReturnForm-Email"
+              {% if form.business_owner_email %}
+                value="{{ form.business_owner_email }}"
+              {% endif %}
+              placeholder="Enter your email"
+              required
+            >
+            <label for="ReturnForm-Email">
+              {{ 'Enter your email' }}
+            </label>
+          </div>
+
+          <p class="dm-signup__filedtitle text-main-para">
+            Please Enter SKU Numbers and Quantities You Need to Return or Exchange <span>*</span>
+          </p>
+          <div class="field">
+            <input
+              type="text"
+              name="contact[sku_quantities]"
+              id="ReturnForm-SKUQuantities"
+              {% if form.sku_quantities %}
+                value="{{ form.sku_quantities }}"
+              {% endif %}
+              placeholder="Enter SKU Numbers and Quantities"
+              required
+            >
+            <label for="ReturnForm-SKUQuantities">
+              {{ 'Enter SKU Numbers and Quantities' }}
+            </label>
+          </div>
+
+          <p class="dm-signup__filedtitle text-main-para">Reason for Return<span>*</span></p>
+
+          <div class="radio-buttons" required>
+            <input type="radio" class="radio-button" id="Return" name="contact[reason]" value="Return">
+            <label for="Return">Return</label><br>
+
+            <input type="radio" class="radio-button" id="Exchange" name="contact[reason]" value="Exchange">
+            <label for="Exchange">Exchange</label><br>
+
+            <input type="radio" class="radio-button" id="Warranty" name="contact[reason]" value="Warranty">
+            <label for="Warranty">Warranty</label>
+          </div>
+
+          <div class="first-last-name" id="last-filed">
+            <div class="first-name-main">
+              <p class="dm-signup__filedtitle text-main-para">Reason for Return <span>*</span></p>
+              <div class="field last-filed">
+                <textarea
+                  name="contact[reason_for_return]"
+                  id="DealerForm-ReasonForReturn"
+                  {% if form.reason_for_return %}
+                    placeholder="{{ form.reason_for_return }}"
+                  {% endif %}
+                  placeholder="Enter your reason for return"
+                  required
+                ></textarea>
+              </div>
+            </div>
+          </div>
+          <div class="button__center">
+            <button class="submit">
+              <input type="submit" value="Submit">
+            </button>
+          </div>
+        {%- endform -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.main-register.name",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "text",
+      "id": "login_main_title",
+      "label": "Main Heading",
+      "default": "Return Authorization Form"
+    },
+
+    {
+      "type": "text",
+      "id": "paragraph",
+      "label": "Paragraph"
+    },
+
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "name": "image-with-text",
+      "type": "image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "img-text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Return Authorization Form"
+    }
+  ]
+}
+{% endschema %}

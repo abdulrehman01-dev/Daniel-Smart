@@ -1,0 +1,607 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+
+}
+
+.dm-dealerpage__background{
+background-color: var(--color-white);
+display:block;
+}
+.section-{{ section.id }}-padding {
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+max-width:1340px;
+}
+.top-section,
+.bottom-section {
+width:100%;
+box-sizing: border-box;
+display: flex;
+flex-direction: column;
+align-items: stretch;
+justify-content: center;
+}
+.top-section {
+background-color: var(--secondary-background);
+}
+
+.bottom-section {
+
+background-color: var(--color-white);
+}
+.dm-dealerpage__subheading{
+width: 50%;
+font-weight: var(--font-weight-bold);
+font-size: var(--font-size--14);
+margin-top:20px;
+margin-bottom:20px;
+line-height: unset;
+}
+.dm-dealerpage__text ol li {
+margin-left: 20px;
+}
+.dm-dealerpage__text ol{
+margin-bottom:20px;
+}
+
+.dm-dealerpage__text{
+line-height: unset;
+}
+
+.dm-dealerpage__top{
+padding:50px 50px;
+border-radius: 5px 5px 0px 0px;
+border: 1px solid rgba(220, 220, 220, 0.60);
+backdrop-filter: blur(25px);
+}
+h2.text-main-heading.dm-dealerpage__heading {
+    margin: 0;
+
+} 
+.dm-dealerpage__bottom {
+padding: 83px 136px;
+border-radius: 0px 0px 5px 5px;
+border: 1px solid rgba(220, 220, 220, 0.60);
+background: #FFF;
+box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.first-last-name {
+width: 100%;
+display: flex;
+align-items: center;
+gap:64px;
+}
+.first-name-main, .last-name-main {
+width: 50%;
+}
+
+.dm-dealerpage__top__inner{
+width:100%;
+display:flex;
+}
+.dm-dealerpage__top__inner__left,
+.dm-dealerpage__top__inner__right {
+width:50%;
+box-sizing: border-box;
+display: flex;
+flex-direction: column;
+align-items: stretch;
+justify-content: center;
+}
+.dm-dealerpage__top__inner__right{
+align-items: flex-end;
+}
+.dm-dealerpage__heading{
+margin-bottom:20px;
+}
+.field input {
+width: inherit;
+border: none;
+background: inherit;
+text-align: justify;
+padding: 11px 11px 11px 22px;
+}
+p.text-main-para {
+margin-top: 20px;
+margin-bottom: 13px;
+}
+.dm-dealerpage__topWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.dm-dealer__filedtitle span{
+color: var(--color-orange);
+}
+.field textarea{
+width: inherit;
+border: none;
+background: inherit;
+text-align: justify;
+padding: 11px 11px 11px 22px;
+height: 97px;
+}
+
+.last-filed{
+border-radius: 20px;
+}
+button.submit {
+margin: 0rem 0 2.188rem;
+border-radius: 15px;
+background: var(--color-orange);
+box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+width:100%;
+max-width:440px;
+}
+.button, .shopify-challenge__button, button.submit {
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto;
+border: none;
+height: 52px;
+margin-top: 50px;
+margin-bottom: 22px;
+cursor: pointer;
+}
+.dm-dealer__fromsub-heading{
+line-height: unset;
+}
+
+input[type="submit"] {
+background: transparent;
+border: none;
+color: white;
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+cursor:pointer;
+}
+.login-text{
+color:var(--color-orange);
+}
+.dm-dealer__fromheading{
+font-size:30px;
+}
+.already-account{
+
+margin: 0 auto;
+color: #7B8389;
+
+}
+.field select {
+border: none;
+background: inherit;
+text-align: justify;
+width: -webkit-fill-available;
+height: 33px;
+}
+.field-option {
+padding: 11px 11px 11px 22px;
+display: flex;
+justify-content: space-between;
+}
+select#cars {
+height: 32px;
+}
+.optional-field{
+width:100%;
+}
+.psf-form__block {
+display: flex;
+width: 100%;
+align-items: center;
+justify-content: start;
+gap: 15px;
+}
+.text-main-para.adresstext{
+font-weight: 700;
+color:var(--color-font-secondary);
+line-height:normal;
+margin-top:20px;
+}
+.adresstext-2{
+margin-top:15px;
+}
+h2#second-heading {
+margin-top: 50px;
+}
+.dm-dealerpage__top__inner__right * {
+  word-break: break-word;
+  margin:2px 0px 2px 0px;
+}
+.button__center {
+    display: flex;
+    align-items: center;
+    justify-content : center;
+}
+
+@media (max-width: 1024px) {
+  .dm-dealerpage__bottom,.dm-dealerpage__top {  
+padding: 30px 30px;
+}
+
+.dm-dealerpage__top__inner{
+width: 100%;
+display: flex;
+align-items: center;
+flex-direction: column;
+justify-content:space-between;
+gap:50px;
+}
+.dm-dealerpage__top__inner__left,
+.dm-dealerpage__top__inner__right{
+width: 80%;
+align-items:flex-start;
+}
+.first-last-name{
+  gap:40px;
+}
+}
+@media (max-width: 624px) {
+.dm-dealerpage__bottom,.dm-dealerpage__top {  
+padding: 15px 15px;
+}
+.dm-dealerpage__subheading{
+width: 90%;
+}
+.first-last-name {
+width: 100%;
+display: flex;
+align-items: center;
+flex-direction: column;
+gap: unset;
+}
+.dm-dealerpage__heading{
+  font-size:20px;
+}
+.first-name-main, .last-name-main {
+width: 100%;
+}
+button.submit{
+  width:100%;
+  max-width:unset;
+}
+}
+
+@media screen and (min-width: 750px) {
+.section-{{ section.id }}-padding {
+padding-top: {{ section.settings.padding_top }}px;
+padding-bottom: {{ section.settings.padding_bottom }}px;
+}
+}
+{%- endstyle -%}
+
+<div class="dm-dealerpage__background">
+  <div class=" page-width  section-{{ section.id }}-padding ">
+    <div class="dm-dealerpage__topWrapper">
+      <div class="dm-dealerpage__top top-section">
+        <div class="dm-dealerpage__top__inner">
+          <div class="dm-dealerpage__top__inner__left">
+            <h2 class="text-main-heading dm-dealerpage__heading">{{ section.settings.dealer_main_title }}</h2>
+            <div class="text-main-para dm-dealerpage__text">{{ section.settings.paragraph }} </div>
+          </div>
+          <div class="dm-dealerpage__top__inner__right">
+            <div class="dm-dealerpage__top__inner__right__inner">
+              {% for block in section.blocks %}
+              <div class="psf-form__block">
+                <img src="{{ block.settings.image | img_url: 'master' }}" alt="Block Image">
+                <p>{{ block.settings.img-text }}</p>
+              </div>
+              {% endfor %}
+              <div class="text-main-para adresstext">OFFICES AND WAREHOUSE</div>
+              <div class="text-main-para adresstext-2">6252 Frankford Ave. Baltimore, MD 21206</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-section dm-dealerpage__bottom">
+        <h2 class="text-main-heading dm-dealer__fromheading">Request a Catalog</h2>
+        {% form 'contact' %}
+        {{ form.errors | default_errors }}
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Legal Name of Business or Individual<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[contact_name]" id="CatalogForm-ContactName" {% if form.contact_name %}
+                value="{{ form.contact_name }}" {% endif %} placeholder="Enter Name" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Doing Business As (D/B/A):<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[dba_name]" id="CatalogForm-DBAField" {% if form.dba_name %}
+                value="{{ form.dba_name }}" {% endif %} placeholder="Enter Name" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Business Owner First Name <span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[business_owner_first_name]" id="CatalogForm-BusinessOwnerFirstName" {% if
+                form.business_owner_first_name %} value="{{ form.business_owner_first_name }}" {% endif %}
+                placeholder="Enter first name" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Business Owner Last Name<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[business_owner_last_name]" id="CatalogForm-BusinessOwnerLastName" {% if
+                form.business_owner_last_name %} value="{{ form.business_owner_last_name }}" {% endif %}
+                placeholder="Enter last name" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Email<span>*</span></p>
+            <div class="field">
+              <input type="email" name="contact[email]" id="CatalogForm-Email" {% if form.email %}
+                value="{{ form.email }}" {% endif %} placeholder="Enter your email" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Phone<span>*</span></p>
+            <div class="field">
+              <input type="tel" name="contact[phone]" id="CatalogForm-Phone" {% if form.phone %}
+                value="{{ form.phone }}" {% endif %} placeholder="Enter your phone number" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Type of Primary Business<span>*</span></p>
+            <div class="field field-option">
+              <select name="contact[type_of_primary_business]" id="DealerForm-TypeOfPrimaryBusiness"
+                class="custom-select" required>
+                <option value="" selected disabled>Choose One</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="opel">Opel</option>
+                <option value="audi">Audi</option>
+              </select>
+              {% if form.type_of_primary_business %}
+              value="{{ form.type_of_primary_business }}"
+              {% endif %}
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Year Established<span>*</span></p>
+            <div class="field">
+              <input name="contact[year_established]" id="CatalogForm-YearEstablished" {% if form.year_established %}
+                value="{{ form.year_established }}" {% endif %} placeholder="Enter a year" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Your Website<span>*</span></p>
+            <div class="field">
+              <input type="url" name="contact[website]" id="CatalogForm-Website" {% if form.website %}
+                value="{{ form.website }}" {% endif %} placeholder="Enter your website" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Resale License/Tax ID<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[resale_license_tax_id]" id="CatalogForm-ResaleLicenseTaxID" {% if
+                form.resale_license_tax_id %} value="{{ form.resale_license_tax_id }}" {% endif %}
+                placeholder="Enter your Resale License/Tax ID" required>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="text-main-heading dm-dealer__fromheading" id="second-heading">Billing Info<span>*</span></h2>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Billing Address</p>
+            <div class="field">
+              <input type="text" name="contact[billing_address1]" id="CatalogForm-BillingAddress1" {% if
+                form.contact.billing_address1 %} value="{{ form.contact.billing_address1 }}" {% endif %}
+                placeholder="Billing Street Address, P.O. Box">
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Shipping Address</p>
+            <div class="field">
+              <input type="text" name="contact[shipping_address1]" id="CatalogForm-ShippingAddress1" {% if
+                form.contact.shipping_address1 %} value="{{ form.contact.shipping_address1 }}" {% endif %}
+                placeholder="Street Address, P.O. Box">
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Billing Address 1</p>
+            <div class="field">
+              <input type="text" name="contact[billing_address2]" id="CatalogForm-BillingAddress2" {% if
+                form.contact.billing_address2 %} value="{{ form.contact.billing_address2 }}" {% endif %}
+                placeholder="Enter Billing Address">
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Shipping Address 1</p>
+            <div class="field">
+              <input type="text" name="contact[shipping_address2]" id="CatalogForm-ShippingAddress2" {% if
+                form.contact.shipping_address2 %} value="{{ form.contact.shipping_address2 }}" {% endif %}
+                placeholder="Enter Shipping Address">
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">City<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[billing_city]" id="CatalogForm-BillingCity" {% if
+                form.contact.billing_city %} value="{{ form.contact.billing_city }}" {% endif %}
+                placeholder="Enter your city" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">City<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[shipping_city]" id="CatalogForm-ShippingCity" {% if
+                form.contact.shipping_city %} value="{{ form.contact.shipping_city }}" {% endif %}
+                placeholder="Enter your city" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">State<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[billing_state]" id="CatalogForm-BillingState" {% if
+                form.contact.billing_state %} value="{{ form.contact.billing_state }}" {% endif %}
+                placeholder="Enter your state" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">State <span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[shipping_state]" id="CatalogForm-ShippingState" {% if
+                form.contact.shipping_state %} value="{{ form.contact.shipping_state }}" {% endif %}
+                placeholder="Enter your state" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Zip Code<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[billing_zip_code]" id="CatalogForm-BillingZipCode" {% if
+                form.contact.billing_zip_code %} value="{{ form.contact.billing_zip_code }}" {% endif %}
+                placeholder="Enter Zip Code" required>
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Zip Code<span>*</span></p>
+            <div class="field">
+              <input type="text" name="contact[shipping_zip_code]" id="CatalogForm-ShippingZipCode" {% if
+                form.contact.shipping_zip_code %} value="{{ form.contact.shipping_zip_code }}" {% endif %}
+                placeholder="Enter Zip Code" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name ">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">How did you hear about us?<span>*</span></p>
+            <div class="field field-option">
+              <select name="contact[how_did_you_hear]" id="CatalogForm--HowDidYouHear" class="custom-select" required>
+                <option value="" selected disabled>Choose One</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="opel">Opel</option>
+                <option value="audi">Audi</option>
+              </select>
+              {% if form.how_did_you_hear %}
+              value="{{ form.how_did_you_hear }}"
+              {% endif %}
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Comments<span>*</span></p>
+            <div class="field last-filed">
+              <textarea name="contact[comments]" id="CatalogForm--Comments" {% if form.comments %}
+                value="{{ form.comments }}" {% endif %} placeholder="Write your comments...." required></textarea>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="button__center">
+        <button class="submit">
+          <input type="submit" value="REQUEST CATALOG">
+        </button>
+        </div>
+        {% endform %}
+        {% comment %} <a class="already-account" href="/account/login">
+          <span class="account-text text-main-para">Already have an Account?</span><span class="login-text">
+            Login</span>
+        </a> {% endcomment %}
+      </div>
+    </div>
+  </div>
+
+  {% schema %}
+  {
+  "name": "some name",
+  "settings": [
+  {
+  "type": "text",
+  "id": "dealer_main_title",
+  "label": "Main Heading",
+  "default": "REQUEST A DEALER ACCOUNT"
+  },
+
+  {
+  "type": "richtext",
+  "id": "paragraph",
+  "label": "Paragraph"
+  },
+
+  {
+  "type": "range",
+  "id": "padding_top",
+  "min": 0,
+  "max": 100,
+  "step": 4,
+  "unit": "px",
+  "label": "t:sections.all.padding.padding_top",
+  "default": 36
+  },
+  {
+  "type": "range",
+  "id": "padding_bottom",
+  "min": 0,
+  "max": 100,
+  "step": 4,
+  "unit": "px",
+  "label": "t:sections.all.padding.padding_bottom",
+  "default": 36
+  }
+  ],
+  "max_blocks": 4,
+  "blocks": [
+  {
+  "name": "image-with-text",
+  "type": "image",
+  "settings": [
+  {
+  "type": "image_picker",
+  "id": "image",
+  "label": "Image"
+  },
+  {
+  "type": "text",
+  "id": "img-text",
+  "label": "Text"
+  }
+  ]
+  }
+  ],
+  "presets": [
+  {
+  "name": "Catalog Form"
+  }
+  ]
+  }
+  {% endschema %}

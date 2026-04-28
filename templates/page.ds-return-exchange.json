@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "5a09bc39-67ae-4771-8cea-0b7587e229cc": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "RETURNS \/ EXCHANGES \/ WARRANTY",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "cb766486-e5ee-462f-9fa0-e5451f71932c": {
+      "type": "ds-return-exchange",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "5a09bc39-67ae-4771-8cea-0b7587e229cc",
+    "cb766486-e5ee-462f-9fa0-e5451f71932c"
+  ]
+}

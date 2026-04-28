@@ -1,0 +1,81 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "65e25a4e-f41a-45f6-82cb-446f25081567": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "{{ page.metafields.custom.image_for_desktop.value }}",
+        "image_mbl": "{{ page.metafields.custom.image_for_mobile.value }}",
+        "text": "{{ page.metafields.custom.page_title | metafield_text }}",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "6e67df6a-f16b-475f-9abb-be69f3b0b6ba": {
+      "type": "ds-our-story",
+      "blocks": {
+        "e7d31612-06d6-4a17-91fe-f11bcd2d9442": {
+          "type": "text-with-image1",
+          "settings": {
+            "text1": "Over 28 years in the game, we've learned a lot!",
+            "text2": "<p>Daniel Smart Manufacturing, Inc. has been making and distributing high quality motorcycle gear, accessories and fashion leather apparel since 1992. We serve everyone! That’s right! We sell direct to consumers and wholesale to businesses of all sizes, big and small, from major brand labels to individual store owners all over the world.<\/p>"
+          }
+        },
+        "39aeba4b-ba72-4194-b2ba-1df27d5f7779": {
+          "type": "text-with-image1",
+          "settings": {
+            "text1": "Privately Owned:",
+            "text2": "<p>Daniel Smart Manufacturing, Inc. is a privately-owned, independent company, with our offices and distribution center in Baltimore, Maryland, USA. That makes it more convenient for you, because we are able to pin point your needs and develop an ongoing relationship with you. We don’t just want your business for now, we want a partnership for a lifetime.<\/p>"
+          }
+        },
+        "414fdf48-53a4-4021-a6bb-f856f5e2224a": {
+          "type": "text-with-image2",
+          "settings": {
+            "text3": "Fashion Forward and Material Pioneers:",
+            "text4": "<p>We are never behind the times when it comes to industry trends or materials used to make the products consumers love and depend on. As one of the world’s largest leather apparel manufacturers, our Research and Development Team incorporate an exclusive approach to our quality control systems, ensuring a premium final product. With the ability to purchase raw materials direct from the source, we control 100% of the manufacturing and design process from beginning to end, guaranteeing the most prestigious requirements are met.<\/p>"
+          }
+        },
+        "64e726ea-cf56-48e5-a299-87764668267a": {
+          "type": "text-with-image2",
+          "settings": {
+            "text3": "Quality at Every Level:",
+            "text4": "<p>Our quality is top of the line. Our expert craftsmanship dates back over many generations. This combines ease of communication here with the cost advantages of overseas production. Also, the owner is always taking valuable time to test and make products more innovative. You’ll find the products have strategically located pockets, zippers, snaps, ventilation options, and other cool features to make them more “wearer” friendly.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "e7d31612-06d6-4a17-91fe-f11bcd2d9442",
+        "39aeba4b-ba72-4194-b2ba-1df27d5f7779",
+        "414fdf48-53a4-4021-a6bb-f856f5e2224a",
+        "64e726ea-cf56-48e5-a299-87764668267a"
+      ],
+      "settings": {
+        "text5": "One-Stop Ordering:",
+        "text6": "Our customers love that we are a one-stop shop. You’ll be able to save yourself hours of placing orders and avoid multiple shipping costs by getting everything you need form our vast factory direct inventory. We provide drop shipping as well, and can send items directly to you customer on your behalf. We want to do our best to eliminate as many headaches as possible for you!",
+        "text7": "When you join us as part of our \"Family of Dealers,\" we will personally work with you to meet all of your business needs.",
+        "text8": "All of us here at Daniel Smart Manufacturing, Inc. are honored and look forward to serving you!",
+        "image1": "shopify:\/\/shop_images\/p.3177.1.png",
+        "image2": "shopify:\/\/shop_images\/p.3178.1.png"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "65e25a4e-f41a-45f6-82cb-446f25081567",
+    "6e67df6a-f16b-475f-9abb-be69f3b0b6ba"
+  ]
+}

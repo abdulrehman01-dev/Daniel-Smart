@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ds_page_banner_r3jLR9": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "MINIMUM ADVERTISED PRICE (MAP) POLICY",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "ds_minimum_advertised_price_policy_EgmeWc": {
+      "type": "ds-minimum-advertised-price-policy",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ds_page_banner_r3jLR9",
+    "ds_minimum_advertised_price_policy_EgmeWc"
+  ]
+}

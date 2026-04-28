@@ -1,0 +1,657 @@
+<style>
+  .ds-bulkOrderForm__container {
+    background: var(--color-custom-grey);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__bgContainer {
+    width: 100%;
+    max-width: 1484px;
+    margin: 0 auto;
+    padding: 44px;
+  }
+  
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper {
+    width: 100%;
+    max-width: 1370px;
+    margin: 0 auto;
+    padding: 44px 34px;
+    background: var(--color-white);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper .ds-bulkOrderForm__heading {
+    color: var(--color-font-secondary);
+    font-family: var(--font-main);
+    font-size: var(--font-size--15);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-normal);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper .ds-bulkOrderForm__detail {
+    margin: 0;
+    margin-top: 15px;
+    color: var(--color-font-secondary);
+    font-family: var(--font-main);
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-normal);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper .ds-bulkOrderForm__detail strong {
+    color: var(--color-font-secondary);
+    font-family: var(--font-main);
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-normal);
+  }
+
+  .ds-bulkOrderForm__table--desktop {
+    display: table;
+  }
+
+  .ds-bulkOrderForm__table--mobile {
+    display: none;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableWrapper {
+    margin-top: 30px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table th,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table td {
+    width: 10%;
+    color: var(--color-font-secondary);
+    font-family: var(--font-main);
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    text-align: left;
+    line-height: var(--line-height-normal);
+    border: 1px solid var(--color-black);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__tableHead th {
+    padding: 30px 26px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__tableCatalogHead {
+    position: relative;
+    background: var(--color-white);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__tableQtyHead {
+    background: var(--color-custom-grey);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__tableQtyHeadWrap {
+    position: relative;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__inputText,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__inputQty {
+    width: 100%;
+    padding: 30px 26px;
+    color: var(--color-font-secondary);
+    background-color: transparent;
+    font-family: var(--font-main);
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-normal);
+    border: 0;
+    border-radius: 0;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__inputQty::-webkit-outer-spin-button,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__inputQty::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__buttonQtyWrapper {
+    position: absolute;
+    top: 50%;
+    right: 30px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__button {
+    margin: -8px 0;
+    padding: 0;
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__button svg {
+    width: 12px;
+    height: 19.6px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku {
+    position: absolute;
+    width: 100%;
+    max-width: 94%;
+    margin: 0 auto;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: auto;
+    max-height: 0;
+    opacity: 0;
+    overflow-y: auto;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-black);
+    border-radius: 15px;
+    transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    z-index: 1;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku::-webkit-scrollbar {
+    width: 7px;
+  }
+  
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku::-webkit-scrollbar-thumb {
+    background: #c7c4c4;
+    border-radius: 10px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuRow {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-top: 1px solid var(--color-black);
+    transition: 0.3s ease;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuRow:first-child {
+    border-top: 0;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuRow:hover {
+    background: var(--color-orange);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuCol--left {
+    width: 20%;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuImage {
+    width: 100%;
+    max-width: 50px;
+    margin: 0 auto;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuCol--right {
+    width: 80%;
+    padding-left: 10px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuTitle,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku  .ds-bulkOrderForm__tableSkuVarTitle,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuPrice {
+    margin: 0;
+    margin-bottom: 7px;
+    color: var(--color-font-secondary);
+    font-family: var(--font-main);
+    font-size: var(--font-size--12);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-normal);
+    transition: 0.3s ease;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSkuRow:hover .ds-bulkOrderForm__tableSkuTitle,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSkuRow:hover  .ds-bulkOrderForm__tableSkuVarTitle,
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSkuRow:hover .ds-bulkOrderForm__tableSkuPrice {
+    color: var(--color-white);
+  }
+  
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku  .ds-bulkOrderForm__tableSkuVarTitle {
+    font-weight: var(--font-weight-normal);
+  }
+  
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__tableSku .ds-bulkOrderForm__tableSkuPrice {
+    margin: 0;
+    font-weight: var(--font-weight-normal);
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__addToCartWrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+    height: 52px;
+    margin-top: 48px;
+  }
+
+  .ds-bulkOrderForm__container .ds-bulkOrderForm__addToCart {
+    width: 100%;
+    height: 52px;
+    padding: 17px 0px;
+    color: var(--color-white);
+    background: var(--color-orange);
+    font-family: var(--font-main);
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-normal);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-normal);
+    border: 0;
+    border-radius: 15px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+  }
+
+  @media (max-width: 767px) {
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper .ds-bulkOrderForm__heading {
+      font-size: var(--font-size--14);
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper .ds-bulkOrderForm__detail {
+      font-size: var(--font-size--15);
+    }
+
+    .ds-bulkOrderForm__table--desktop {
+      display: none;
+    }
+
+    .ds-bulkOrderForm__table--mobile {
+      display: table;
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__bgContainer {
+      padding: 28px 22px;
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__headWrapper {
+      padding: 24px 20px;
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__table th,
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__table td {
+      font-size: var(--font-size--14);
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__table .ds-bulkOrderForm__tableHead th {
+      padding: 10px;
+    }
+
+    .ds-bulkOrderForm__container .ds-bulkOrderForm__addToCartWrap {
+      margin-top: 24px;
+    }
+  }
+</style>
+
+<div class="ds-bulkOrderForm__container">
+  <div class="ds-bulkOrderForm__bgContainer">
+    <div class="ds-bulkOrderForm__headWrapper">
+      <h3 class="ds-bulkOrderForm__heading">{{ section.settings.heading }}</h3>
+      <div class="ds-bulkOrderForm__detail">{{ section.settings.detail_1 }}</div>
+      <div class="ds-bulkOrderForm__detail">{{ section.settings.detail_2 }}</div>
+      <div class="ds-bulkOrderForm__detail">{{ section.settings.detail_3 }}</div>
+      <div class="ds-bulkOrderForm__tableWrapper">
+        <table class="ds-bulkOrderForm__table ds-bulkOrderForm__table--desktop">
+          <thead class="ds-bulkOrderForm__tableHead">
+            <tr class="ds-bulkOrderForm__tableRow">
+              <th class="ds-bulkOrderForm__tableCatalogHead">Catalog ID</th>
+              <th class="ds-bulkOrderForm__tableQtyHead">Quantity</th>
+              <th class="ds-bulkOrderForm__tableCatalogHead">Catalog ID</th>
+              <th class="ds-bulkOrderForm__tableQtyHead">Quantity</th>
+            </tr>
+          </thead>
+          <tbody class="ds-bulkOrderForm__tableBody">
+            {% for block in section.blocks %}
+              <tr class="ds-bulkOrderForm__tableRow" data-table-sku-product-row>
+                <td class="ds-bulkOrderForm__tableCatalogHead" data-table-sku-product-list-wrapper>
+                  <input type="text" class="ds-bulkOrderForm__inputText" value="" data-table-sku-input>
+                  <div class="ds-bulkOrderForm__tableSku" data-table-sku-product-list></div>
+                </td>
+                <td class="ds-bulkOrderForm__tableQtyHead">
+                  <div class="ds-bulkOrderForm__tableQtyHeadWrap" data-table-qty-head>
+                    <input type="number" class="ds-bulkOrderForm__inputQty" id="quantity" value="0" min="1" max="100" data-table-input-qty readonly>
+                    <div class="ds-bulkOrderForm__buttonQtyWrapper">
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'increase')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 0.292885C6.31661 -0.0976157 5.68341 -0.0976157 5.29291 0.292885L0.292891 5.29289C-0.0976302 5.68342 -0.0976302 6.31658 0.292891 6.70711C0.683421 7.09763 1.31658 7.09763 1.70711 6.70711L6.00001 2.41419L10.2929 6.70711C10.6834 7.09763 11.3166 7.09763 11.7071 6.70711C12.0976 6.31658 12.0976 5.68342 11.7071 5.29289L6.70711 0.292885Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'decrease')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 19.3067C6.31661 19.6972 5.68341 19.6972 5.29291 19.3067L0.292891 14.3067C-0.0976302 13.9162 -0.0976302 13.283 0.292891 12.8925C0.683421 12.502 1.31658 12.502 1.70711 12.8925L6.00001 17.1854L10.2929 12.8925C10.6834 12.502 11.3166 12.502 11.7071 12.8925C12.0976 13.283 12.0976 13.9162 11.7071 14.3067L6.70711 19.3067Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </td>
+                <td class="ds-bulkOrderForm__tableCatalogHead" data-table-sku-product-list-wrapper>
+                  <input type="text" class="ds-bulkOrderForm__inputText" value="" data-table-sku-input>
+                  <div class="ds-bulkOrderForm__tableSku" data-table-sku-product-list></div>
+                </td>
+                <td class="ds-bulkOrderForm__tableQtyHead">
+                  <div class="ds-bulkOrderForm__tableQtyHeadWrap" data-table-qty-head>
+                    <input type="number" class="ds-bulkOrderForm__inputQty" id="quantity" value="0" min="1" max="100" data-table-input-qty readonly>
+                    <div class="ds-bulkOrderForm__buttonQtyWrapper">
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'increase')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 0.292885C6.31661 -0.0976157 5.68341 -0.0976157 5.29291 0.292885L0.292891 5.29289C-0.0976302 5.68342 -0.0976302 6.31658 0.292891 6.70711C0.683421 7.09763 1.31658 7.09763 1.70711 6.70711L6.00001 2.41419L10.2929 6.70711C10.6834 7.09763 11.3166 7.09763 11.7071 6.70711C12.0976 6.31658 12.0976 5.68342 11.7071 5.29289L6.70711 0.292885Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'decrease')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 19.3067C6.31661 19.6972 5.68341 19.6972 5.29291 19.3067L0.292891 14.3067C-0.0976302 13.9162 -0.0976302 13.283 0.292891 12.8925C0.683421 12.502 1.31658 12.502 1.70711 12.8925L6.00001 17.1854L10.2929 12.8925C10.6834 12.502 11.3166 12.502 11.7071 12.8925C12.0976 13.283 12.0976 13.9162 11.7071 14.3067L6.70711 19.3067Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <table class="ds-bulkOrderForm__table ds-bulkOrderForm__table--mobile">
+          <thead class="ds-bulkOrderForm__tableHead">
+            <tr class="ds-bulkOrderForm__tableRow">
+              <th class="ds-bulkOrderForm__tableCatalogHead">Catalog ID</th>
+              <th class="ds-bulkOrderForm__tableQtyHead">Quantity</th>
+            </tr>
+          </thead>
+          <tbody class="ds-bulkOrderForm__tableBody">
+            {% for block in section.blocks %}
+              <tr class="ds-bulkOrderForm__tableRow" data-table-sku-product-row>
+                <td class="ds-bulkOrderForm__tableCatalogHead" data-table-sku-product-list-wrapper>
+                  <input type="text" class="ds-bulkOrderForm__inputText" value="" data-table-sku-input>
+                  <div class="ds-bulkOrderForm__tableSku" data-table-sku-product-list></div>
+                </td>
+                <td class="ds-bulkOrderForm__tableQtyHead">
+                  <div class="ds-bulkOrderForm__tableQtyHeadWrap" data-table-qty-head>
+                    <input type="number" class="ds-bulkOrderForm__inputQty" id="quantity" value="0" min="1" max="100" data-table-input-qty readonly>
+                    <div class="ds-bulkOrderForm__buttonQtyWrapper">
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'increase')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 0.292885C6.31661 -0.0976157 5.68341 -0.0976157 5.29291 0.292885L0.292891 5.29289C-0.0976302 5.68342 -0.0976302 6.31658 0.292891 6.70711C0.683421 7.09763 1.31658 7.09763 1.70711 6.70711L6.00001 2.41419L10.2929 6.70711C10.6834 7.09763 11.3166 7.09763 11.7071 6.70711C12.0976 6.31658 12.0976 5.68342 11.7071 5.29289L6.70711 0.292885Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'decrease')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 19.3067C6.31661 19.6972 5.68341 19.6972 5.29291 19.3067L0.292891 14.3067C-0.0976302 13.9162 -0.0976302 13.283 0.292891 12.8925C0.683421 12.502 1.31658 12.502 1.70711 12.8925L6.00001 17.1854L10.2929 12.8925C10.6834 12.502 11.3166 12.502 11.7071 12.8925C12.0976 13.283 12.0976 13.9162 11.7071 14.3067L6.70711 19.3067Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr class="ds-bulkOrderForm__tableRow" data-table-sku-product-row>
+                <td class="ds-bulkOrderForm__tableCatalogHead" data-table-sku-product-list-wrapper>
+                  <input type="text" class="ds-bulkOrderForm__inputText" value="" data-table-sku-input>
+                  <div class="ds-bulkOrderForm__tableSku" data-table-sku-product-list></div>
+                </td>
+                <td class="ds-bulkOrderForm__tableQtyHead">
+                  <div class="ds-bulkOrderForm__tableQtyHeadWrap" data-table-qty-head>
+                    <input type="number" class="ds-bulkOrderForm__inputQty" id="quantity" value="0" min="1" max="100" data-table-input-qty readonly>
+                    <div class="ds-bulkOrderForm__buttonQtyWrapper">
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'increase')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 0.292885C6.31661 -0.0976157 5.68341 -0.0976157 5.29291 0.292885L0.292891 5.29289C-0.0976302 5.68342 -0.0976302 6.31658 0.292891 6.70711C0.683421 7.09763 1.31658 7.09763 1.70711 6.70711L6.00001 2.41419L10.2929 6.70711C10.6834 7.09763 11.3166 7.09763 11.7071 6.70711C12.0976 6.31658 12.0976 5.68342 11.7071 5.29289L6.70711 0.292885Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                      <button class="ds-bulkOrderForm__buttonQty ds-bulkOrderForm__button" type="button"
+                        onclick="adjustQuantity(this, 'decrease')">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M6.70711 19.3067C6.31661 19.6972 5.68341 19.6972 5.29291 19.3067L0.292891 14.3067C-0.0976302 13.9162 -0.0976302 13.283 0.292891 12.8925C0.683421 12.502 1.31658 12.502 1.70711 12.8925L6.00001 17.1854L10.2929 12.8925C10.6834 12.502 11.3166 12.502 11.7071 12.8925C12.0976 13.283 12.0976 13.9162 11.7071 14.3067L6.70711 19.3067Z"
+                            fill="#525252" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <div class="ds-bulkOrderForm__addToCartWrap">
+          <button class="ds-bulkOrderForm__addToCart" type="button" data-submit-button>Add To Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function adjustQuantity(button, action) {
+    let input = button.closest('[data-table-qty-head]').querySelector('[data-table-input-qty]');
+    let value = parseInt(input.value, 10);
+    if (action === 'increase') {
+      input.value = value + 1;
+    } else if (action === 'decrease' && value > 1) {
+      input.value = value - 1;
+    }
+  }
+
+  // SKU input handling
+  const skuInputElements = document.querySelectorAll('[data-table-sku-input]');
+  if (skuInputElements.length > 0) {
+    skuInputElements.forEach((skuInputElement) => {
+      skuInputElement.addEventListener('input', function handleInput() {
+        const searchTerm = this.value;
+        const productListWrapper = this.closest('[data-table-sku-product-list-wrapper]');
+        const productSuggestionList = productListWrapper.querySelector('[data-table-sku-product-list]');
+
+        if (this.value == null || this.value === '') {
+          this.setAttribute('data-table-sku-input', '');
+          productListWrapper.nextElementSibling.querySelector('[data-table-input-qty]').value = 0;
+          productSuggestionList.style.maxHeight = '0';
+          productSuggestionList.style.opacity = '0';
+        } else {
+          setTimeout(function () {
+            productSuggestionList.style.opacity = '1';
+            productSuggestionList.style.maxHeight = (productSuggestionList.scrollHeight + 5) + 'px';
+          }, 600);
+        }
+
+        // Add event listener to hide product suggestion list when clicking outside
+        document.body.addEventListener('click', function handleBodyClick(event) {
+          const isClickedInsideSuggestionList = event.target.closest('[data-table-sku-product-list]') !== null;
+          const isClickedInsideSkuInput = event.target.closest('[data-table-sku-input]') !== null;
+          if (!isClickedInsideSuggestionList && !isClickedInsideSkuInput) {
+            productSuggestionList.style.maxHeight = '0';
+            productSuggestionList.style.opacity = '0';
+          }
+        });
+
+        if (this.value !== null && this.value !== '') {
+          fetch(`${window.Shopify.routes.root}search/suggest.json?q=${searchTerm}&resources[type]=product&resources[options][unavailable_products]=hide&resources[options][fields]=title,product_type,variants.title,variants.sku`)
+          .then((response) => response.json())
+          .then((suggestions) => {
+            const productSuggestions = suggestions.resources.results.products;
+            if (productSuggestions.length > 0) {
+
+              let productSuggestionHTML = '';
+              productSuggestions.forEach((product, index) => {
+                if (product.variants.length > 0 && product.variants[0].available) {
+                  const variantId = product.variants[0].id;
+                  productSuggestionHTML += `
+                    <div class="ds-bulkOrderForm__tableSkuRow" data-sku-product-variant-id="${variantId}">
+                      <div class="ds-bulkOrderForm__tableSkuCol ds-bulkOrderForm__tableSkuCol--left">
+                        <img class="ds-bulkOrderForm__tableSkuImage" src="${product.featured_image.url}" alt="${product.featured_image.alt}">
+                      </div>
+                      <div class="ds-bulkOrderForm__tableSkuCol ds-bulkOrderForm__tableSkuCol--right">
+                        <h3 class="ds-bulkOrderForm__tableSkuTitle" data-sku-product-title>${product.title} / ${product.variants[0].title}</h3>
+                        <p class="ds-bulkOrderForm__tableSkuVarTitle">Variant: ${product.variants[0].title}</p>
+                        <p class="ds-bulkOrderForm__tableSkuPrice">${product.price}</p>
+                      </div>
+                    </div>`;
+                }
+              });
+
+              productSuggestionList.innerHTML = productSuggestionHTML;
+
+              const skuRows = document.querySelectorAll('[data-sku-product-variant-id]');
+              if (skuRows) {
+                skuRows.forEach((row) => {
+                  row.addEventListener('click', function handleRowClick() {
+                    const productTitle = this.querySelector('[data-sku-product-title]').textContent;
+                    const variantId = this.getAttribute('data-sku-product-variant-id');
+                    const skuInput = productListWrapper.querySelector('[data-table-sku-input]');
+                    skuInput.value = productTitle;
+                    skuInput.setAttribute('data-table-sku-input', variantId);
+                    productSuggestionList.style.maxHeight = '0';
+                    productSuggestionList.style.opacity = '0';
+                  });
+                });
+              }
+            }
+          })
+          .catch((error) => {
+            console.log('Error fetching suggestions:', error);
+            console.error('Error fetching suggestions:', error);
+          });
+        }
+      });
+
+      let productSuggestionListTable = document.querySelectorAll('[data-table-sku-product-list]');
+      skuInputElement.addEventListener('focus', function () {
+        productSuggestionListTable.forEach((productSuggestionElement) => {
+          if (parseFloat(getComputedStyle(productSuggestionElement).opacity) === 1 && parseFloat(getComputedStyle(productSuggestionElement).maxHeight) > 0) {
+            productSuggestionElement.style.maxHeight = '0';
+            productSuggestionElement.style.opacity = '0';
+          }
+        });
+      });
+
+    });
+  }
+
+  let cartProducts = [];
+  const submitButton = document.querySelector('[data-submit-button]');
+
+  submitButton.addEventListener('click', function handleButtonClick() {
+    cartProducts = [];
+    const productRows = document.querySelectorAll('[data-table-sku-product-list-wrapper]');
+
+    productRows.forEach((row) => {
+      const productId = row.querySelector('[data-table-sku-input]').getAttribute('data-table-sku-input');
+      const quantity = row.nextElementSibling.querySelector('[data-table-input-qty]').value;
+
+      if (quantity >= 0 && productId.trim() !== '') {
+        const existingProductIndex = cartProducts.findIndex((product) => product.id === productId);
+        if (existingProductIndex !== -1) {
+          cartProducts[existingProductIndex].quantity = quantity;
+        } else {
+          cartProducts.push({
+            id: productId,
+            quantity: quantity
+          });
+        }
+      }
+    });
+
+    runFetchAdd();
+  });
+
+  function runFetchAdd() {
+    const apiUrl = '/cart/add.js';
+    const payload = {
+      items: cartProducts.map(product => ({
+        id: product.id,
+        quantity: product.quantity
+      }))
+    };
+
+    fetch(apiUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Products added to cart:', data);
+    })
+    .catch(error => {
+      console.log('Error adding products to cart:', error);
+      console.error('Error adding products to cart:', error);
+    });
+  }
+</script>
+
+{%- schema -%}
+{
+  "name": "Bulk Order Form",
+  "settings": [
+    {
+      "id": "heading",
+      "type": "textarea",
+      "label": "Heading"
+    },
+    {
+      "id": "detail_1",
+      "type": "richtext",
+      "label": "Details Text 1"
+    },
+    {
+      "id": "detail_2",
+      "type": "richtext",
+      "label": "Details Text 2"
+    },
+    {
+      "id": "detail_3",
+      "type": "richtext",
+      "label": "Details Text 3"
+    }
+  ],
+  "max_blocks": 10,
+  "blocks": [
+    {
+      "type": "order-form",
+      "name": "Add Fields",
+      "settings": []
+    }
+  ]
+}
+{%- endschema -%}

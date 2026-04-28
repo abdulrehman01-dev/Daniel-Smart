@@ -1,0 +1,625 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css"
+  integrity="sha512-FP6TFgVsqJPHwPLCJbSzcgq0BPrbcfVsS+9Z52LI4m4dpTr0AzP5EN+PKIe6BJL1RcNtp7slkTH4cOk6tmxRmg=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+>
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  .dm-dealerpage__background{
+  background-color: var(--secondary-background);
+  }
+  .section-{{ section.id }}-padding {
+  display: flex;
+  flex-direction: column;
+  max-width:1340px;
+  gap:44px;
+  }
+  .top-section,
+  .bottom-section {
+  width:100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  }
+  .top-section {
+  background-image: url("https://cdn.shopify.com/s/files/1/0848/2131/1802/files/86cc754f67_1.jpg?v=1703762120");
+  background-repeat: no-repeat;
+  background-size: cover;
+  display:block;
+  border-radius: 5px 5px 0px 0px;
+  }
+
+  .bottom-section {
+
+  background-color: var(--color-white);
+  }
+  .dm-dealerpage__subheading{
+  width: 50%;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size--14);
+  margin-top:20px;
+  margin-bottom:20px;
+  line-height: unset;
+  }
+  .dm-dealerpage__text ul li {
+  margin-left: 20px;
+  padding-bottom: 10px;
+  line-height: var(--line-height--normal);
+  }
+  .dm-dealerpage__notetext{
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 400;
+  color: #67656C;
+  margin-top:20px;
+  line-height: unset;
+  }
+  .dm-dealerpage__text{
+  line-height: unset;
+  color:var(--color-white);
+  margin-top: 21px;
+  }
+  .dm-dealerpage__linktext{
+  margin-top:20px;
+  }
+  .dm-dealerpage__top {
+  padding: 60px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  }
+  .dm-dealerpage__bottom{
+  padding: 109px 101px;
+  border-radius: 0px 0px 5px 5px;
+  }
+  .first-last-name {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  }
+  .first-name-main, .last-name-main {
+  width: 100%;
+  }
+  .field {
+  border-radius: 15px;
+  background: var(--border-background);
+  }
+  .field {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  }
+  .field input {
+  width: inherit;
+  border: none;
+  background: inherit;
+  text-align: justify;
+  padding: 11px 11px 11px 22px;
+  height: 47px;
+  }
+  p.text-main-para {
+  margin-top: 20px;
+  margin-bottom: 13px;
+  }
+  .field textarea{
+  width: inherit;
+  border: none;
+  background: inherit;
+  text-align: justify;
+  padding: 11px 11px 11px 22px;
+  height: 96px;
+  }
+  .last-comment{
+  width:100%;
+  }
+  .last-filed{
+  border-radius: 20px;
+  }
+  button.submit {
+  margin: 0rem 0 2.188rem;
+  border-radius: 15px;
+  background: var(--color-orange);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  }
+  .button, .shopify-challenge__button, button.submit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  max-width:440px;
+  justify-content: center;
+  margin: 0 auto;
+  border: none;
+  height: 52px;
+  margin-top: 40px;
+  cursor: pointer;
+  }
+  .dm-dealer__fromsub-heading{
+  line-height: unset;
+  }
+  input#country {
+  padding: 11px 0px 11px 0px;
+  background: #fff;
+  border: 2px solid #ECF2F7;
+  border-top-right-radius: 55px;
+  border-bottom-right-radius: 55px;
+  }
+  input[type="submit"] {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  cursor:pointer;
+  }
+  .login-text{
+  color:var(--color-orange);
+  }
+  .dm-dealer__topheading{
+  font-size:30px;
+  color:var(--color-white);
+  }
+  .dm-dealer__fromheading
+  {
+  font-size:30px;
+  margin: 10px 0px 10px 0px;
+  }
+  .already-account{
+
+  margin: 0 auto;
+  color: #7B8389;
+
+  }
+  .field select {
+  border: none;
+  background: inherit;
+  text-align: justify;
+  width: -webkit-fill-available;
+  height: 31px;
+  }
+  .field-option {
+  padding: 11px 11px 11px 22px;
+  display: flex;
+  justify-content: space-between;
+  height:47px;
+  }
+  button#apply-now {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  height: 52px;
+  cursor: pointer;
+  margin:0;
+  width: 100%;
+  max-width: 200px;
+  border-radius: 15px;
+  }
+  .dm-dealerpage__top-left,.dm-dealerpage__top-right{
+  width:50%;
+  }
+  .dm-dealerpage__top-right {
+  text-align: -webkit-right;
+  }
+  .first-last-name.two-field {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  }
+  .field.field-option.no-flag {
+  padding: 0px 11px 0px 22px;
+  }
+  .field select#phone {
+  width: auto;
+  }
+  .file-upload-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 96px;
+  padding: 0px 11px 0px 22px;
+  }
+
+  .choose-file {
+  margin-right: 8px;
+  }
+
+  .file-input-container {
+  display: flex;
+  align-items: center;
+  }
+
+  .file-input {
+  display: none; /* Hide the original file input */
+  }
+
+  .upload-button {
+  cursor: pointer;
+  padding: 8px 12px;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  }
+
+  .upload-button svg {
+  margin-left: 8px;
+  }
+
+
+
+  @media (max-width: 1024px) {
+  .dm-dealerpage__bottom {
+  padding: 60px 60px;
+  }
+  .button, .shopify-challenge__button, button.submit{
+  margin-bottom: 22px;
+  }
+  }
+  @media (max-width: 624px) {
+  .dm-dealerpage__bottom {
+  padding: 40px 40px;
+  }
+  .first-last-name.two-field{
+  gap: 40px;
+  }
+  .dm-dealerpage__top {
+  flex-direction: column;
+  align-items: center;
+  }
+  .dm-dealerpage__top-right {
+  text-align:unset;
+  }
+  .dm-dealerpage__top {
+  padding: 15px 15px;
+  }
+  .dm-dealerpage__top-left,.dm-dealerpage__top-right{
+  width:100%;
+  }
+  .dm-dealerpage__subheading{
+  width: 90%;
+  }
+
+  .first-last-name {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: unset;
+  }
+  .first-name-main, .last-name-main {
+  width: 100%;
+  }
+
+  }
+  @media(max-width: 420px ){
+  .dm-dealerpage__bottom{
+  padding: 15px 15px;
+  }
+  .dm-dealer__fromheading{
+  font-size: 20px;
+  }
+  .first-last-name.two-field{
+  flex-direction:column;
+  gap:20px;
+  }
+
+  }
+
+  @media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  }
+{%- endstyle -%}
+
+<div class="dm-dealerpage__background">
+  <div class=" page-width  section-{{ section.id }}-padding ">
+    <div class="top-section dm-dealerpage__topWrapper">
+      <div class="dm-dealerpage__top">
+        <div class="dm-dealerpage__top-left">
+          <h2 class="text-main-heading dm-dealer__topheading">{{ section.settings.wwu_main_title }}</h2>
+
+          <div class="text-main-para dm-dealerpage__text">{{ section.settings.paragraph }}</div>
+        </div>
+        <div class="dm-dealerpage__top-right">
+          <button class="submit" id="apply-now">
+            <input type="submit" value="Apply now">
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-section dm-dealerpage__bottom">
+      <h2 class="text-main-heading dm-dealer__fromheading">JOB SUBMISSION FORM</h2>
+      {% form 'contact' %}
+        {{ form.errors | default_errors }}
+        <p class="dm-dealer__filedtitle text-main-para">Positions Available <span>*</span></p>
+        <div class="first-name">
+          <div class="field field-option">
+            <select name="contact[positions_available]" id="jobForm-positions-available" class="custom-select" required>
+              <option value="" selected disabled>Select</option>
+              <option value="volvo">Volvo</option>
+              <option value="saab">Saab</option>
+              <option value="opel">Opel</option>
+              <option value="audi">Audi</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="dm-dealer__filedtitle text-main-para">Name<span>*</span></p>
+        <div class="first-last-name two-field">
+          <div class="first-name-main">
+            <div class="field">
+              <input
+                type="text"
+                name="customer[first_name]"
+                id="JobForm-FirstName"
+                {% if form.business_owner_first_name %}
+                  value="{{ form.business_owner_first_name }}"
+                {% endif %}
+                placeholder="Enter first name"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <div class="field">
+              <input
+                type="text"
+                name="customer[last_name]"
+                id="JobForm-LastName"
+                {% if form.first_name %}
+                  value="{{ form.first_name }}"
+                {% endif %}
+                placeholder="Enter last name"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Address</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_street_address]"
+                id="JobForm-BusinessOwnerStreetAddress"
+                {% if form.business_owner_street_address %}
+                  value="{{ form.business_owner_street_address }}"
+                {% endif %}
+                placeholder="Enter street address"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Address Line 2</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_street_address2]"
+                id="JobForm-StreetAddress2"
+                {% if form.business_owner_street_address2 %}
+                  value="{{ form.business_owner_street_address2 }}"
+                {% endif %}
+                placeholder="Enter street address 2"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">City</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_city]"
+                id="JobForm-City"
+                {% if form.business_owner_city %}
+                  value="{{ form.business_owner_city }}"
+                {% endif %}
+                placeholder="Enter your city"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Phone</p>
+            <div class="field">
+              <input
+                type="tel"
+                name="contact[business_owner_phone]"
+                id="JobForm-Phone"
+                {% if form.business_owner_phone %}
+                  value="{{ form.business_owner_phone }}"
+                {% endif %}
+                placeholder="Enter phone number"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name two-field">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">State</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_state]"
+                id="JobForm-State"
+                {% if form.business_owner_state %}
+                  value="{{ form.business_owner_state }}"
+                {% endif %}
+                placeholder="Enter your State"
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Zip Code</p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_zip_code]"
+                id="JobForm-ZipCode"
+                {% if form.business_owner_zip_code %}
+                  value="{{ form.business_owner_zip_code }}"
+                {% endif %}
+                placeholder="Enter your Zip Code"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Country <span>*</span></p>
+            <div class="field">
+              <input
+                type="text"
+                name="contact[business_owner_country]"
+                id="JobForm-Country"
+                {% if form.business_owner_country %}
+                  value="{{ form.business_owner_country }}"
+                {% endif %}
+                placeholder="Enter your country"
+                required
+              >
+            </div>
+          </div>
+          <div class="last-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">Email</p>
+            <div class="field">
+              <input
+                type="email"
+                name="contact[email]"
+                id="JobForm-UserName"
+                {% if form.business_owner_email %}
+                  value="{{ form.business_owner_email }}"
+                {% endif %}
+                placeholder="Enter your email"
+                required
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="first-last-name">
+          <div class="first-name-main">
+            <p class="dm-dealer__filedtitle text-main-para">phone</p>
+            <div class="field field-option no-flag">
+              <select name="contact[country_code]" id="phone" class="custom-select">
+                <option value="" selected disabled>+92</option>
+                <option value="volvo">Volvo</option>
+                <option value="saab">Saab</option>
+                <option value="opel">Opel</option>
+                <option value="audi">Audi</option>
+              </select>
+              <input type="text" name="contact[phone_number]" id="country" placeholder="Enter your phone number">
+            </div>
+          </div>
+        </div>
+
+        <div class="last-name-main last-comment">
+          <p class="dm-dealer__filedtitle text-main-para">Upload your Resume <span>*</span></p>
+          <div class="field last-filed file-upload-container">
+            <label for="myFile" class="choose-file">Choose a File</label>
+            <div class="file-input-container">
+              <input type="file" id="myFile" name="contact[file_upload]" class="file-input" required>
+              <label for="myFile" class="upload-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+                  <path opacity="0.5" fill-rule="evenodd" clip-rule="evenodd"
+                    d="M3.125 14.8438C3.55647 14.8438 3.90625 15.1935 3.90625 15.625C3.90625 17.1202 3.90791 18.163 4.0137 18.9499C4.11646 19.7143 4.30443 20.119 4.59272 20.4073C4.88101 20.6956 5.28578 20.8835 6.05013 20.9864C6.83695 21.0921 7.87978 21.0938 9.375 21.0938H15.625C17.1202 21.0938 18.163 21.0921 18.9499 20.9864C19.7143 20.8835 20.119 20.6956 20.4073 20.4073C20.6956 20.119 20.8835 19.7143 20.9864 18.9499C21.0921 18.163 21.0938 17.1202 21.0938 15.625C21.0938 15.1935 21.4435 14.8438 21.875 14.8438C22.3065 14.8438 22.6562 15.1935 22.6562 15.625V15.6822C22.6562 17.1068 22.6562 18.255 22.5349 19.1581C22.4089 20.0957 22.1392 20.8851 21.5122 21.5121C20.8851 22.1392 20.0957 22.4089 19.1581 22.5349C18.255 22.6562 17.1068 22.6562 15.6822 22.6562H9.31784C7.89327 22.6562 6.74502 22.6562 5.84193 22.5349C4.90431 22.4089 4.11487 22.1392 3.48787 21.5122C2.86087 20.8851 2.59119 20.0957 2.46513 19.1581C2.34371 18.255 2.34373 17.1068 2.34375 15.6822C2.34375 15.6631 2.34375 15.6441 2.34375 15.625C2.34375 15.1935 2.69353 14.8438 3.125 14.8438Z"
+                    fill="#1C274C" />
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M12.4997 2.34375C12.7191 2.34375 12.9282 2.43596 13.0762 2.59783L17.2429 7.15513C17.534 7.47356 17.512 7.96773 17.1935 8.25888C16.8751 8.55002 16.3809 8.5279 16.0898 8.20946L13.2809 5.13729V16.6667C13.2809 17.0981 12.9311 17.4479 12.4997 17.4479C12.0682 17.4479 11.7184 17.0981 11.7184 16.6667V5.13729L8.9096 8.20946C8.61846 8.5279 8.12429 8.55002 7.80585 8.25888C7.48741 7.96773 7.46528 7.47356 7.75643 7.15513L11.9231 2.59783C12.0711 2.43596 12.2803 2.34375 12.4997 2.34375Z"
+                    fill="#1C274C" />
+                </svg>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="last-name-main last-comment">
+          <p class="dm-dealer__filedtitle text-main-para">Cover Letter <span>*</span></p>
+          <div class="field last-filed">
+            <textarea
+              name="contact[cover_letter]"
+              id="DealerForm-CoverLetter"
+              {% if form.cover_letter %}
+                placeholder="{{ form.cover_letter }}"
+              {% endif %}
+              placeholder="Enter your cover letter"
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <button class="submit">
+          <input type="submit" value="submit">
+        </button>
+      {% endform %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "some name",
+  "settings": [
+    {
+      "type": "text",
+      "id": "wwu_main_title",
+      "label": "Main Heading",
+      "default": "WORK WITH US"
+    },
+
+    {
+      "type": "richtext",
+      "id": "paragraph",
+      "label": "Paragraph"
+    },
+
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "WORK WITH US"
+    }
+  ]
+}
+{% endschema %}

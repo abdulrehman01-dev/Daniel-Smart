@@ -1,0 +1,28 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "aad3b23e-a586-4a58-9cd1-d194ca0e9583": {
+      "type": "Dealer-form",
+      "settings": {
+        "dealer_main_title": "REQUEST A DEALER ACCOUNT",
+        "dealer_sub_title": "DANIEL SMART MANUFACTURING INC. SELLS WHOLESALE ONLY TO LEGITIMATE BUSINESSES.",
+        "dealer_link_text": "<p>Already have an Account? <a href=\"#\" title=\"#\">Login<\/a><\/p>",
+        "paragraph": "<ol><li>  Please tell us a little more about yourself and your business using the Become a Dealer Form below to help get the process started<\/li><li>Once preliminary information is approved our Team will notify you via email<\/li><li>Your Account will be assigned an Account Manager and a formal Dealer Account Application will be required prior to your first order<\/li><li>To help get the process started, please print the Dealer Account Application and fax completed copy to 443-961-8507, and mail the original copy to:<\/li><\/ol><p>New Dealer Accounts<\/p><p>Daniel Smart Manufacturing, Inc.<\/p><p>6252 Frankford Ave.<\/p><p>Baltimore, MD 21206<\/p>",
+        "notetext": "<p><em>Please Note:<\/em><\/p><p><em>*If any false or inaccurate information is provided, your request will be rejected.<\/em><\/p>",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "aad3b23e-a586-4a58-9cd1-d194ca0e9583"
+  ]
+}

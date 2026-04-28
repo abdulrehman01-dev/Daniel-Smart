@@ -1,0 +1,118 @@
+{
+  "sections": {
+    "0fbbc233-c816-430e-a31a-b1f4898ba410": {
+      "type": "ds-image-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Web-banners.png",
+        "image_mbl": "shopify:\/\/shop_images\/Hero-mobile-banner.png",
+        "image_url": "shopify:\/\/products\/2132",
+        "text": "Shop Now",
+        "btn_link": "shopify:\/\/pages\/contact",
+        "text-color": "#ffffff",
+        "top_bottom": 90,
+        "left_right": 10,
+        "font-size": 20,
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "4fb0e0fc-4042-4f98-a20f-4eb10464fec1": {
+      "type": "home-bestseller",
+      "blocks": {
+        "4f9db200-c4c2-4dd6-bec7-424084ef75e0": {
+          "type": "image",
+          "settings": {
+            "image_dsk": "shopify:\/\/shop_images\/Catalogue-Mens.png",
+            "image_mbl": "shopify:\/\/shop_images\/Catalogue-Mens-mobile.png",
+            "sub_heading": "Best  Seller",
+            "heading": "MENS  BESTSELLER",
+            "btn_link": "shopify:\/\/products\/2130",
+            "btntext": "VIEW ALL"
+          }
+        },
+        "ca53868e-8ae8-498c-a856-6829f8b3c147": {
+          "type": "image",
+          "settings": {
+            "image_dsk": "shopify:\/\/shop_images\/Catalogue-Womens.png",
+            "image_mbl": "shopify:\/\/shop_images\/Catalogue-Womens-Mobile.png",
+            "sub_heading": "",
+            "heading": "",
+            "btn_link": "shopify:\/\/products\/2112",
+            "btntext": ""
+          }
+        }
+      },
+      "block_order": [
+        "4f9db200-c4c2-4dd6-bec7-424084ef75e0",
+        "ca53868e-8ae8-498c-a856-6829f8b3c147"
+      ],
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "0021b27f-22b3-44fe-a05c-8486429ce9c0": {
+      "type": "home-shopwithus",
+      "blocks": {
+        "917f76d6-8f0a-4938-981d-158df50e96e2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1-icon-free-shipping-white_1.png",
+            "sub_head": "FREE SHIPPING"
+          }
+        },
+        "0d1c32ff-9c6a-4803-80b2-bf472961781b": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/2-icon-warranty-white_1.png",
+            "sub_head": "LIFETIME WARRANTY"
+          }
+        },
+        "fd0344b6-ae22-4ed6-92b7-931302993e38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3-icon-quality-white_1.png",
+            "sub_head": "QUALITY SERVICE"
+          }
+        },
+        "96157fc8-43bd-419f-a645-cd9b03fca5f5": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/4-icon-money-back_60ccbc04-3aa0-46d6-b93a-d3757ee1d81b_1.png",
+            "sub_head": "MONEY-BACK GUARANTEE"
+          }
+        },
+        "33427bb8-12d7-4748-a3c0-397769bb5b61": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5-icon-returns_77ca40db-7f20-483f-9df0-48a37fa24abb_1.png",
+            "sub_head": "EASY RETURNS"
+          }
+        }
+      },
+      "block_order": [
+        "917f76d6-8f0a-4938-981d-158df50e96e2",
+        "0d1c32ff-9c6a-4803-80b2-bf472961781b",
+        "fd0344b6-ae22-4ed6-92b7-931302993e38",
+        "96157fc8-43bd-419f-a645-cd9b03fca5f5",
+        "33427bb8-12d7-4748-a3c0-397769bb5b61"
+      ],
+      "settings": {
+        "bg_img_dsk": "shopify:\/\/shop_images\/Why-Shop-With-Us-Web-Banner.png",
+        "bg_img_mbl": "shopify:\/\/shop_images\/Why-Shop-With-Us-Mobile-Banner.png",
+        "first_head": "WHY SHOP WITH US",
+        "second_head": "OUR VISION",
+        "para": "“To be your ONE-STOP-SHOP for the ride of your life with Top of the line,  innovative in design, and genuine high quality material products constructed  by finest level of craftsmanship”.",
+        "btn_link": "shopify:\/\/products\/2130",
+        "btn_text": "",
+        "padding_top": 16,
+        "padding_bottom": 10
+      }
+    }
+  },
+  "order": [
+    "0fbbc233-c816-430e-a31a-b1f4898ba410",
+    "4fb0e0fc-4042-4f98-a20f-4eb10464fec1",
+    "0021b27f-22b3-44fe-a05c-8486429ce9c0"
+  ]
+}

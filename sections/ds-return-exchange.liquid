@@ -1,0 +1,158 @@
+<style>
+  .return-exchange {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .return-exchange .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .return-exchange-text-container {
+    padding: unset;
+  }
+
+  .return-exchange .return-exchange-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container h4 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 15px;
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container em {
+    font-size: var(--font-size--16);
+    font-style: var(--font-style-italic);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container ul {
+    padding-left: 20px;
+  }
+
+  .return-exchange .return-exchange-container .return-exchange-text-container li {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .return-exchange {
+      padding: 20px;
+    }
+    .return-exchange .breadcrumbs {
+      margin: 0 0 15px;
+    }
+    .return-exchange .return-exchange-container {
+      padding: 20px;
+    }
+    .return-exchange .return-exchange-container .return-exchange-text-container h3 {
+
+
+      /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .return-exchange .return-exchange-container .return-exchange-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="return-exchange">
+  {% render 'breadcrumbs' %}
+  <div class="return-exchange-container">
+    <div class="return-exchange-text-container page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Return and Exchange",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Return and Exchange",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

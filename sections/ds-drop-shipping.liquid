@@ -1,0 +1,227 @@
+<style>
+  .drop-shipping {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .drop-shipping .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .drop-shipping-text-container {
+    padding: unset;
+  }
+
+  .drop-shipping .drop-shipping-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container h4 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 15px;
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container h5 {
+    font-size: var(--font-size--16);
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-main);
+    color: var(--color-custom-black);
+
+
+    /*
+
+   letter-spacing: var(--letter-spacing-normal); 
+   line-height: var(--line-height-normal); 
+*/
+    margin-bottom: 15px;
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container ol {
+    padding-left: 20px;
+  }
+
+  .drop-shipping .drop-shipping-container .drop-shipping-text-container li {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .drop-shipping-button {
+    width: 100%;
+    border: 1px solid var(--color-font-secondary);
+    border-radius: 5px;
+    margin-bottom: 15px;
+  }
+
+  .drop-shipping-button .drop-shipping-button-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 39px;
+  }
+
+  .drop-shipping-button .drop-shipping-button-container .drop-shipping-button-text p {
+    font-size: var(--font-size--16);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+    margin: unset;
+  }
+
+  .drop-shipping-button .drop-shipping-button-container .drop-shipping-link a {
+    padding: 14px 117px;
+    color: var(--color-white);
+    font-size: var(--font-size--16);
+    font-family: var(--font-main);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+    text-transform: var(--text-uppercase);
+    background-color: var(--color-orange);
+    border-radius: 10px;
+    box-shadow: 0 5px var(--color-btn-shodow);
+  }
+
+  @media only screen and (max-width: 767px) {
+    .drop-shipping {
+      padding: 20px;
+    }
+    .drop-shipping .breadcrumbs {
+      margin: 0 0 15px;
+    }
+    .drop-shipping .drop-shipping-container {
+      padding: 20px;
+    }
+    .drop-shipping .drop-shipping-container .drop-shipping-text-container h3 {
+      margin-bottom: 15px;
+    }
+
+    .drop-shipping-button .drop-shipping-button-container {
+      flex-direction: column;
+      padding: 5px 0 20px;
+    }
+
+    .drop-shipping-button-text {
+      margin-bottom: 10px;
+    }
+    .drop-shipping-button .drop-shipping-button-container .drop-shipping-link a {
+      padding: 15px 25px;
+    }
+  }
+</style>
+
+<div class="drop-shipping">
+  {% render 'breadcrumbs' %}
+  <div class="drop-shipping-container">
+    <div class="drop-shipping-text-container page-width">
+      {% assign pageContent = page.content | split: '[tab]' %}
+      <h3>{{ page.title }}</h3>
+      <p>{{ pageContent | first }}</p>
+      <div class="drop-shipping-button">
+        <div class="drop-shipping-button-container">
+          <div class="drop-shipping-button-text">
+            <p>{{ section.settings.text }}</p>
+          </div>
+          <div class="drop-shipping-link">
+            <a href="{{ section.settings.link }}">{{ section.settings.linktext }}</a>
+          </div>
+        </div>
+      </div>
+      <p>{{ pageContent | last }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Drop Shipping",
+    "settings": [
+      {
+        "type": "text",
+        "id": "text",
+        "label": "Text"
+      }, {
+        "type": "url",
+        "id": "link",
+        "label": "Button link"
+      }, {
+        "type": "text",
+        "id": "linktext",
+        "label": "Text"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Ds Drop Shipping",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

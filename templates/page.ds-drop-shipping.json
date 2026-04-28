@@ -1,0 +1,42 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "80b4f95f-9fce-40cd-a0bd-a2fdb7368b50": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "DROP SHIPPING",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "51d38553-26d6-4bb4-b250-6082a894d333": {
+      "type": "ds-drop-shipping",
+      "settings": {
+        "text": "Simply complete the",
+        "link": "#",
+        "linktext": "BECOME A DEALER FORM"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "80b4f95f-9fce-40cd-a0bd-a2fdb7368b50",
+    "51d38553-26d6-4bb4-b250-6082a894d333"
+  ]
+}

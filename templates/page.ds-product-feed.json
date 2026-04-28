@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "d328d70e-cc67-4b69-aef7-74f9aa3b80c8": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "PRODUCT FEED DOWNLOAD INFORMATION",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "e1099d81-63a2-46c5-9bbf-1b5a79ba10a3": {
+      "type": "ds-product-feed",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "d328d70e-cc67-4b69-aef7-74f9aa3b80c8",
+    "e1099d81-63a2-46c5-9bbf-1b5a79ba10a3"
+  ]
+}

@@ -1,0 +1,108 @@
+<style>
+  .privacy {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .privacy .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .privacy-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+  .privacy-text-container {
+    padding: unset;
+  }
+
+  .privacy-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 24px;
+  }
+
+  .privacy-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 10px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .privacy-text-container strong {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .privacy {
+      padding: 20px;
+    }
+
+    .privacy .breadcrumbs {
+      margin: 0 0 15px;
+    }
+    .privacy-container {
+      padding: 20px;
+    }
+    .privacy-text-container h3 {
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .privacy-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+
+</style>
+
+<div class="privacy">
+  {% render 'breadcrumbs' %}
+  <div class="privacy-container">
+    <div class="privacy-text-container static-pages page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Privacy",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Privacy",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

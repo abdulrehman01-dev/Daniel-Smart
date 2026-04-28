@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "c99437c0-b7ca-4b21-b3a6-edb103e40ee6": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "TERMS OF USE",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "4f7655e8-4900-4ec2-9045-f302772a9501": {
+      "type": "ds-terms-of-use",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "c99437c0-b7ca-4b21-b3a6-edb103e40ee6",
+    "4f7655e8-4900-4ec2-9045-f302772a9501"
+  ]
+}

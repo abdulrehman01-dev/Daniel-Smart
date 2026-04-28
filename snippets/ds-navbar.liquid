@@ -1,0 +1,713 @@
+<style>
+  .header .hb__header___bottom_nav {
+    width: 100%;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .hb__header___bottom_nav .hb__header___bottom_nav_menu {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-right: 1px solid #e5e5e5;
+    padding-right: 18px;
+  }
+
+  .hb__header___bottom_nav .hb__header___bottom_nav_wishlist {
+    border-left: 1px solid rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    max-width: 4%;
+    flex: 0 0 4%;
+  }
+
+  .header .hb__header___bottom_nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-width: 88%;
+    flex: 0 0 88%;
+  }
+
+  .header .hb__header___bottom_nav > ul {
+    display: flex;
+    overflow-x: scroll;
+    list-style: none;
+    align-items: center;
+  }
+
+  .hb__header___bottom_nav_menu a {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-font-secondary-black);
+    text-decoration: none;
+    text-transform: uppercase;
+    display: block;
+    border-top: 2px solid transparent;
+    border-bottom: 2px solid transparent;
+    transition: all 150ms ease-in-out;
+    line-height: var(--line-height--normal);
+  }
+  .hb__header___bottom_nav_menu svg {
+    min-width: 20px;
+  }
+  .header .hb__header___bottom_nav ul .parent__nav_item {
+    margin-left: 8px;
+    margin-right: 8px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .header .hb__header___bottom_nav ul .parent__nav_item > a {
+    font-size: var(--font-size--13);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-font-secondary-black);
+    text-decoration: none;
+    text-transform: uppercase;
+    display: block;
+    border-top: 2px solid transparent;
+    transition: all 150ms ease-in-out;
+    white-space: nowrap;
+    line-height: normal;
+    letter-spacing: -0.25px;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  .header .hb__header___bottom_nav {
+    display: flex;
+    justify-content: space-between;
+    min-height: 54px;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap {
+    position: absolute;
+    left: 0;
+    top: 98%;
+    z-index: 9;
+    display: none;
+    box-shadow: 0px 4px 10px 0px #00000012;
+    background-color: #fff;
+  }
+  /* .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_simple_dropdown{
+    top: 100%;
+  } */
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu {
+    /* height: 450px; */
+    max-height:90vh;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_simple_dropdown {
+    padding: 10px 0;
+    box-shadow: 0px 4px 5px 3px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+    max-width: 220px;
+    width: 100%;
+    background: #fff;
+    left: initial;
+    transform: translateX(-15px);
+    max-height: 50vh;
+    overflow-y: scroll;
+  }
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_simple_dropdown .child {
+    max-width: 100%;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_simple_dropdown ul.child li a {
+    display: block;
+    padding: 7px 0 7px 15px;
+    color: #000;
+    font-size: var(--font-size--12);
+    font-weight: 400;
+    text-decoration: none;
+    line-height: var(--line-height--normal);
+    letter-spacing: var(--letter-spacing--normal);
+    word-break: break-word;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_simple_dropdown ul.child li a:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+    opacity: 1;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__container {
+    height: 100%;
+  }
+
+  .header .hb__header___bottom_nav ul .parent__nav_item:hover .hb__header__menuDropdown_wrap {
+    display: block;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap {
+      flex: 0 0 22%;
+      max-width: 22%;
+    }
+    
+    .header
+      .hb__header___bottom_nav
+      .hb__header__menuDropdown_wrap.is_megamenu
+      .hb__header__megamenu_inner
+      .hb__header__megamenu_image_wrap .hb__header__megamenu_popular_pro_wrap a{
+        display: flex;
+        justify-content: center;
+    }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    img {
+    display: block;
+    border: 1px solid rgba(var(--color-foreground), 0.08);
+  }
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    img.blank-img-hide {
+    display: none;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    h5 {
+    margin-bottom: 6px;
+    font-weight: 400;
+    color: #000;
+    font-size: 14px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    .price
+    * {
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    .hb__header__megamenu_popular_pro_all {
+    text-align: end;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    .hb__header__megamenu_popular_pro_all
+    a {
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+    text-transform: uppercase;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .hb__header__megamenu_image_wrap
+    .hb__header__megamenu_popular_pro_all
+    a:hover {
+    text-decoration: underline;
+  }
+
+  /* .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner ul.child   hidess*/ 
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .static-menu-wrapper  {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 16%;
+    max-width: 16%;
+    height: 100%;
+    overflow: scroll;
+    border-right: 1px solid rgba(var(--color-foreground), 0.08);
+    margin-right: 53px;
+  }
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .child{
+    
+    padding-right: 20px;
+    flex: 0 0 62%;
+    max-width: 62%;
+    display: flex;
+    /* max-height: 430px; */
+    max-height: 60vh;
+    /* border: 1px solid; */
+    flex-wrap: wrap;
+    overflow: scroll;
+    align-content: flex-start;
+  }
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .static-menu-wrapper li {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap .static-menu-wrapper a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .static-menu-wrapper li a {
+    font-weight: 400;
+    /* padding: 5px 0; */
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    justify-content: space-between;
+    text-transform: uppercase;
+    border-bottom: 2px solid transparent;
+    width: fit-content;
+    color: var(--color-black);
+    line-height:var(--line-height--normal);
+    color: var(--color-black);
+  }
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .static-menu-wrapper li.menu-list1 a {
+    font-weight: var(--font-weight-bold);
+  }
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    .static-menu-wrapper li a
+    > li
+    > a:hover {
+    /* border-bottom: 2px solid var(--color-orange); */
+
+  }
+
+  .header
+    .hb__header___bottom_nav
+    .hb__header__menuDropdown_wrap.is_megamenu
+    .hb__header__megamenu_inner
+    ul.grandchild {
+    display: none;
+  }
+
+  .hb__header___bottom_nav
+  .hb__header__menuDropdown_wrap.is_megamenu
+  .hb__header__megamenu_inner .child li{
+    flex: 0 0 33%;
+    max-width: 33%;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    position: relative;
+  }
+
+  .header .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner ul.child li a span {
+    color: #000;
+    font-size: var(--font-size--14);
+    font-weight: 400;
+    text-decoration: none;
+    line-height: var(--line-height--normal);
+    letter-spacing: var(--letter-spacing--normal);
+    word-break: break-word;
+    text-transform: uppercase;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+  }
+
+  .header .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner ul.grandchild > li > a:hover {
+    border-bottom: 2px solid var(--color-orange);
+  }
+
+
+  .header .hb__header___bottom_nav ::-webkit-scrollbar {
+    height: 3px;
+  }
+
+  .header .hb__header___bottom_nav ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .header .hb__header___bottom_nav ::-webkit-scrollbar-thumb {
+    background: #555;
+  }
+
+  .header .hb__header___bottom_nav ::-webkit-scrollbar-thumb:hover {
+    background: #111;
+  }
+
+  .footer__blocks-wrapper .footer-block.grid__item .footer-block__heading.inline-richtext {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size--20);
+    line-height: var(--line-height--normal);
+    word-break: break-word;
+    margin-bottom: 14px;
+    letter-spacing: -0.8px;
+    color: var(--color-font-secondary-black);
+  }
+
+  .footer__blocks-wrapper .footer-block .footer-block__details-content li a,
+  .footer-block__details-content .list-menu__item--link {
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size--15);
+    line-height: normal;
+    letter-spacing: normal;
+    word-break: break-word;
+  }
+
+  /* Custom Menu Styling */
+  .cstm-menu-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: var(--secondary-background);
+    width: 349px;
+    height: 100vh;
+    z-index: 999;
+    transform: translateX(-100%);
+    transition: 0.4s;
+  }
+  .cstm-menu-wrapper.menu-show {
+    transform: translateX(0);
+  }
+  .cstm-menu-wrapper .cstm-menu-container .menu-innertop {
+    display: flex;
+    align-items: center;
+    padding-left: 49px;
+    padding-right: 34px;
+    justify-content: space-between;
+    min-height: 69px;
+    background: var(--color-orange);
+  }
+  .cstm-menu-wrapper .cstm-menu-container .menu-innertop .heading {
+    color: var(--color-white);
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    line-height: normal;
+    font-style: normal;
+  }
+  .cstm-menu-wrapper .cstm-menu-container .menu-innertop .menu-close-btn {
+    background: transparent;
+    border: none;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul {
+    max-height: 58vh;
+    overflow-y: scroll;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li {
+    padding: 20px 7px 20px 49px;
+    border-bottom: 1px solid rgba(82, 82, 82, 0.15);
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li:last-child {
+    border-bottom: none;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li a {
+    color: var(--color-font-secondary);
+    font-size: var(--font-size--15);
+    font-style: normal;
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-normal);
+    text-transform: uppercase;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li a span:nth-child(2) {
+    display: none;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li a span.is-head {
+    font-weight: 700;
+  }
+  .cstm-menu-wrapper .cstm-menu-container ul li .list-menu__item--active,
+  .cstm-menu-wrapper .cstm-menu-container ul li .list-menu__item--active:hover {
+    text-decoration: none;
+  }
+
+  .hb__header___bottom_nav ::-webkit-scrollbar {
+    width: 8px;
+    background-color: #fff;
+    color: #fff;
+  }
+
+  .hb__header___bottom_nav ::-webkit-scrollbar-track {
+    background-color: #fff;
+    color: #fff;
+  }
+  .hb__header___bottom_nav ::-webkit-scrollbar-thumb {
+    background-color: #c1c1c1 !important;
+  }
+
+  .hb__header___bottom_nav ::-webkit-scrollbar-thumb:hover {
+    background-color: #999 !important;
+  }
+
+  @media (max-width: 1200px) {
+    .header
+      .hb__header___bottom_nav
+      .hb__header__menuDropdown_wrap.is_megamenu
+      .hb__header__megamenu_inner
+      .hb__header__megamenu_subchild_container
+      ul.grandchild {
+      max-width: 100%;
+      flex: 0 0 100%;
+    }
+    .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .static-menu-wrapper{
+      margin-right: 25px;
+    }
+    .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .child{
+      padding-right: 10px;
+    }
+    .header .hb__header___bottom_nav .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner .hb__header__megamenu_mage_wrap{
+      padding-left: 10px;
+    }
+  }
+</style>
+
+<div class="cstm-menu-wrapper">
+  <div class="cstm-menu-container">
+    <div class="menu-innertop">
+      <p class="heading">{{ settings.menu_title_desk }}</p>
+      <button type="button" class="menu-close-btn">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13.7275 1L0.999617 13.7279" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          <path d="M13.7275 14L0.999617 1.27208" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="list-unstyled">
+     
+      {% assign cstmHeading = settings.menu_cstm_head | downcase %}
+      {% assign head_split = cstmHeading | split: ',' %}
+
+      {%- for link in settings.custom_menu.links -%}
+        {% assign linktitle = link.title | downcase %}
+        <li>
+          <a
+            href="{{ link.url }}"
+            class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+          >
+          {% for head_text in head_split %}
+            {% if linktitle == head_text %}
+              <span class="is-head"> {{ link.title }}</span>
+            {% endif %}
+          {% endfor %}
+          <span class="123">
+            {{ link.title }}
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% assign menu = section.settings.menu %}
+<div class="hb__header___bottom_nav hb_header__nav page-width page-width-fluid">
+  <div class="hb__header___bottom_nav_menu">
+    <svg width="22" height="17" viewBox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M1 1H21M1 8.5H21M1 16H21" stroke="#151211" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <a href="#">Menu</a>
+  </div>
+  <ul class="parent">
+    {% assign megamenu_target = section.blocks | where: 'type', 'megamenu' %}
+    {% for link in linklists[section.settings.menu].links %}
+      {% comment %} megamenu logic {% endcomment %}
+      {% assign isMegamenu = false %}
+      {% for item in megamenu_target %}
+        {% assign handle_text = item.settings.hande_title | handleize %}
+        {% if link.handle == handle_text %}
+          {% assign isMegamenu = true %}
+          {% assign megamenu_item = item %}
+        {% endif %}
+      {% endfor %}
+      <li
+        class="parent__nav_item {% if link.active %} active {% if link.child_active %}child-active{% endif %}{% endif %}"
+        {% unless isMegamenu %}
+          {{-  }}
+        {% endunless %}
+      >
+        <a href="{{ link.url }}" class="text-xs px-2 py-1.5 uppercase block">{{ link.title }}</a>
+        {% if link.links != blank %}
+          {% if isMegamenu %}
+            <div class="hb__header__menuDropdown_wrap is_megamenu">
+              <div class="hb__container page-width page-width-fluid">
+                <div class="hb__header__megamenu_inner">
+
+                  {%if megamenu_item.settings.menu_linklist != blank %}
+                    <ul class="static-menu-wrapper">
+                      {%- for menuLink in megamenu_item.settings.menu_linklist.links -%}
+                        <li class="menu-list{{forloop.index}}">
+                            <a href="{{menuLink.url}}">{{menuLink.title}}</a>
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  {%endif%}
+
+                  <ul class="child">
+                    {% for child_link in link.links %}
+                      <li class="{% if forloop.first %}active{% endif %}">
+                        {% assign image_data_links = link.handle
+                        | append: '_'
+                        | append: child_link.handle
+                        | append: '.png'
+                      %}
+                        <a image_hover_link="{{image_data_links | file_img_url: '224x'}}"
+                          img_link="{{image_data_links |  remove: '.png' }}" href="{{ child_link.url }}">
+                          <span>{{ child_link.title }}</span>
+                        </a>
+                    {% endfor %}
+                  
+                  </ul>
+                  <div class="hb__header__megamenu_subchild_container"></div>
+                  <div class="hb__header__megamenu_image_wrap">
+                    <div class="hb__header__megamenu_popular_pro_wrap">
+                      <a href="{{ megamenu_item.settings.megamenu_image_url }}">
+                        {% if megamenu_item.settings.megamenu_image != blank %}
+                          {%- liquid
+                            assign height = megamenu_item.settings.megamenu_image.width | divided_by: megamenu_item.settings.megamenu_image.aspect_ratio | round
+                            assign sizes = '100vw'
+                            assign width = megamenu_item.settings.megamenu_image.width
+                            assign widths = '375, 550, 750'
+                          -%}
+
+                          {% comment %}
+                            {{
+                              megamenu_item.settings.megamenu_image
+                              | image_url: width: 750
+                              | image_tag: loading: 'lazy', height: height, width: width, sizes: sizes, widths: widths
+                            }}
+                          {% endcomment %}
+                          <img src="{{megamenu_item.settings.megamenu_image |  img_url: '224x'}}" alt="Upload Image">
+                        {% else %}
+                          <img src="https://placehold.co/224x218.png">
+                        {% endif %}
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          {% else %}
+            <div class="hb__header__menuDropdown_wrap is_simple_dropdown">
+              <ul class="child">
+                {% for child_link in link.links %}
+                  <li
+                    {% if child_link.active %}
+                      class="active {% if child_link.child_active %}child-active{% endif %}"
+                    {% endif %}
+                  >
+                    <a href="{{ child_link.url }}">{{ child_link.title }}</a>
+                  </li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  <div class="hb__header___bottom_nav_wishlist">
+    <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M19.2602 1.2106C17.0585 -0.561997 13.784 -0.243158 11.7631 1.72681L10.9716 2.49734L10.1801 1.72681C8.16313 -0.243158 4.88462 -0.561997 2.68288 1.2106C0.159711 3.2451 0.0271238 6.89656 2.28512 9.10187L10.0595 16.6857C10.5617 17.1753 11.3774 17.1753 11.8796 16.6857L19.654 9.10187C21.916 6.89656 21.7834 3.2451 19.2602 1.2106Z" fill="#F14225"/>
+    </svg>
+  </div>
+</div>
+
+<script>
+  let activeSubChild = document.querySelectorAll(
+    '.header .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner ul.child > li.active'
+  );
+  let subChild = document.querySelectorAll(
+    '.header .hb__header__menuDropdown_wrap.is_megamenu .hb__header__megamenu_inner ul.child > li'
+  );
+
+  activeSubChild.forEach((item) => {
+    let placingContainer = item
+
+      .closest('.hb__header__megamenu_inner')
+      .querySelector('.hb__header__megamenu_subchild_container');
+    let activeChildNav = item.querySelector('ul.grandchild');
+    let cloneNode = activeChildNav?.cloneNode(true);
+
+    if (cloneNode?.outerHTML) {
+      placingContainer.innerHTML = cloneNode.outerHTML;
+    }
+  });
+
+  subChild.forEach((item) => {
+    item.addEventListener('mouseenter', function (el) {
+      let megamenu_inner_content = this.closest('.hb__header__megamenu_inner');
+      let img_base = megamenu_inner_content.querySelector('.hb__header__megamenu_popular_pro_wrap img');
+
+      let dynamicLink = this.querySelector("a")
+            let image_link = dynamicLink.getAttribute('image_hover_link');
+            img_base.src = image_link;
+
+            function handleError() {
+              this.classList.add('blank-img-hide');
+            }
+            function handleLoad() {
+              this.classList.remove('blank-img-hide');
+            }
+
+            img_base.onerror = handleError;
+            img_base.onload = handleLoad;
+
+            if (img_base.complete) {
+              handleLoad();
+            }
+          });
+
+    });
+
+  let menubtn = document.querySelector('.hb__header___bottom_nav_menu');
+  let menuclosebtn = document.querySelector('.menu-close-btn');
+  let menuWrapper = document.querySelector('.cstm-menu-wrapper');
+
+  menubtn.addEventListener('click', function () {
+    menuWrapper.classList.add('menu-show');
+  });
+  menuclosebtn.addEventListener('click', function () {
+    menuWrapper.classList.remove('menu-show');
+  });
+  
+</script>
+  

@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "d7c009f3-f372-4b7f-82c9-3cbfd5583474": {
+      "type": "ds-page-banner",
+      "settings": {
+        "image_dsk": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "image_mbl": "shopify:\/\/shop_images\/Static-Page-Banner.jpg",
+        "text": "TRADE SHOWS",
+        "descrptiontext": "",
+        "text-color": "#ffffff",
+        "top_bottom": 50,
+        "left_right": 50,
+        "font-size": 30,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "text_main_font_size": 15,
+        "text_main_color": "#ffffff"
+      }
+    },
+    "8e12a09b-f36b-4811-9cd5-7f70c17e2cf6": {
+      "type": "ds-trade-shows",
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "d7c009f3-f372-4b7f-82c9-3cbfd5583474",
+    "8e12a09b-f36b-4811-9cd5-7f70c17e2cf6"
+  ]
+}

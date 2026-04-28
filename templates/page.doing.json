@@ -1,0 +1,61 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ds_doing_form_fm6DGj": {
+      "type": "ds-doing-form",
+      "blocks": {
+        "image_yzAdAW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/phone_svgrepo.com.png",
+            "img-text": "1-877-SMART-10"
+          }
+        },
+        "image_DYYEXi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/telephone-free_svgrepo.com.png",
+            "img-text": "1-443-961-8501"
+          }
+        },
+        "image_aQEDtA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/printer_svgrepo.com.png",
+            "img-text": "1-443-961-8507"
+          }
+        },
+        "image_xP3UQ4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/email-14_svgrepo.com.png",
+            "img-text": "INFO@DANIELSMARTMFG.COM"
+          }
+        }
+      },
+      "block_order": [
+        "image_yzAdAW",
+        "image_DYYEXi",
+        "image_aQEDtA",
+        "image_xP3UQ4"
+      ],
+      "settings": {
+        "dealer_main_title": "HOW ARE WE DOING?",
+        "paragraph": "<p>At Daniel Smart Manufacturing, Inc. Your feedback is important to us. Feel free to let us know what we can do to provide you 100% satisfaction with ordering from Daniel Smart Manufacturing Inc. Once we review your feedback, our team will respond in a timely manner to address your comments and concerns.<\/p>",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ds_doing_form_fm6DGj"
+  ]
+}

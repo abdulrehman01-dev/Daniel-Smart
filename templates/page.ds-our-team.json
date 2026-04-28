@@ -1,0 +1,228 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "ad1635fb-aef7-4cfd-8279-605d46025caa": {
+      "type": "ds-our-team",
+      "blocks": {
+        "8396317a-3a3e-4bf5-8579-fd36affc4c30": {
+          "type": "image-1",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/ceo.png",
+            "text1": "Hassan Tariq - CEO",
+            "text2": "Hassan was born into the Leather Industry when his late father founded his first leather factory in the year 1975. His passion for leather was sparked at a young age as he was influenced by the hard work and determination of his family. Hassan later went on to own his own bike shop in the Baltimore area, until he decided to open Daniel Smart manufacturing, a leather goods and bike accessories distribution company based out of Baltimore, Maryland. Having been in the business now for over 20 years, Hassan takes great pride in the products Daniel Smart Manufacturing has to offer, ensuring a high level of craftsmanship that is tested before approved for sale and distribution. He is grateful to and values the tight knit teams of people working for him, knowing that they are the best of the best in the manufacturing industry."
+          }
+        },
+        "82489a69-0144-4426-a80d-e4fa51dd7893": {
+          "type": "image-1",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sl.png",
+            "text1": "Janelle - Senior Lead Customer Support Specialist",
+            "text2": "Janelle was born with natural gift in Customer Service. Janelle is best at communicating with people in general and has always had an upbeat attitude towards making any environment positive!"
+          }
+        }
+      },
+      "block_order": [
+        "8396317a-3a3e-4bf5-8579-fd36affc4c30",
+        "82489a69-0144-4426-a80d-e4fa51dd7893"
+      ],
+      "settings": {
+        "text": "Our team"
+      }
+    },
+    "fae1f2e7-3534-42f1-833a-6fa470e7e2e6": {
+      "type": "ds-our-team",
+      "blocks": {
+        "656aba47-41c1-4de4-b739-6f5989ebd43f": {
+          "type": "image-5",
+          "settings": {
+            "image5": "shopify:\/\/shop_images\/f1.jpg",
+            "text5": "Aisha Tariq",
+            "text6": "Administrator\/Controller"
+          }
+        },
+        "a5c8c993-2606-47ca-a426-ae18a2ed0f4d": {
+          "type": "image-5",
+          "settings": {
+            "image5": "shopify:\/\/shop_images\/f1.jpg",
+            "text5": "India",
+            "text6": "Shipping Clerk\/Customer Service"
+          }
+        },
+        "db555de1-49d6-4ef9-ac7e-616a2693ea30": {
+          "type": "image-5",
+          "settings": {
+            "image5": "shopify:\/\/shop_images\/f1.jpg",
+            "text5": "Sheryl",
+            "text6": "Senior Inside Sales Manager"
+          }
+        },
+        "b6d3657f-9a88-460c-a4b1-1f6adc6dfef5": {
+          "type": "image-5",
+          "settings": {
+            "image5": "shopify:\/\/shop_images\/f1.jpg",
+            "text5": "Michelle",
+            "text6": "Administrative Assistant"
+          }
+        },
+        "c4a5cf79-30b3-4213-83a4-811dc748126e": {
+          "type": "image-5",
+          "settings": {
+            "image5": "shopify:\/\/shop_images\/f1.jpg",
+            "text5": "Dawn",
+            "text6": "Accounting\/Controller"
+          }
+        }
+      },
+      "block_order": [
+        "656aba47-41c1-4de4-b739-6f5989ebd43f",
+        "a5c8c993-2606-47ca-a426-ae18a2ed0f4d",
+        "db555de1-49d6-4ef9-ac7e-616a2693ea30",
+        "b6d3657f-9a88-460c-a4b1-1f6adc6dfef5",
+        "c4a5cf79-30b3-4213-83a4-811dc748126e"
+      ],
+      "disabled": true,
+      "settings": {
+        "text": ""
+      }
+    },
+    "6abf360d-a58a-4e52-a22a-508e5c6a09cd": {
+      "type": "ds-our-team",
+      "blocks": {
+        "8bdbf0e9-56e0-4c21-a2c5-e68b4d058ecf": {
+          "type": "image-4",
+          "settings": {
+            "image4": "shopify:\/\/shop_images\/f1.jpg",
+            "text4": "Taylor",
+            "text3": "Shipping\/Receiving Associate"
+          }
+        },
+        "9cbdd67c-93ad-450d-a625-03bf2a6635dd": {
+          "type": "image-4",
+          "settings": {
+            "image4": "shopify:\/\/shop_images\/f1.jpg",
+            "text4": "Sabrina",
+            "text3": "Shipping Specialist"
+          }
+        },
+        "ea97605b-a8c4-4c96-8bb2-2ee037e35a44": {
+          "type": "image-4",
+          "settings": {
+            "image4": "shopify:\/\/shop_images\/f1.jpg",
+            "text4": "Anthony",
+            "text3": "Inventory Coordinator"
+          }
+        },
+        "5bc924f0-de7c-41f8-8e34-b35b31faf312": {
+          "type": "image-4",
+          "settings": {
+            "image4": "shopify:\/\/shop_images\/f1.jpg",
+            "text4": "Roger",
+            "text3": "Shipping Specialist"
+          }
+        }
+      },
+      "block_order": [
+        "8bdbf0e9-56e0-4c21-a2c5-e68b4d058ecf",
+        "9cbdd67c-93ad-450d-a625-03bf2a6635dd",
+        "ea97605b-a8c4-4c96-8bb2-2ee037e35a44",
+        "5bc924f0-de7c-41f8-8e34-b35b31faf312"
+      ],
+      "disabled": true,
+      "settings": {
+        "text": "WAREHOUSE"
+      }
+    },
+    "98dc2a10-a9e0-4721-9783-2220cbd02174": {
+      "type": "ds-our-team",
+      "blocks": {
+        "190fc80a-fe50-4b39-a416-4540049634fc": {
+          "type": "image-3",
+          "settings": {
+            "image3": "shopify:\/\/shop_images\/f1.jpg",
+            "text3": "Chris",
+            "text2": "Quality Control"
+          }
+        },
+        "7341bf50-8a52-409a-99bd-30cef5823b55": {
+          "type": "image-3",
+          "settings": {
+            "image3": "shopify:\/\/shop_images\/f1.jpg",
+            "text3": "Howard",
+            "text2": "Shipping Specialist"
+          }
+        },
+        "4e130c9a-17d1-45a9-93b6-5939d90a6d40": {
+          "type": "image-3",
+          "settings": {
+            "image3": "shopify:\/\/shop_images\/f1.jpg",
+            "text3": "Kyle",
+            "text2": "Shipping Specialist"
+          }
+        }
+      },
+      "block_order": [
+        "190fc80a-fe50-4b39-a416-4540049634fc",
+        "7341bf50-8a52-409a-99bd-30cef5823b55",
+        "4e130c9a-17d1-45a9-93b6-5939d90a6d40"
+      ],
+      "disabled": true,
+      "settings": {
+        "text": ""
+      }
+    },
+    "ds_our_team_qyrcep": {
+      "type": "ds-our-team",
+      "blocks": {
+        "image_1_bHWUJQ": {
+          "type": "image-1",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Luis_Solares.png",
+            "text1": "Luis Solares - Business Development Manager",
+            "text2": "Luis is a veteran sales representative for nearly 11 years with experience in power sports product delivery. Attentive to detail and outstanding follow through which has led to the establishment of a long-term loyal customer base. He excels in identifying new opportunities and adapting to overcome objections. He is proficient in building new relationships."
+          }
+        }
+      },
+      "block_order": [
+        "image_1_bHWUJQ"
+      ],
+      "settings": {
+        "text": "SALES REPRESENTATIVES"
+      }
+    },
+    "0288d3d1-ff1e-4182-99aa-21caaaf6b819": {
+      "type": "ds-our-team",
+      "blocks": {
+        "9f57c858-8735-4e3c-ae45-06323fae2f7c": {
+          "type": "image-1",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/img.png",
+            "text1": "Steven Baldwin - Lead Promotional Director",
+            "text2": "Steve has been active in the motorcycle community for over 45 years. He is the former owner\/editor of a popular Delmarva area motorcycle magazine that distributed over 50 thousand copies per month to the motorcycle community. As a former motorcycle event promoter, Steve has organized and or participated in some of the largest motorcycle events in the Delmarva area. He has been doing marketing and promotions for over 30 years and is a valuable asset to Daniel Smart when it comes to his knowledge of marketing\/promotions and the motorcycle community and lifestyle."
+          }
+        }
+      },
+      "block_order": [
+        "9f57c858-8735-4e3c-ae45-06323fae2f7c"
+      ],
+      "settings": {
+        "text": "MARKETING & PROMOTIONS"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ad1635fb-aef7-4cfd-8279-605d46025caa",
+    "fae1f2e7-3534-42f1-833a-6fa470e7e2e6",
+    "6abf360d-a58a-4e52-a22a-508e5c6a09cd",
+    "98dc2a10-a9e0-4721-9783-2220cbd02174",
+    "ds_our_team_qyrcep",
+    "0288d3d1-ff1e-4182-99aa-21caaaf6b819"
+  ]
+}

@@ -1,0 +1,371 @@
+<style>
+  .our-story {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .our-story-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 40px 45px;
+  }
+
+  .our-story-text-container {
+    position: relative;
+    padding: unset;
+  }
+
+  .our-story-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 25px;
+  }
+
+  .col .row1 {
+    margin-bottom: 60px;
+  }
+
+  .col .row2 {
+    margin-bottom: 55px;
+  }
+
+  .col .row1 .blocks {
+    display: flex;
+    gap: 55px;
+  }
+
+  .col .row2 .blocks {
+    display: flex;
+    gap: 55px;
+  }
+
+  .col .row1 .blocks .our-story-img1 {
+    width: 50%;
+  }
+
+  .col .row1 .blocks .our-story-img1 img {
+    height: 560px;
+    border-radius: 5px;
+    object-fit: cover;
+  }
+
+  .col .row2 .blocks .our-story-img2 {
+    width: 50%;
+  }
+
+  .col .row2 .blocks .our-story-img2 img {
+    height: 540px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+
+  .col .row1 .blocks .our-story-text-container1 {
+    width: 50%;
+  }
+
+  .col .row2 .blocks .our-story-text-container2 {
+    width: 50%;
+  }
+
+  .col .row1 h2 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    margin-bottom: 10px;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .col .row1 p {
+    font-size: var(--font-size--16);
+    margin-bottom: 25px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-cstm); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .col .row2 h2 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    margin-bottom: 10px;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .col .row2 p {
+    font-size: var(--font-size--16);
+    margin-bottom: 25px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-cstm); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .col h2 {
+    font-size: var(--font-size--20);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    margin-bottom: 10px;
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .col p {
+    font-size: var(--font-size--16);
+    margin-bottom: 25px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-cstm); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .our-story {
+      padding: 20px;
+    }
+    .our-story .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .our-story-container {
+      padding: 20px;
+    }
+    .col .row1 {
+      margin-bottom: 10px;
+    }
+
+    .col .row2 {
+      margin-bottom: 10px;
+    }
+
+    .col .row1 .blocks {
+      flex-direction: column;
+      width: 100%;
+      gap: 20px;
+    }
+    .col .row2 .blocks {
+      flex-direction: column-reverse;
+      width: 100%;
+      gap: 20px;
+    }
+
+    .col .row1 .blocks .our-story-img1 {
+      width: 100%;
+    }
+
+    .col .row1 .blocks .our-story-img1 img {
+      height: 100%;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+    .col .row1 .blocks .our-story-text-container1 {
+      width: 100%;
+    }
+    .col .row2 .blocks .our-story-img2 {
+      width: 100%;
+    }
+
+    .col .row2 .blocks .our-story-img2 img {
+      height: 100%;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .col .row2 .blocks .our-story-text-container2 {
+      width: 100%;
+    }
+
+    .col .row1 img {
+      width: 100%;
+    }
+
+    .our-story-text-container h3 {
+      margin: unset;
+      font-size: var(--font-size--24);
+    }
+
+    .col .row1 h2 {
+      margin-top: 10px;
+    }
+    .col .row2 h2 {
+      margin-top: 10px;
+    }
+
+    .col .row1 p {
+      margin: unset;
+    }
+
+    .col .row2 p {
+      margin: unset;
+    }
+
+    .col p {
+      margin-bottom: 10px;
+    }
+  }
+
+</style>
+
+<div class="our-story">
+  {% render 'breadcrumbs' %}
+  <div class="our-story-container">
+    <div class="our-story-text-container page-width">
+      <div class="col">
+        <div class="row1">
+          <div class="blocks">
+            <div class="our-story-img1">
+              <img src="{{ section.settings.image1 | img_url: 'master' }}">
+            </div>
+            <div class="our-story-text-container1">
+              <h3>{{ page.title }}</h3>
+              {% for block in section.blocks %}
+                {% if block.type == 'text-with-image1' %}
+                  <div class="block">
+                    <h2>{{ block.settings.text1 }}</h2>
+                    <p>{{ block.settings.text2 }}</p>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="blocks">
+            <div class="our-story-text-container2">
+              {% for block in section.blocks %}
+                {% if block.type == 'text-with-image2' %}
+                  <div class="block">
+                    <h2>{{ block.settings.text3 }}</h2>
+                    <p>{{ block.settings.text4 }}</p>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+            <div class="our-story-img2">
+              <img src="{{ section.settings.image2 | img_url: 'master' }}">
+            </div>
+          </div>
+        </div>
+        <h2>{{ section.settings.text5 }}</h2>
+        <p>{{ section.settings.text6 }}</p>
+        <p>{{ section.settings.text7 }}</p>
+        <p>{{ section.settings.text8 }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Our Story",
+    "settings": [
+      {
+        "type": "text",
+        "id": "text5",
+        "label": "Text"
+      },
+      {
+        "type": "text",
+        "id": "text6",
+        "label": "Text"
+      },
+      {
+        "type": "text",
+        "id": "text7",
+        "label": "Text"
+      },
+      {
+        "type": "text",
+        "id": "text8",
+        "label": "Text"
+      }, {
+        "type": "image_picker",
+        "id": "image1",
+        "label": "Image"
+      }, {
+        "type": "image_picker",
+        "id": "image2",
+        "label": "Image"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Block With Image1",
+        "type": "text-with-image1",
+        "settings": [
+          {
+            "type": "text",
+            "id": "text1",
+            "label": "Text"
+          }, {
+            "type": "richtext",
+            "id": "text2",
+            "label": "Text"
+          }
+        ]
+      }, {
+        "name": "Block With Image2",
+        "type": "text-with-image2",
+        "settings": [
+          {
+            "type": "text",
+            "id": "text3",
+            "label": "Text"
+          }, {
+            "type": "richtext",
+            "id": "text4",
+            "label": "Text"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Ds Our Story",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}

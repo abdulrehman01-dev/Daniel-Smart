@@ -1,0 +1,119 @@
+<style>
+  .product-feed {
+    width: 100%;
+    background: var(--color-custom-grey);
+    padding: 50px;
+  }
+
+  .product-feed .breadcrumbs {
+    margin-bottom: 44px;
+  }
+
+  .product-feed-text-container {
+    padding: unset;
+  }
+
+  .product-feed-container {
+    background: var(--color-white);
+    border-radius: 4px;
+    padding: 58px 48px;
+  }
+
+  .product-feed-text-container h3 {
+    font-size: var(--font-size--15);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    /* letter-spacing: var(--letter-spacing-normal); */
+    margin-bottom: 30px;
+  }
+
+  .product-feed-text-container p {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-normal);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  .product-feed-text-container ol {
+    padding-left: 10px;
+  }
+
+  .product-feed-text-container li {
+    font-size: var(--font-size--16);
+    margin-bottom: 15px;
+    font-family: var(--font-main);
+    color: var(--color-font-secondary);
+    font-weight: var(--font-weight-bold);
+
+
+    /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+  }
+
+  @media only screen and (max-width: 767px) {
+    .product-feed {
+      padding: 20px;
+    }
+    .product-feed .breadcrumbs {
+      margin: 0 0 15px;
+    }
+
+    .product-feed-container {
+      padding: 20px;
+    }
+    .product-feed-text-container h3 {
+
+
+      /*
+
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+*/
+      margin-bottom: 15px;
+    };
+
+
+    /*
+
+   .product-feed-text-container p { 
+   line-height: var(--line-height-normal); 
+   letter-spacing: var(--letter-spacing-normal); 
+   } 
+*/
+  }
+</style>
+
+<div class="product-feed">
+  {% render 'breadcrumbs' %}
+  <div class="product-feed-container">
+    <div class="product-feed-text-container page-width">
+      <h3>{{ page.title }}</h3>
+      <p>{{ page.content }}</p>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Product Feed",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Ds Product Feed",
+        "category": "custom content"
+      }
+    ]
+  }
+{% endschema %}
